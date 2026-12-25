@@ -5,27 +5,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>0.3.0</title>
-            <pubDate>Fri, 25 Dec 2026 13:27:02 +0100</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <title>0.4.0</title>
+            <pubDate>Fri, 25 Dec 2026 18:38:59 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# Literoom 0.3
+            <description sparkle:format="markdown"><![CDATA[## Literoom 0.4.0
 
-- Adjust a slider to set its value on every selected photo. Undo the whole change with ⌘Z.
-- Copy settings with ⌘C, select the destination photos and press ⌘V. Choose individual adjustments or whole groups.
-- Open Keyboard Shortcuts with ⌥⌘K. Hover over a control to see its current shortcut.
+- Filter by one or more file formats alongside flags and star ratings. Literoom remembers your format selection when reopening a folder.
+- Press **A** to adjust light and vibrance for each selected photo. Undo the whole batch with **⌘Z**.
+- Press **F** to see Canon EOS autofocus points or a labeled estimate of the sharpest area.
+- Browse RAW and JPEG pairs without the change in preview size.
+- Manage language, updates and keyboard shortcuts in Settings.
 
 ## Nederlands
 
-- Verplaats een regelaar om die waarde op alle geselecteerde foto’s in te stellen. Met ⌘Z herstel je de hele selectie.
-- Kopieer instellingen met ⌘C, selecteer de doelfoto’s en druk op ⌘V. Kies per instelling of per groep wat je wilt overnemen.
-- Open Sneltoetsen met ⌥⌘K. Houd de aanwijzer boven een knop om de huidige sneltoets te zien.
+- Combineer meerdere bestandsformaten met vlaggen en sterren. Literoom onthoudt je formaatkeuze voor de laatste import.
+- Druk op **A** om licht en levendigheid per foto te corrigeren. Met **⌘Z** draai je de hele bewerking terug.
+- Druk op **F** voor de scherpstelpunten van je Canon EOS. Een geel kader geeft een geschatte scherptezone aan.
+- Blader door RAW- en JPEG-paren zonder dat de voorvertoning van formaat verspringt.
+- Beheer taal, updates en sneltoetsen in Instellingen.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v0.3.0/Literoom-0.3.0-macOS.zip" length="12669274" type="application/octet-stream" sparkle:edSignature="osvlvdgPMEX30t+igcR3rMxjFV90UZS5emOoJIlPq/oYWgQc1PjwIZIFgkf2qNx/qAK0Qlx80gGHzlxBvIItAg=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v0.4.0/Literoom-0.4.0-macOS.zip" length="12814676" type="application/octet-stream" sparkle:edSignature="hbhWdhIZrMw/wQy/WmFQnhXXFTIkqP9qDwlayBMvQ/vIpY+rdk6AyvmdSeDvkdfjsh4siqNmo9Qd4SjJW73aBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RDQakcNc08eNlOXXAg2Qqdju8NvERkXwg1ZqnVnd8fO5CZqrGZj2iLlNThxKxiV26bplCy/Er6kg7MK/lbqMAQ==
-length: 1917
+edSignature: QTt39LF2MrwAuqnRuB/QZwREYdtqOBNLmo9vDxOAYeQsrdrmNDfoWn1wxPvRJjrFndiO0OxgwGNQs25oj0SICg==
+length: 2208
 -->
