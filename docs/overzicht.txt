@@ -1,17 +1,25 @@
 Open een map met RAW-bestanden of oefen met de voorbeeldserie. Je originelen blijven intact.
 
-Met G bekijk je de hele serie. Gebruik de pijltjes, kies met P en keur af met X.
+In Literoom kies je welke bestandsformaten je wilt openen.
 
-Geef nul tot vijf sterren, zet automatisch doorgaan aan en filter op je favorieten.
+Druk op G voor het raster. Kies met P en keur af met X.
 
-Met E open je de editor. Controleer het histogram en pas belichting, contrast, hooglichten, schaduwen en kleur aan.
+Geef sterren, ga automatisch door en filter op favorieten.
 
-Gebruik bij geschikte RAW-foto’s het lensprofiel. Corrigeer vervorming en randlicht ook handmatig.
+Met F zie je het scherpstelpunt van de camera. Een geel kader geeft een schatting aan.
 
-Met B zie je het origineel. Met C vergelijk je beide versies langs een schuiflijn.
+Met A corrigeer je licht en levendigheid per foto, ook bij een selectie.
 
-Met V zet je ze naast elkaar. Druk op de spatiebalk om de scherpte te controleren.
+Met E open je de editor. Verfijn licht en kleur met de regelaars.
 
-Selecteer meerdere foto’s en neem bijvoorbeeld alleen de lenscorrectie over. Met Command Z draai je de hele stap terug.
+Gebruik een lensprofiel of corrigeer vervorming en randlicht zelf.
 
-Exporteer naar JPEG, HEIC, PNG of zestienbits TIFF. Kies de afmetingen en de doelmap.
+Met B zie je het origineel. Met C vergelijk je langs een schuiflijn.
+
+Met V vergelijk je naast elkaar. Spatie toont de ware grootte.
+
+Neem bijvoorbeeld alleen de lenscorrectie over. Command Z herstelt de hele selectie.
+
+In de instellingen beheer je taal, updates en sneltoetsen.
+
+Kies de afmetingen en doelmap. Exporteer als JPEG, HEIC, PNG of zestienbits TIFF.
