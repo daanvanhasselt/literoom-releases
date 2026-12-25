@@ -1,0 +1,37 @@
+1
+00:00:00,550 --> 00:00:02,220
+Kies een map met foto’s.
+
+2
+00:00:02,310 --> 00:00:04,780
+Literoom neemt ook alle submappen mee.
+
+3
+00:00:05,110 --> 00:00:08,140
+Kies een foto met P en keur af met X.
+
+4
+00:00:08,470 --> 00:00:09,820
+U wist de markering.
+
+5
+00:00:09,910 --> 00:00:12,140
+Afgekeurde foto’s blijven op schijf.
+
+6
+00:00:12,470 --> 00:00:14,220
+Beoordeel met de cijfertoetsen.
+
+7
+00:00:14,470 --> 00:00:17,700
+Met de knop rechts van de sterren
+ga je daarna meteen door.
+
+8
+00:00:17,830 --> 00:00:20,700
+Open het filter bovenaan en kies Gekozen.
+
+9
+00:00:21,030 --> 00:00:23,740
+Nu zie je alleen de twee
+foto’s met een vlag.

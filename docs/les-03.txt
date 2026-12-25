@@ -1,0 +1,9 @@
+Kies eerst je bronfoto. Corrigeer de vervorming en maak zo nodig de hoeken lichter met Randlicht.
+
+Houd Command ingedrukt voor losse foto’s of Shift voor een reeks. Pas toe opent de instellingen.
+
+Controleer de bestandsnaam bovenaan. Kies hier de bewerkte foto die als voorbeeld dient.
+
+Klik op Alleen lenscorrectie en daarna op Pas toe. Licht en kleur blijven op elke andere foto intact.
+
+Open de export met Shift Command E. Kies JPEG en de gewenste kwaliteit. Kies daarna je doelmap.

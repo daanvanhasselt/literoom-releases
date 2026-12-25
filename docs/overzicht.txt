@@ -1,0 +1,17 @@
+Open een map met RAW-bestanden of oefen met de voorbeeldserie. Je originelen blijven intact.
+
+Met G bekijk je de hele serie. Gebruik de pijltjes, kies met P en keur af met X.
+
+Geef nul tot vijf sterren, zet automatisch doorgaan aan en filter op je favorieten.
+
+Met E open je de editor. Controleer het histogram en pas belichting, contrast, hooglichten, schaduwen en kleur aan.
+
+Gebruik bij geschikte RAW-foto’s het lensprofiel. Corrigeer vervorming en randlicht ook handmatig.
+
+Met B zie je het origineel. Met C vergelijk je beide versies langs een schuiflijn.
+
+Met V zet je ze naast elkaar. Druk op de spatiebalk om de scherpte te controleren.
+
+Selecteer meerdere foto’s en neem bijvoorbeeld alleen de lenscorrectie over. Met Command Z draai je de hele stap terug.
+
+Exporteer naar JPEG, HEIC, PNG of zestienbits TIFF. Kies de afmetingen en de doelmap.
