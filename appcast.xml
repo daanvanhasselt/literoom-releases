@@ -5,31 +5,49 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.0</title>
-            <pubDate>Fri, 25 Dec 2026 18:38:59 +0100</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <title>0.5.0</title>
+            <pubDate>Fri, 25 Dec 2026 23:07:18 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Literoom 0.4.0
+            <description sparkle:format="markdown"><![CDATA[## Literoom 0.5.0
 
-- Filter by one or more file formats alongside flags and star ratings. Literoom remembers your format selection when reopening a folder.
-- Press **A** to adjust light and vibrance for each selected photo. Undo the whole batch with **⌘Z**.
-- Press **F** to see Canon EOS autofocus points or a labeled estimate of the sharpest area.
-- Browse RAW and JPEG pairs without the change in preview size.
-- Manage language, updates and keyboard shortcuts in Settings.
+- Pick a neutral gray or white area with the eyedropper next to **Color** to set white balance. The **Color Mixer** eyedropper samples individual colors. Adjust the range for each sample.
+- In **Color Mixer**, choose one of eight color ranges and adjust its hue, saturation or luminance. For greener yellows, choose yellow and move **Hue** to the right.
+- Press **R** to crop, rotate or flip a photo. Drag the curved degree scale below the crop to adjust the angle against a fine grid.
+- Adjust grid opacity under **Grid**. Use **⌘Z** and **⇧⌘Z** to undo and redo individual changes while cropping.
+- Click two points on the horizon, refine them by dragging or using the arrow keys, then choose **Apply horizon**. Reopen the line later with **Edit horizon**.
+- Browse RAW photos with an immediate preview while the full image develops, even when zoomed in.
+- Pinch to resize grid thumbnails or zoom in the editor. Pan with two fingers. Press **⌘0** to fit and recenter.
+- Open Eyes to detect pupils on your Mac. Preview masks, drag their handles to resize and rotate, or restore the detected eyes.
+- Bypass any inspector section without losing its settings. Press or release Command at any point during a drag to change precision. Click a value to type, press Tab to advance and double-click the slider knob to reset.
+- Auto Adjust checks highlight detail and color casts for a more neutral result. Batch edits refresh visible thumbnails first.
+- Automatic Profile now uses the offline Lensfun database for recognized RAW camera and lens combinations when macOS has no profile.
+- Press **D** to estimate and reduce noise separately for each selected photo. Undo the whole batch with **⌘Z**.
+- Fine-tune luminance, color noise and detail while viewing the result at actual size with **Space**.
+- Choose **Noise Reduction Only** when copying adjustments between photos.
 
 ## Nederlands
 
-- Combineer meerdere bestandsformaten met vlaggen en sterren. Literoom onthoudt je formaatkeuze voor de laatste import.
-- Druk op **A** om licht en levendigheid per foto te corrigeren. Met **⌘Z** draai je de hele bewerking terug.
-- Druk op **F** voor de scherpstelpunten van je Canon EOS. Een geel kader geeft een geschatte scherptezone aan.
-- Blader door RAW- en JPEG-paren zonder dat de voorvertoning van formaat verspringt.
-- Beheer taal, updates en sneltoetsen in Instellingen.
+- Stel de witbalans in met de pipet naast **Kleur**. Klik op een neutraal grijs of wit vlak. Met de pipet naast **Kleurenmixer** kies je specifieke kleuren en stel je per kleur het bereik in.
+- Kies in de **Kleurenmixer** een van de acht kleurgroepen. Pas de kleurtoon, verzadiging of luminantie aan. Kies bijvoorbeeld geel en schuif **Kleurtoon** naar rechts om het groener te maken.
+- Druk op **R** om uit te snijden, te draaien of te spiegelen. Sleep de gradenboog onder het kader om de foto met behulp van het fijne raster recht te zetten.
+- Stel de dekking van het raster in onder **Raster**. Gebruik **⌘Z** en **⇧⌘Z** om tijdens het uitsnijden afzonderlijke wijzigingen terug te draaien en opnieuw uit te voeren.
+- Klik op twee punten op de horizon, stel ze bij met de muis of de pijltjestoetsen en kies **Horizon toepassen**. Via **Horizon bewerken** kun je de lijn later opnieuw aanpassen.
+- Bij het bladeren verschijnt ook ingezoomd een voorvertoning terwijl de volledige RAW-foto wordt ontwikkeld.
+- Knijp om de miniaturen in het raster te vergroten of te verkleinen of om in de editor te zoomen. Veeg met twee vingers om de foto te verschuiven. Met **⌘0** past de hele foto weer gecentreerd in beeld.
+- Open Ogen om de pupillen op je Mac te laten detecteren. Toon de maskers, pas met de handgrepen de grootte en draaihoek aan of herstel de gedetecteerde ogen.
+- Schakel secties uit zonder instellingen te verliezen. Druk tijdens het slepen op ⌘ voor fijnafstemming en laat los voor normale snelheid. Klik op een waarde om te typen, druk op Tab voor de volgende en dubbelklik op de schuifknop om de standaardwaarde te herstellen.
+- Automatisch corrigeren controleert hooglichtdetail en kleurzweem voor een neutraler resultaat. Bij groepsbewerkingen krijgen zichtbare miniaturen voorrang.
+- Automatisch profiel gebruikt de offline Lensfun-database voor herkende RAW-combinaties van camera en lens als macOS geen profiel heeft.
+- Druk op **D** om ruis per geselecteerde foto te meten en te verminderen. Met **⌘Z** draai je de hele bewerking terug.
+- Stel luminantie, kleurruis en detailbehoud bij. Met **Spatie** bekijk je het resultaat op ware grootte.
+- Kies **Alleen ruisreductie** om die instellingen over te nemen van een andere foto.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v0.4.0/Literoom-0.4.0-macOS.zip" length="12814676" type="application/octet-stream" sparkle:edSignature="hbhWdhIZrMw/wQy/WmFQnhXXFTIkqP9qDwlayBMvQ/vIpY+rdk6AyvmdSeDvkdfjsh4siqNmo9Qd4SjJW73aBw=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v0.5.0/Literoom-0.5.0-macOS.zip" length="14074366" type="application/octet-stream" sparkle:edSignature="deyIL73j7Iw6pTYxv2t+3jcCkbIsMstuN//hYDZX6ROUNGtNooCXGUubRBf/kS5XAfoAdG6obtEFkY1h3EnpDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QTt39LF2MrwAuqnRuB/QZwREYdtqOBNLmo9vDxOAYeQsrdrmNDfoWn1wxPvRJjrFndiO0OxgwGNQs25oj0SICg==
-length: 2208
+edSignature: q4qkiKe8B+Luq8lJlCGtwBAsFHcu7Se6DV/lTJBjseo36aXK5E4ylnG6C+jro33Uk+pWlthCVm3KSoVjuhE3Cw==
+length: 5402
 -->
