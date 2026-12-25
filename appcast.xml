@@ -1,11 +1,31 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
+        <item>
+            <title>0.3.0</title>
+            <pubDate>Fri, 25 Dec 2026 13:27:02 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Literoom 0.3
+
+- Adjust a slider to set its value on every selected photo. Undo the whole change with ⌘Z.
+- Copy settings with ⌘C, select the destination photos and press ⌘V. Choose individual adjustments or whole groups.
+- Open Keyboard Shortcuts with ⌥⌘K. Hover over a control to see its current shortcut.
+
+## Nederlands
+
+- Verplaats een regelaar om die waarde op alle geselecteerde foto’s in te stellen. Met ⌘Z herstel je de hele selectie.
+- Kopieer instellingen met ⌘C, selecteer de doelfoto’s en druk op ⌘V. Kies per instelling of per groep wat je wilt overnemen.
+- Open Sneltoetsen met ⌥⌘K. Houd de aanwijzer boven een knop om de huidige sneltoets te zien.
+]]></description>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v0.3.0/Literoom-0.3.0-macOS.zip" length="12669274" type="application/octet-stream" sparkle:edSignature="osvlvdgPMEX30t+igcR3rMxjFV90UZS5emOoJIlPq/oYWgQc1PjwIZIFgkf2qNx/qAK0Qlx80gGHzlxBvIItAg=="></enclosure>
+        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 8lLl5UmUoXvrTov5FuYXT3Iz3QA0bXEoSljPqjEuPJORZYfDpar8Ly7rteMEKVy9zah33OFu+prBtsW1uk3hBA==
-length: 534
+edSignature: RDQakcNc08eNlOXXAg2Qqdju8NvERkXwg1ZqnVnd8fO5CZqrGZj2iLlNThxKxiV26bplCy/Er6kg7MK/lbqMAQ==
+length: 1917
 -->
