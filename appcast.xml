@@ -5,49 +5,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>0.5.0</title>
-            <pubDate>Fri, 25 Dec 2026 23:07:18 +0100</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <title>1.0.0</title>
+            <pubDate>Sat, 26 Dec 2026 01:46:02 +0100</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Literoom 0.5.0
+            <description sparkle:format="markdown"><![CDATA[## Literoom 1.0.0
 
-- Pick a neutral gray or white area with the eyedropper next to **Color** to set white balance. The **Color Mixer** eyedropper samples individual colors. Adjust the range for each sample.
-- In **Color Mixer**, choose one of eight color ranges and adjust its hue, saturation or luminance. For greener yellows, choose yellow and move **Hue** to the right.
-- Press **R** to crop, rotate or flip a photo. Drag the curved degree scale below the crop to adjust the angle against a fine grid.
-- Adjust grid opacity under **Grid**. Use **⌘Z** and **⇧⌘Z** to undo and redo individual changes while cropping.
-- Click two points on the horizon, refine them by dragging or using the arrow keys, then choose **Apply horizon**. Reopen the line later with **Edit horizon**.
-- Browse RAW photos with an immediate preview while the full image develops, even when zoomed in.
-- Pinch to resize grid thumbnails or zoom in the editor. Pan with two fingers. Press **⌘0** to fit and recenter.
-- Open Eyes to detect pupils on your Mac. Preview masks, drag their handles to resize and rotate, or restore the detected eyes.
-- Bypass any inspector section without losing its settings. Press or release Command at any point during a drag to change precision. Click a value to type, press Tab to advance and double-click the slider knob to reset.
-- Auto Adjust checks highlight detail and color casts for a more neutral result. Batch edits refresh visible thumbnails first.
-- Automatic Profile now uses the offline Lensfun database for recognized RAW camera and lens combinations when macOS has no profile.
-- Press **D** to estimate and reduce noise separately for each selected photo. Undo the whole batch with **⌘Z**.
-- Fine-tune luminance, color noise and detail while viewing the result at actual size with **Space**.
-- Choose **Noise Reduction Only** when copying adjustments between photos.
+- Use **File → Back Up Catalog…** to save edits, masks, star ratings and flags for every folder. Keep a separate backup of your original photos.
+- Resize the mask brush or eraser with `[` and `]`. Start a stroke in the margin to paint along an edge. Keyboard shortcuts now have their own undo and redo history.
+- Use **Smart Selection** next to the filters to group similar photos and check sharpness, exposure and possible blinks. Right-click a stack to review its members or choose a different cover. Your ratings stay intact.
+- Select multiple flags and combine them with a minimum rating and edited status. In **Smart Selection**, match all or any of the selected checks.
+- In **Format**, pair RAW and JPEG files to show, edit and export the RAW once.
+- Press **A** to match exposure, contrast, white balance and saturation to a reference photo. You can apply light and color separately.
+- Choose **Add Mask** in the inspector. Adjust subjects, backgrounds, people, faces, skin, lips, hair, eyes, skies, gradients and color or luminance ranges. Refine the selection with a brush and reuse the inspector’s controls on each mask.
+- Try **Tone Curve**, **Color Grading** and **Effects**. Double-click a color wheel handle to reset that wheel. Press **J** to check for clipping.
+- Paint and erase masks with live feedback. Increase **Feather** up to 300 for softer edges. Click the trash icon or press **⌫** to delete the active mask. Hold **⌘** while dragging a slider for fine control even at the edge of the screen.
+- Open **Retouch** to heal or clone a spot. Drag the white source or green target circle for a live clone preview.
 
 ## Nederlands
 
-- Stel de witbalans in met de pipet naast **Kleur**. Klik op een neutraal grijs of wit vlak. Met de pipet naast **Kleurenmixer** kies je specifieke kleuren en stel je per kleur het bereik in.
-- Kies in de **Kleurenmixer** een van de acht kleurgroepen. Pas de kleurtoon, verzadiging of luminantie aan. Kies bijvoorbeeld geel en schuif **Kleurtoon** naar rechts om het groener te maken.
-- Druk op **R** om uit te snijden, te draaien of te spiegelen. Sleep de gradenboog onder het kader om de foto met behulp van het fijne raster recht te zetten.
-- Stel de dekking van het raster in onder **Raster**. Gebruik **⌘Z** en **⇧⌘Z** om tijdens het uitsnijden afzonderlijke wijzigingen terug te draaien en opnieuw uit te voeren.
-- Klik op twee punten op de horizon, stel ze bij met de muis of de pijltjestoetsen en kies **Horizon toepassen**. Via **Horizon bewerken** kun je de lijn later opnieuw aanpassen.
-- Bij het bladeren verschijnt ook ingezoomd een voorvertoning terwijl de volledige RAW-foto wordt ontwikkeld.
-- Knijp om de miniaturen in het raster te vergroten of te verkleinen of om in de editor te zoomen. Veeg met twee vingers om de foto te verschuiven. Met **⌘0** past de hele foto weer gecentreerd in beeld.
-- Open Ogen om de pupillen op je Mac te laten detecteren. Toon de maskers, pas met de handgrepen de grootte en draaihoek aan of herstel de gedetecteerde ogen.
-- Schakel secties uit zonder instellingen te verliezen. Druk tijdens het slepen op ⌘ voor fijnafstemming en laat los voor normale snelheid. Klik op een waarde om te typen, druk op Tab voor de volgende en dubbelklik op de schuifknop om de standaardwaarde te herstellen.
-- Automatisch corrigeren controleert hooglichtdetail en kleurzweem voor een neutraler resultaat. Bij groepsbewerkingen krijgen zichtbare miniaturen voorrang.
-- Automatisch profiel gebruikt de offline Lensfun-database voor herkende RAW-combinaties van camera en lens als macOS geen profiel heeft.
-- Druk op **D** om ruis per geselecteerde foto te meten en te verminderen. Met **⌘Z** draai je de hele bewerking terug.
-- Stel luminantie, kleurruis en detailbehoud bij. Met **Spatie** bekijk je het resultaat op ware grootte.
-- Kies **Alleen ruisreductie** om die instellingen over te nemen van een andere foto.
+- Kies **Archief → Reservekopie van catalogus maken…** om de bewerkingen, maskers, sterren en markeringen van alle mappen te bewaren. Maak apart een reservekopie van je originele foto’s.
+- Met `[` en `]` maak je het penseel of de gum kleiner en groter. Begin een streek in de marge om langs de rand te schilderen. De sneltoetseditor heeft een eigen geschiedenis voor ongedaan maken en opnieuw uitvoeren.
+- Gebruik **Slimme selectie** naast de filters om vergelijkbare foto’s te groeperen. Controleer scherpte, belichting en mogelijke knippers. Klik met rechts op een stapel om de foto’s te bekijken of zelf de bovenste te kiezen. Je beoordelingen blijven behouden.
+- Combineer meerdere markeringen met een minimumaantal sterren en de bewerkingsstatus. Kies in **Slimme selectie** of alle voorwaarden moeten gelden of minstens één.
+- Koppel RAW en JPEG via **Formaat** om de RAW één keer te bekijken, bewerken en exporteren.
+- Druk op **A** om belichting, contrast, witbalans en verzadiging af te stemmen op een referentiefoto. Je kunt licht en kleur afzonderlijk toepassen.
+- Kies **Masker toevoegen** in de inspector. Bewerk onderwerpen, achtergronden, personen, gezichten, huid, lippen, haar, ogen, lucht, verlopen en kleur- of luminantiebereiken. Verfijn de selectie met het penseel en gebruik dezelfde regelaars op elk masker.
+- Probeer **Tooncurve**, **Kleurgradatie** en **Effecten**. Dubbelklik op de greep van een kleurwiel om dat wiel terug te zetten. Druk op **J** om verlies van detail te controleren.
+- Je ziet penseel- en gumstreken direct op het masker. Verhoog **Doezelaar** tot 300 voor zachtere randen. Klik op de prullenbak of druk op **⌫** om het actieve masker te verwijderen. Houd **⌘** ingedrukt terwijl je een regelaar versleept om ook aan de schermrand nauwkeurig door te slepen.
+- Open **Retoucheren** om een plek te repareren of klonen. Bij het klonen volgt de voorvertoning de witte broncirkel en de groene doelcirkel.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v0.5.0/Literoom-0.5.0-macOS.zip" length="14074366" type="application/octet-stream" sparkle:edSignature="deyIL73j7Iw6pTYxv2t+3jcCkbIsMstuN//hYDZX6ROUNGtNooCXGUubRBf/kS5XAfoAdG6obtEFkY1h3EnpDg=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.0.0/Literoom-1.0.0-macOS.zip" length="14714802" type="application/octet-stream" sparkle:edSignature="Ct5rT3l/qC5f7wdDYh18pFxeeex4c5VAkqkbX6k+G0dLCcSNjnMyHeXCI5BS3EFIn3bJo3G8nhy2bf2EAHHrCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q4qkiKe8B+Luq8lJlCGtwBAsFHcu7Se6DV/lTJBjseo36aXK5E4ylnG6C+jro33Uk+pWlthCVm3KSoVjuhE3Cw==
-length: 5402
+edSignature: xkkjxrN98Cmva6S+Y64LEv0LBWz7NbDVjls8WcwP3FPs9Swksh6Ya/RglzZy5RcMhw5LCHjWAWNSxeY00Y7sDw==
+length: 4872
 -->
