@@ -1,0 +1,9 @@
+We maken een brede uitsnede van dit landschap. Druk op R. Kies de verhouding en sleep binnen het kader om de compositie te bepalen.
+
+Sleep de boog onder het kader om de foto te draaien. Houd Command vast voor kleine stapjes. Onder Raster kies je hoe sterk de lijnen zichtbaar zijn.
+
+Voor een precieze correctie gebruik je de waterlijn. Kies Horizon tekenen en klik links op de waterkant.
+
+Klik verder naar rechts op dezelfde lijn. Versleep een eindpunt of gebruik de pijltjestoetsen. Met Tab wissel je tussen de punten.
+
+Kies Horizon toepassen en controleer de uitsnede. Met Command Z kun je nog een stap terug. Klik op Gereed. Wil je later iets bijstellen? Open dan opnieuw de uitsnede en kies Horizon bewerken.

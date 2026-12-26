@@ -1,0 +1,87 @@
+1
+00:00:00,550 --> 00:00:03,590
+De laatste stap is samenhang in de serie.
+
+2
+00:00:03,590 --> 00:00:06,940
+Selecteer de foto’s die je
+wilt aanpassen en druk op A.
+
+3
+00:00:07,110 --> 00:00:09,860
+Kies een bewerkt voorbeeld
+met vergelijkbaar licht.
+
+4
+00:00:09,910 --> 00:00:12,300
+Kies licht, kleur of allebei.
+
+5
+00:00:12,710 --> 00:00:16,460
+Literoom berekent per foto een
+correctie en laat het voorbeeld intact.
+
+6
+00:00:16,790 --> 00:00:18,460
+Is er maar één foto zichtbaar?
+
+7
+00:00:18,470 --> 00:00:21,340
+Dan geeft A een neutrale
+automatische correctie.
+
+8
+00:00:21,750 --> 00:00:24,220
+Open de export met Shift Command E.
+
+9
+00:00:24,550 --> 00:00:27,020
+Kies voor delen bijvoorbeeld JPEG.
+
+10
+00:00:27,350 --> 00:00:30,460
+Stel de kwaliteit en de lengte
+van de langste zijde in.
+
+11
+00:00:30,550 --> 00:00:33,660
+Voor verdere bewerking kun je
+kiezen voor een zestienbits TIFF.
+
+12
+00:00:33,990 --> 00:00:36,540
+Literoom bewaart je
+bewerkingen automatisch.
+
+13
+00:00:36,630 --> 00:00:39,940
+Kies onder Archief voor een
+reservekopie van de catalogus.
+
+14
+00:00:39,990 --> 00:00:43,020
+Daarin staan ook je maskers,
+sterren en bestandspaden.
+
+15
+00:00:43,270 --> 00:00:45,540
+Bewaar de originele foto’s apart.
+
+16
+00:00:45,670 --> 00:00:48,340
+Wil je vaker exporteren
+met een andere toets?
+
+17
+00:00:48,390 --> 00:00:51,100
+Open de sneltoetsen met Option Command K.
+
+18
+00:00:51,350 --> 00:00:54,300
+Klik op de combinatie en
+druk je nieuwe toetsen in.
+
+19
+00:00:54,310 --> 00:00:57,580
+Command Z herstelt hier alleen
+wijzigingen aan sneltoetsen.

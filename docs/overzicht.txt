@@ -1,25 +1,19 @@
-Open een map met RAW-bestanden of oefen met de voorbeeldserie. Je originelen blijven intact.
+Na een reis kom je thuis met honderden foto’s. Hoe kies je de beste? Open je map in Literoom. Koppel dubbele opnamen en geef je favorieten sterren.
 
-In Literoom kies je welke bestandsformaten je wilt openen.
+Slimme selectie groepeert vergelijkbare beelden. Controleer de scherpte en kies de mooiste uit elke stapel.
 
-Druk op G voor het raster. Kies met P en keur af met X.
+Kies een uitsnede en zet de horizon recht met twee klikken.
 
-Geef sterren, ga automatisch door en filter op favorieten.
+Stel de belichting en de witbalans in. Maak het gras groener zonder de lucht te veranderen.
 
-Met F zie je het scherpstelpunt van de camera. Een geel kader geeft een schatting aan.
+Geef de schaduwen wat blauw en de hooglichten warmte. Verfijn het contrast met de tooncurve en voeg een subtiel vignet toe.
 
-Met A corrigeer je licht en levendigheid per foto, ook bij een selectie.
+Met een masker bewerk je alleen de lucht, een gezicht of zelfs de pupillen. Retoucheer vlekjes en verminder ruis.
 
-Met E open je de editor. Verfijn licht en kleur met de regelaars.
+Sleep de lijn over de foto om het verschil te zien.
 
-Gebruik een lensprofiel of corrigeer vervorming en randlicht zelf.
+Stem de serie af op je favoriete foto. Je kunt ook alleen de lenscorrectie overnemen.
 
-Met B zie je het origineel. Met C vergelijk je langs een schuiflijn.
+Exporteer je selectie en maak een reservekopie van je catalogus. Je originelen blijven intact.
 
-Met V vergelijk je naast elkaar. Spatie toont de ware grootte.
-
-Neem bijvoorbeeld alleen de lenscorrectie over. Command Z herstelt de hele selectie.
-
-In de instellingen beheer je taal, updates en sneltoetsen.
-
-Kies de afmetingen en doelmap. Exporteer als JPEG, HEIC, PNG of zestienbits TIFF.
+In de instellingen regel je taal, updates en sneltoetsen.

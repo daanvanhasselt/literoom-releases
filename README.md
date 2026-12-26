@@ -14,22 +14,31 @@ Literoom checks for signed updates and downloads them automatically by default. 
 
 ## Videolessen in het Nederlands
 
-[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Doorzoek de vier lessen met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
+[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.0.0** in 8 minuten en 53 seconden. Doorzoek alle 61 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
 
 | Les | Duur | Onderwerpen | Transcript |
 | --- | ---: | --- | --- |
-| [Literoom in één minuut](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:04 | Bestandsformaten, scherpstelpunten, automatische correctie en export | [Tekst](docs/overzicht.txt) |
-| [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 0:24 | Markeren, sterren geven en filteren | [Tekst](docs/les-01.txt) |
-| [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:30 | Belichting, kleur en de schuiflijn | [Tekst](docs/les-02.txt) |
-| [Pas alleen lenscorrectie toe](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:33 | Instellingen selectief overnemen en exporteren | [Tekst](docs/les-03.txt) |
+| [Literoom in één minuut](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 0:57 | Van de eerste selectie tot export en reservekopie | [Tekst](docs/overzicht.txt) |
+| [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 0:55 | RAW + JPEG koppelen, vlaggen, sterren, slimme selectie en scherpstelpunten | [Tekst](docs/les-01.txt) |
+| [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:41 | Belichting, precisie, getallen invoeren, vergelijken en zoomen | [Tekst](docs/les-02.txt) |
+| [Pas alleen lenscorrectie toe](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:47 | Lensprofielen, instellingen kopiëren en selectief toepassen | [Tekst](docs/les-03.txt) |
+| [Zet de horizon recht](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 0:46 | Uitsnijden, gradenboog, raster en horizonlijn | [Tekst](docs/les-04.txt) |
+| [Stuur één kleur bij](https://daanvanhasselt.github.io/literoom-releases/#les-05) | 0:45 | Witbalans, pipetten, kleurenmixer en puntkleuren | [Tekst](docs/les-05.txt) |
+| [Geef het landschap meer diepte](https://daanvanhasselt.github.io/literoom-releases/#les-06) | 0:44 | Tooncurve, kleurgradatie, effecten en detailverlies | [Tekst](docs/les-06.txt) |
+| [Bewerk alleen de lucht](https://daanvanhasselt.github.io/literoom-releases/#les-07) | 0:47 | Maskers, schilderen, gummen en zachte randen | [Tekst](docs/les-07.txt) |
+| [Verfijn de pupillen](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 0:44 | Oogdetectie, vorm, positie en correcties per oog | [Tekst](docs/les-08.txt) |
+| [Verwijder vlekjes en ruis](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 0:49 | Klonen, repareren en ruisreductie | [Tekst](docs/les-09.txt) |
+| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 0:58 | Licht en kleur afstemmen, export, catalogus en sneltoetsen | [Tekst](docs/les-10.txt) |
 
-Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar.
+Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. De eerdere leslinks blijven werken. Tijdcodes van voor 1.0.0 kunnen naar een ander fragment verwijzen.
+
+De lessen gebruiken de reisfoto’s uit de app, een [Sony RX100-voorbeeld van raw.pixls.us](https://raw.pixls.us/) en het [NASA-portret uit scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
 
 ## Quick start
 
 - Open photos or folders with **⌘O**. Subfolders are included. Use **G** for the grid and **E** to edit.
 - Use **Format** to show one or more file types in a mixed folder. You can combine this with ratings and flags.
-- Press **A** to adjust light and vibrance separately for each selected photo. Press **⌘Z** to undo the whole batch.
+- Press **A** to match light and color to a reference photo. With only one photo visible, **A** applies a neutral automatic correction. Press **⌘Z** to undo the whole batch.
 - Press **F** to show confirmed Canon EOS focus points in mint green. A dashed yellow box marks an estimated area of sharp detail when camera data is missing.
 - Use **P** to pick, **X** to reject, **U** to clear and **0–5** to rate.
 - Use **B** for the original, **C** for the split view and **V** for side-by-side comparison.
@@ -45,6 +54,6 @@ Your originals stay on disk. Literoom keeps ratings, adjustments and file paths 
 
 [Download Literoom voor Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest). Sluit Literoom, pak het zipbestand uit en sleep de app naar Programma’s.
 
-Literoom is een RAW-editor voor macOS 14 en hoger. Via **Instellingen → Algemeen** kies je de taal. Standaard volgt Literoom de taal van je Mac en gebruikt het Engels als terugvaloptie. Met **⌘O** open je een map, met **G** bekijk je het raster en met **E** bewerk je de foto. Met **Formaat** combineer je meerdere bestandstypen met vlaggen en sterren. Druk op **A** voor een automatische correctie per foto en op **F** voor de scherpstelpunten. Een geel kader geeft een geschatte scherptezone aan.
+Literoom is een RAW-editor voor macOS 14 en hoger. Via **Instellingen → Algemeen** kies je de taal. Standaard volgt Literoom de taal van je Mac en gebruikt het Engels als terugvaloptie. Met **⌘O** open je een map, met **G** bekijk je het raster en met **E** bewerk je de foto. Met **Formaat** combineer je meerdere bestandstypen met vlaggen en sterren. Koppel RAW en JPEG met dezelfde basisnaam in dezelfde map om alleen de RAW te zien. Druk op **A** om licht en kleur af te stemmen op een voorbeeldfoto. Als er maar één foto zichtbaar is, geeft **A** een neutrale automatische correctie. Druk op **F** voor de scherpstelpunten. Een geel kader geeft een geschatte scherptezone aan.
 
 Vergelijk met **B**, **C** of **V**. Met **⌘C** kopieer je instellingen en met **⌘V** kies je wat je wilt toepassen. Gebruik **⇧⌘S** om binnen je selectie te synchroniseren, **⇧⌘E** om te exporteren en **⌥⌘K** om sneltoetsen aan te passen. Je originelen blijven intact. Automatische updates beheer je via **Literoom → Instellingen → Updates**.

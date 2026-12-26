@@ -1,0 +1,9 @@
+De laatste stap is samenhang in de serie. Selecteer de foto’s die je wilt aanpassen en druk op A. Kies een bewerkt voorbeeld met vergelijkbaar licht.
+
+Kies licht, kleur of allebei. Literoom berekent per foto een correctie en laat het voorbeeld intact. Is er maar één foto zichtbaar? Dan geeft A een neutrale automatische correctie.
+
+Open de export met Shift Command E. Kies voor delen bijvoorbeeld JPEG. Stel de kwaliteit en de lengte van de langste zijde in. Voor verdere bewerking kun je kiezen voor een zestienbits TIFF.
+
+Literoom bewaart je bewerkingen automatisch. Kies onder Archief voor een reservekopie van de catalogus. Daarin staan ook je maskers, sterren en bestandspaden. Bewaar de originele foto’s apart.
+
+Wil je vaker exporteren met een andere toets? Open de sneltoetsen met Option Command K. Klik op de combinatie en druk je nieuwe toetsen in. Command Z herstelt hier alleen wijzigingen aan sneltoetsen.

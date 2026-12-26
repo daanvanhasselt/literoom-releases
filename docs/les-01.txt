@@ -1,7 +1,11 @@
-Kies een map met foto’s. Literoom neemt ook alle submappen mee.
+Open met Command O de map van je reis. Heb je elke foto dubbel opgenomen? Vink bij het openen beide formaten aan.
 
-Kies een foto met P en keur af met X. U wist de markering. Afgekeurde foto’s blijven op schijf.
+Kies bij Formaat voor koppelen. Bij dezelfde naam in dezelfde map zie je nu alleen de ruwe opname. Wil je de andere versie bewerken? Vink dan alleen JPEG aan.
 
-Beoordeel met de cijfertoetsen. Met de knop rechts van de sterren ga je daarna meteen door.
+Open het raster met G. Kies met P, keur af met X en wis de vlag met U. Geef met de cijfers sterren. Een afgekeurde foto blijft op je schijf.
 
-Open het filter bovenaan en kies Gekozen. Nu zie je alleen de twee foto’s met een vlag.
+Vink bovenaan meerdere markeringen aan. Kies bijvoorbeeld alle foto’s met minstens vier sterren die je nog wilt beoordelen of al hebt gekozen.
+
+Klik op de stapeltjes en kies Analyseer. Toon de beste foto per stapel. Met Alle voorwaarden moet een foto aan elk aangevinkt criterium voldoen.
+
+Ga met E naar de editor en druk op F. Een geel stippelkader is een schatting. Mintgroene kaders komen uit de camera.

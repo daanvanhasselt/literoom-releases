@@ -1,0 +1,73 @@
+1
+00:00:00,550 --> 00:00:02,620
+Dit landschap mist wat contrast.
+
+2
+00:00:02,950 --> 00:00:04,300
+Open de tooncurve.
+
+3
+00:00:04,470 --> 00:00:07,820
+Trek het tweede punt iets omlaag
+en het vierde iets omhoog.
+
+4
+00:00:08,150 --> 00:00:11,420
+Zo worden donkere delen dieper
+en lichte delen helderder.
+
+5
+00:00:11,830 --> 00:00:13,500
+Open Kleurgradatie.
+
+6
+00:00:13,590 --> 00:00:16,740
+Sleep de greep voor de schaduwen
+een klein stukje naar blauw.
+
+7
+00:00:16,790 --> 00:00:18,540
+Geef de hooglichten wat oranje.
+
+8
+00:00:18,870 --> 00:00:21,100
+Hoe verder van het midden,
+hoe sterker de kleur.
+
+9
+00:00:21,430 --> 00:00:22,780
+Is de kleur te sterk?
+
+10
+00:00:22,870 --> 00:00:26,060
+Dubbelklik op de greep om alleen
+dat wiel terug te zetten.
+
+11
+00:00:26,230 --> 00:00:30,150
+Bij Effecten kun je de textuur
+versterken en korrel toevoegen.
+
+12
+00:00:30,150 --> 00:00:32,820
+Met een licht vignet trek je
+de aandacht naar het midden.
+
+13
+00:00:32,870 --> 00:00:35,740
+Controleer met J of er
+detail verloren gaat.
+
+14
+00:00:35,830 --> 00:00:38,390
+Blauw waarschuwt voor
+dichtgelopen schaduwen,
+
+15
+00:00:38,390 --> 00:00:40,580
+rood voor uitgebeten hooglichten.
+
+16
+00:00:40,710 --> 00:00:43,340
+Druk nog eens op J om de
+waarschuwing te verbergen.

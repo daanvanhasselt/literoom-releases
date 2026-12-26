@@ -1,9 +1,9 @@
-Kies eerst je bronfoto. Corrigeer de vervorming en maak zo nodig de hoeken lichter met Randlicht.
+De hoeken van deze foto zijn donker. Bij een ondersteunde ruwe opname kun je een automatisch lensprofiel gebruiken. Literoom zoekt eerst bij macOS en daarna bij Lensfun.
 
-Houd Command ingedrukt voor losse foto’s of Shift voor een reeks. Pas toe opent de instellingen.
+Hier werken we met een JPEG. Licht de hoeken handmatig op en controleer de randen. Kopieer de instellingen met Command C.
 
-Controleer de bestandsnaam bovenaan. Kies hier de bewerkte foto die als voorbeeld dient.
+Selecteer de andere foto’s die met dezelfde lens zijn gemaakt. Gebruik Command voor losse foto’s of Shift voor een reeks.
 
-Klik op Alleen lenscorrectie en daarna op Pas toe. Licht en kleur blijven op elke andere foto intact.
+Druk op Command V. Vink alleen de lenscorrectie aan en kies Pas toe. Zo houdt iedere foto zijn eigen belichting en kleur.
 
-Open de export met Shift Command E. Kies JPEG en de gewenste kwaliteit. Kies daarna je doelmap.
+Zit je voorbeeld al in de selectie? Open dan met Shift Command S het venster om te synchroniseren. Kies de bron en wat je wilt overnemen. Command Z draait de hele stap terug.

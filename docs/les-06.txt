@@ -1,0 +1,9 @@
+Dit landschap mist wat contrast. Open de tooncurve. Trek het tweede punt iets omlaag en het vierde iets omhoog. Zo worden donkere delen dieper en lichte delen helderder.
+
+Open Kleurgradatie. Sleep de greep voor de schaduwen een klein stukje naar blauw. Geef de hooglichten wat oranje. Hoe verder van het midden, hoe sterker de kleur.
+
+Is de kleur te sterk? Dubbelklik op de greep om alleen dat wiel terug te zetten.
+
+Bij Effecten kun je de textuur versterken en korrel toevoegen. Met een licht vignet trek je de aandacht naar het midden.
+
+Controleer met J of er detail verloren gaat. Blauw waarschuwt voor dichtgelopen schaduwen, rood voor uitgebeten hooglichten. Druk nog eens op J om de waarschuwing te verbergen.

@@ -1,7 +1,9 @@
-Pas belichting en contrast aan. Klik op een getal om die regelaar weer op nul te zetten.
+De voorgrond is wat donker. Sleep Belichting naar rechts. Houd halverwege Command ingedrukt voor kleinere stappen. Laat de toets los om weer sneller te werken.
 
-Schuif Temperatuur naar rechts. Je ziet de foto tijdens het slepen warmer worden. Verhoog Levendigheid om zachte kleuren te versterken.
+Klik voor een exacte waarde op het getal. Typ je correctie en ga met Tab verder. Klik met Option op het getal om de standaardwaarde terug te zetten.
 
-Druk op C. Links staat het origineel. Rechts zie je de bewerking. Versleep de grens om één detail te beoordelen.
+Geef de kleuren iets meer levendigheid. Vink Kleur even uit om alleen die ingreep te controleren. Met B zie je het origineel.
 
-Druk op V en daarna op de spatiebalk voor ware grootte. Sleep om beide foto’s tegelijk te verplaatsen.
+Druk op C. Sleep de scheidingslijn over de donkere delen. Zie je nu meer detail in de voorgrond?
+
+Druk op V voor beide versies naast elkaar. Zoom met twee vingers en veeg om te verschuiven. Met Command nul past alles weer in beeld.

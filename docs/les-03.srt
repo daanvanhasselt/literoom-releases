@@ -1,48 +1,67 @@
 1
-00:00:00,550 --> 00:00:02,460
-Kies eerst je bronfoto.
+00:00:00,550 --> 00:00:03,070
+De hoeken van deze foto zijn donker.
 
 2
-00:00:02,550 --> 00:00:06,740
-Corrigeer de vervorming en maak zo
-nodig de hoeken lichter met Randlicht.
+00:00:03,070 --> 00:00:07,750
+Bij een ondersteunde ruwe opname kun je
+een automatisch lensprofiel gebruiken.
 
 3
-00:00:06,870 --> 00:00:10,940
-Houd Command ingedrukt voor losse
-foto’s of Shift voor een reeks.
+00:00:07,750 --> 00:00:11,430
+Literoom zoekt eerst bij
+macOS en daarna bij Lensfun.
 
 4
-00:00:11,030 --> 00:00:13,260
-Pas toe opent de instellingen.
+00:00:11,430 --> 00:00:13,180
+Hier werken we met een JPEG.
 
 5
-00:00:13,350 --> 00:00:15,340
-Controleer de bestandsnaam bovenaan.
+00:00:13,350 --> 00:00:16,540
+Licht de hoeken handmatig
+op en controleer de randen.
 
 6
-00:00:15,590 --> 00:00:18,300
-Kies hier de bewerkte foto
-die als voorbeeld dient.
+00:00:16,630 --> 00:00:18,860
+Kopieer de instellingen met Command C.
 
 7
-00:00:18,550 --> 00:00:21,900
-Klik op Alleen lenscorrectie
-en daarna op Pas toe.
+00:00:19,270 --> 00:00:22,660
+Selecteer de andere foto’s die
+met dezelfde lens zijn gemaakt.
 
 8
-00:00:22,310 --> 00:00:25,340
-Licht en kleur blijven op
-elke andere foto intact.
+00:00:22,710 --> 00:00:26,540
+Gebruik Command voor losse
+foto’s of Shift voor een reeks.
 
 9
-00:00:25,430 --> 00:00:28,060
-Open de export met Shift Command E.
+00:00:26,710 --> 00:00:28,140
+Druk op Command V.
 
 10
-00:00:28,150 --> 00:00:30,580
-Kies JPEG en de gewenste kwaliteit.
+00:00:28,470 --> 00:00:31,580
+Vink alleen de lenscorrectie
+aan en kies Pas toe.
 
 11
-00:00:30,630 --> 00:00:32,220
-Kies daarna je doelmap.
+00:00:31,910 --> 00:00:34,980
+Zo houdt iedere foto zijn
+eigen belichting en kleur.
+
+12
+00:00:35,110 --> 00:00:36,900
+Zit je voorbeeld al in de selectie?
+
+13
+00:00:36,950 --> 00:00:40,620
+Open dan met Shift Command S het
+venster om te synchroniseren.
+
+14
+00:00:40,870 --> 00:00:43,100
+Kies de bron en wat je wilt overnemen.
+
+15
+00:00:43,350 --> 00:00:45,820
+Command Z draait de hele stap terug.
