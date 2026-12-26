@@ -10,15 +10,17 @@ A lightweight, non-destructive RAW editor for macOS 14 and later on Apple silico
 2. Quit Literoom, unzip the archive and move Literoom to Applications.
 3. Launch Literoom and press **⌘O** to open photos or a folder. You can also try the sample photos.
 
-Literoom checks for signed updates and downloads them automatically by default. Change these options under **Literoom → Settings → Updates**. You can also choose **Check for Updates…** in the application menu.
+Literoom automatically checks for signed updates. You choose when to install an update. Turn automatic checks on or off under **Literoom → Settings → Updates**. You can also choose **Check for Updates…** in the application menu.
+
+Under **Settings → General**, language and appearance follow macOS by default. You can override either preference independently.
 
 ## Videolessen in het Nederlands
 
-[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.1.0** in 10 minuten en 31 seconden. Doorzoek alle 73 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
+[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.2.0** in 10 minuten en 31 seconden. Doorzoek alle 73 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
 
 | Les | Duur | Onderwerpen | Transcript |
 | --- | ---: | --- | --- |
-| [Literoom in één minuut](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 0:59 | Van de eerste selectie tot export en reservekopie | [Tekst](docs/overzicht.txt) |
+| [Literoom in één minuut](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 0:59 | Van selectie en export tot taal, weergave en sneltoetsen | [Tekst](docs/overzicht.txt) |
 | [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 1:06 | RAW + JPEG koppelen, schermvullend beoordelen, slimme selectie en scherpstelpunten | [Tekst](docs/les-01.txt) |
 | [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:53 | Precisie, waarden invoeren, correcties tijdelijk uitschakelen en vergelijken | [Tekst](docs/les-02.txt) |
 | [Pas alleen lenscorrectie toe](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:47 | Lensprofielen, instellingen kopiëren en selectief toepassen | [Tekst](docs/les-03.txt) |
@@ -30,7 +32,7 @@ Literoom checks for signed updates and downloads them automatically by default. 
 | [Verwijder vlekjes en ruis](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:07 | Klonen, repareren en ruis verminderen op ISO 3200 | [Tekst](docs/les-09.txt) |
 | [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:09 | Referentie kopiëren, filmstrip, licht en kleur afstemmen, export en reservekopie | [Tekst](docs/les-10.txt) |
 
-Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. De eerdere leslinks blijven werken. Tijdcodes van voor 1.1.0 kunnen naar een ander fragment verwijzen.
+Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. De eerdere leslinks blijven werken. Tijdcodes van voor 1.2.0 kunnen naar een ander fragment verwijzen.
 
 De lessen gebruiken de reisfoto’s uit de app, een [Sony RX100-voorbeeld van raw.pixls.us](https://raw.pixls.us/), een [NASA-nachtopname op ISO 3200 uit rawpy](https://github.com/letmaik/rawpy/blob/main/test/iss030e122639.NEF) en het [NASA-portret uit scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
 
@@ -49,12 +51,12 @@ De lessen gebruiken de reisfoto’s uit de app, een [Sony RX100-voorbeeld van ra
 
 ## Privacy
 
-Your originals stay on disk. Literoom keeps ratings, adjustments and file paths in your local Application Support folder. It only needs access to the photos and export locations you select. Update checks contact GitHub. RAW decoding and automatic lens correction depend on macOS and the camera file.
+Your originals stay on disk. Literoom keeps ratings, adjustments and file paths in your local Application Support folder. It only needs access to the photos and export locations you select. Local diagnostics use Apple’s unified log for version numbers and technical events without recording filenames, paths or photo content. Update checks contact GitHub. RAW decoding and automatic lens correction depend on macOS and the camera file.
 
 ## Nederlands
 
 [Download Literoom voor Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest). Sluit Literoom, pak het zipbestand uit en sleep de app naar Programma’s.
 
-Literoom is een RAW-editor voor macOS 14 en hoger. Via **Instellingen → Algemeen** kies je de taal. Standaard volgt Literoom de taal van je Mac en gebruikt het Engels als terugvaloptie. Met **⌘O** open je een map, met **G** bekijk je het raster en met **E** bewerk je de foto. Druk op **⇧F** om schermvullend te bladeren en op **Esc** om terug te keren. Met **Formaat** combineer je meerdere bestandstypen met vlaggen en sterren. Koppel RAW en JPEG met dezelfde basisnaam in dezelfde map om alleen de RAW te zien. Druk op **A** om licht en kleur af te stemmen. Kies een referentie in de filmstrip of kopieer de referentie met **⌘C** voordat je de doelfoto’s selecteert. Bij één zichtbare foto zonder andere gekopieerde referentie geeft **A** een neutrale automatische correctie. Druk op **F** voor de scherpstelpunten. Een geel kader geeft een geschatte scherptezone aan.
+Literoom is een RAW-editor voor macOS 14 en hoger. Via **Instellingen → Algemeen** kies je de taal en de weergave. Standaard volgt Literoom de taal van je Mac en gebruikt het Engels als terugvaloptie. Met **⌘O** open je een map, met **G** bekijk je het raster en met **E** bewerk je de foto. Druk op **⇧F** om schermvullend te bladeren en op **Esc** om terug te keren. Met **Formaat** combineer je meerdere bestandstypen met vlaggen en sterren. Koppel RAW en JPEG met dezelfde basisnaam in dezelfde map om alleen de RAW te zien. Druk op **A** om licht en kleur af te stemmen. Kies een referentie in de filmstrip of kopieer de referentie met **⌘C** voordat je de doelfoto’s selecteert. Bij één zichtbare foto zonder andere gekopieerde referentie geeft **A** een neutrale automatische correctie. Druk op **F** voor de scherpstelpunten. Een geel kader geeft een geschatte scherptezone aan.
 
-Vergelijk met **B**, **C** of **V**. Schakel bovenaan de inspector tussen histogram, golfvorm en RGB-parade. Houd **⌘** ingedrukt tijdens het slepen om de tooncurve of kleurwielen nauwkeuriger in te stellen. Met **⌘C** kopieer je instellingen en met **⌘V** kies je wat je wilt toepassen. Gebruik **⇧⌘S** om binnen je selectie te synchroniseren, **⇧⌘E** om te exporteren en **⌥⌘K** om sneltoetsen aan te passen. Je originelen blijven intact. Automatische updates beheer je via **Literoom → Instellingen → Updates**.
+Vergelijk met **B**, **C** of **V**. Schakel bovenaan de inspector tussen histogram, golfvorm en RGB-parade. Houd **⌘** ingedrukt tijdens het slepen om de tooncurve of kleurwielen nauwkeuriger in te stellen. Met **⌘C** kopieer je instellingen en met **⌘V** kies je wat je wilt toepassen. Gebruik **⇧⌘S** om binnen je selectie te synchroniseren, **⇧⌘E** om te exporteren en **⌥⌘K** om sneltoetsen aan te passen. Je originelen blijven intact. Automatische updatecontroles beheer je via **Literoom → Instellingen → Updates**.
