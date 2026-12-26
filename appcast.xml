@@ -5,35 +5,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.1.0</title>
-            <pubDate>Sat, 26 Dec 2026 17:14:01 +0100</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <title>1.2.0</title>
+            <pubDate>Sat, 26 Dec 2026 18:42:55 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Literoom 1.1.0
+            <description sparkle:format="markdown"><![CDATA[## English
 
-- Press **⇧F** to review photos full screen. Use **←** and **→** to browse, rate or flag photos, then press **Esc** to return.
-- Copy a reference with **⌘C**, select your target photos and press **A** to match light and color. Choose another reference in the searchable filmstrip with a click or the arrow keys. **⌘V** still pastes settings.
-- Keep the histogram in view while scrolling. Switch between RGB, luminance, individual channels, waveform and RGB parade.
-- Reduce high ISO noise with stronger, detail-aware noise reduction. Auto Denoise now takes the camera’s ISO into account when available.
-- Pick white balance from more highlights and shadows. The eyedropper checks nearby pixels when your sample lacks detail. New crops preserve the original aspect ratio by default.
-- Hold **⌘** at any point during a drag for finer control of curves, color wheels, masks, retouching and crop handles.
-- Toggle sections to compare recent edits faster. Longer previews show a progress bar below the photo with an estimated time remaining when available.
+- Choose System, Light or Dark under Settings → General. Appearance and language follow your Mac independently unless you choose otherwise.
+- Keyboard shortcuts are grouped by task. If a shortcut is already taken, you can reassign it and undo the move in one step.
+- Undo and Redo now name the edit. When you type in a field, they apply to the text.
+- Literoom checks for signed updates by default. You choose when to install them.
+- Local diagnostics record the app version and technical errors and recoveries without photo names, paths or image content.
 
 ## Nederlands
 
-- Druk op **⇧F** om foto’s schermvullend te bekijken. Blader met **←** en **→**, geef sterren of markeer foto’s en keer terug met **Esc**.
-- Kopieer een referentie met **⌘C**, selecteer je doelfoto’s en druk op **A** om licht en kleur af te stemmen. Kies in de doorzoekbare filmstrip een andere referentie met een klik of de pijltjestoetsen. Met **⌘V** plak je nog steeds instellingen.
-- Het histogram blijft zichtbaar tijdens het scrollen. Kies RGB, luminantie, een afzonderlijk kleurkanaal, een golfvorm of de RGB-parade.
-- De ruisreductie onderdrukt meer ruis bij hoge ISO en houdt rekening met fijne details. De automatische stand gebruikt de ISO-waarde als de camera die heeft opgeslagen.
-- De witbalanspipet werkt op meer lichte en donkere vlakken. Bij onvoldoende detail kijkt hij ook naar pixels vlak rond je klik. Nieuwe uitsneden behouden standaard de originele beeldverhouding.
-- Houd **⌘** tijdens het slepen ingedrukt voor extra precisie bij tooncurven, kleurwielen, maskers, retouches en uitsneden.
-- Schakel secties sneller aan en uit om recente bewerkingen te vergelijken. Bij langere berekeningen verschijnt onder de foto een voortgangsbalk met waar mogelijk een schatting van de resterende tijd.
+- Kies Systeem, Licht of Donker via Instellingen → Algemeen. Weergave en taal volgen je Mac totdat je zelf een andere keuze maakt.
+- Sneltoetsen staan per taak gegroepeerd. Een bezette combinatie kun je opnieuw toewijzen en in één stap terugzetten.
+- In het menu zie je welke bewerking je ongedaan maakt of opnieuw uitvoert. Tijdens het typen gelden die acties voor de tekst.
+- Literoom controleert standaard op ondertekende updates. Je kiest zelf wanneer je ze installeert.
+- Lokale diagnostiek registreert de appversie, technische fouten en herstel zonder fotonamen, paden of beeldinhoud.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.1.0/Literoom-1.1.0-macOS.zip" length="14924222" type="application/octet-stream" sparkle:edSignature="7NyzKypvbEPK/mwDg6vKRl+viAao8Zb+zCKAm6UjdOssVL6Izj+v9ljQAfTid12Wqpkz8VwHuruwcwvscmlVCA=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.2.0/Literoom-1.2.0-macOS.zip" length="14965606" type="application/octet-stream" sparkle:edSignature="ODc7feHChn1xvHlKaWOWP5fZ7ZnJ6gc9dIksVJbXk66alQarNCQNhVi30wQ+EZ8TuwlrL0CaqbURZVIWZ7kSCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: O+8iLooELMA1Gv2Bdhl0Ae75eI7Nqgnbmm76KkFw4WlpRTCi41wtBQos55NRP4010evM27NVsdOYVp0pWRbbDw==
-length: 3562
+edSignature: xQ6oKZLUMyGDeai+uAbGEnwjiW8K/knE8IlhRom+NwihtW1KDJMq9qmm7WXOjDpnm8XVP4mfi0XbQx84fLp7Cw==
+length: 2410
 -->
