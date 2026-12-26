@@ -5,31 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.2.0</title>
-            <pubDate>Sat, 26 Dec 2026 18:42:55 +0100</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <title>1.3.0</title>
+            <pubDate>Sat, 26 Dec 2026 19:04:06 +0100</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Choose System, Light or Dark under Settings → General. Appearance and language follow your Mac independently unless you choose otherwise.
-- Keyboard shortcuts are grouped by task. If a shortcut is already taken, you can reassign it and undo the move in one step.
-- Undo and Redo now name the edit. When you type in a field, they apply to the text.
-- Literoom checks for signed updates by default. You choose when to install them.
-- Local diagnostics record the app version and technical errors and recoveries without photo names, paths or image content.
+- Open **Literoom → About Literoom → Changelog** to see what changed in each version, starting with the latest.
+- Click a version or use the arrow keys to browse. The full history is available offline in English and Dutch.
+- The window shows your installed version and build number. Open **Credits** for acknowledgments and licenses.
 
 ## Nederlands
 
-- Kies Systeem, Licht of Donker via Instellingen → Algemeen. Weergave en taal volgen je Mac totdat je zelf een andere keuze maakt.
-- Sneltoetsen staan per taak gegroepeerd. Een bezette combinatie kun je opnieuw toewijzen en in één stap terugzetten.
-- In het menu zie je welke bewerking je ongedaan maakt of opnieuw uitvoert. Tijdens het typen gelden die acties voor de tekst.
-- Literoom controleert standaard op ondertekende updates. Je kiest zelf wanneer je ze installeert.
-- Lokale diagnostiek registreert de appversie, technische fouten en herstel zonder fotonamen, paden of beeldinhoud.
+- Bekijk via **Literoom → Over Literoom → Wijzigingen** wat er per versie is veranderd. De nieuwste versie staat bovenaan.
+- Klik op een versie of blader met de pijltjestoetsen. De volledige geschiedenis is offline beschikbaar in het Nederlands en Engels.
+- Bovenaan zie je de geïnstalleerde versie en het buildnummer. Onder **Credits** vind je de bronvermeldingen en licenties.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.2.0/Literoom-1.2.0-macOS.zip" length="14965606" type="application/octet-stream" sparkle:edSignature="ODc7feHChn1xvHlKaWOWP5fZ7ZnJ6gc9dIksVJbXk66alQarNCQNhVi30wQ+EZ8TuwlrL0CaqbURZVIWZ7kSCg=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.3.0/Literoom-1.3.0-macOS.zip" length="15029834" type="application/octet-stream" sparkle:edSignature="LW0XWTScc/iGPMQCCVFvsKIIxJ77RkH8Yxy3XKiCsFsjkqzG5Fl/0EYUdoG+qWx1YVYaI0aGo4htb//hdTqIBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xQ6oKZLUMyGDeai+uAbGEnwjiW8K/knE8IlhRom+NwihtW1KDJMq9qmm7WXOjDpnm8XVP4mfi0XbQx84fLp7Cw==
-length: 2410
+edSignature: Oh8Nkk+t7OVPhh/qshIys4OreI4qfY3zxV49H9D8xVtKqDYTlc38E/2KxK5kFPOjun3MbmP7+n7NrSBh0TTbDg==
+length: 1979
 -->
