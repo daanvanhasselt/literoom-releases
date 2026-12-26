@@ -9,3 +9,5 @@ Open de export met Shift Command E. Kies voor delen bijvoorbeeld JPEG. Stel de k
 Literoom bewaart je bewerkingen automatisch. Kies onder Archief voor een reservekopie van de catalogus. Daarin staan ook je maskers, sterren en bestandspaden. Bewaar de originele foto’s apart.
 
 Wil je vaker exporteren met een andere toets? Open de sneltoetsen met Option Command K. Klik op de combinatie en druk je nieuwe toetsen in. Command Z herstelt hier alleen wijzigingen aan sneltoetsen.
+
+Benieuwd wat er nieuw is? Kies Over Literoom en blader met de pijltjestoetsen door de versies.

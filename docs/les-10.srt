@@ -107,3 +107,12 @@ druk je nieuwe toetsen in.
 Command Z herstelt hier alleen
 wijzigingen aan sneltoetsen.
 
+25
+00:01:08,142 --> 00:01:09,572
+Benieuwd wat er nieuw is?
+
+26
+00:01:09,662 --> 00:01:13,812
+Kies Over Literoom en blader met de
+pijltjestoetsen door de versies.
+
