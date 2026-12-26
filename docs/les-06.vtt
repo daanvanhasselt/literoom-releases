@@ -1,75 +1,100 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:02.620
-Dit landschap mist wat contrast.
-
-2
-00:00:02.950 --> 00:00:04.300
+00:00:00.550 --> 00:00:01.980
 Open de tooncurve.
 
-3
-00:00:04.470 --> 00:00:07.820
+2
+00:00:02.230 --> 00:00:05.740
 Trek het tweede punt iets omlaag
 en het vierde iets omhoog.
 
+3
+00:00:05.990 --> 00:00:08.220
+Zo krijgt dit landschap meer contrast.
+
 4
-00:00:08.150 --> 00:00:11.420
-Zo worden donkere delen dieper
-en lichte delen helderder.
+00:00:08.390 --> 00:00:11.900
+Houd tijdens het slepen Command
+ingedrukt voor kleinere stappen.
 
 5
-00:00:11.830 --> 00:00:13.500
-Open Kleurgradatie.
+00:00:11.910 --> 00:00:13.980
+Het histogram blijft bovenaan staan.
 
 6
-00:00:13.590 --> 00:00:16.740
-Sleep de greep voor de schaduwen
-een klein stukje naar blauw.
+00:00:14.310 --> 00:00:18.390
+Kies daar Luminantie voor de
+helderheid of Golfvorm om te
 
 7
-00:00:16.790 --> 00:00:18.540
-Geef de hooglichten wat oranje.
+00:00:18.390 --> 00:00:21.830
+zien waar in de foto de lichte
+en donkere delen zitten.
 
 8
-00:00:18.870 --> 00:00:21.100
-Hoe verder van het midden,
-hoe sterker de kleur.
+00:00:21.830 --> 00:00:24.460
+Links in de grafiek is links in de foto.
 
 9
-00:00:21.430 --> 00:00:22.780
-Is de kleur te sterk?
+00:00:24.630 --> 00:00:28.860
+De RGB-parade zet rood,
+groen en blauw naast elkaar.
 
 10
-00:00:22.870 --> 00:00:26.060
+00:00:29.190 --> 00:00:31.980
+Zo zie je of één kanaal
+de bovengrens raakt.
+
+11
+00:00:32.070 --> 00:00:34.380
+Je kunt ook één kleur apart bekijken.
+
+12
+00:00:34.550 --> 00:00:39.580
+Sleep bij Kleurgradatie de schaduwen iets
+naar blauw en de hooglichten naar oranje.
+
+13
+00:00:39.990 --> 00:00:43.900
+Ook hier kun je Command tijdens het
+slepen indrukken en weer loslaten.
+
+14
+00:00:44.070 --> 00:00:45.340
+Is de kleur te sterk?
+
+15
+00:00:45.510 --> 00:00:48.620
 Dubbelklik op de greep om alleen
 dat wiel terug te zetten.
 
-11
-00:00:26.230 --> 00:00:30.150
+16
+00:00:48.790 --> 00:00:52.740
 Bij Effecten kun je de textuur
 versterken en korrel toevoegen.
 
-12
-00:00:30.150 --> 00:00:32.820
+17
+00:00:52.870 --> 00:00:55.700
 Met een licht vignet trek je
 de aandacht naar het midden.
 
-13
-00:00:32.870 --> 00:00:35.740
+18
+00:00:55.830 --> 00:00:58.740
 Controleer met J of er
 detail verloren gaat.
 
-14
-00:00:35.830 --> 00:00:38.390
+19
+00:00:58.870 --> 00:01:01.590
 Blauw waarschuwt voor
 dichtgelopen schaduwen,
 
-15
-00:00:38.390 --> 00:00:40.580
+20
+00:01:01.590 --> 00:01:03.860
 rood voor uitgebeten hooglichten.
 
-16
-00:00:40.710 --> 00:00:43.340
+21
+00:01:03.990 --> 00:01:06.620
 Druk nog eens op J om de
 waarschuwing te verbergen.
+

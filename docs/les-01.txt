@@ -4,6 +4,8 @@ Kies bij Formaat voor koppelen. Bij dezelfde naam in dezelfde map zie je nu alle
 
 Open het raster met G. Kies met P, keur af met X en wis de vlag met U. Geef met de cijfers sterren. Een afgekeurde foto blijft op je schijf.
 
+Druk op Shift F om de foto schermvullend te bekijken. Blader met de pijltjestoetsen. Beweeg de aanwijzer naar de onderrand voor de bediening. Met Escape keer je terug.
+
 Vink bovenaan meerdere markeringen aan. Kies bijvoorbeeld alle foto’s met minstens vier sterren die je nog wilt beoordelen of al hebt gekozen.
 
 Klik op de stapeltjes en kies Analyseer. Toon de beste foto per stapel. Met Alle voorwaarden moet een foto aan elk aangevinkt criterium voldoen.

@@ -1,88 +1,94 @@
 1
-00:00:00,550 --> 00:00:03,700
+00:00:00,550 --> 00:00:03,420
 Na een reis kom je thuis
 met honderden foto’s.
 
 2
-00:00:03,750 --> 00:00:04,860
+00:00:03,670 --> 00:00:04,780
 Hoe kies je de beste?
 
 3
-00:00:05,270 --> 00:00:06,900
-Open je map in Literoom.
+00:00:05,190 --> 00:00:08,300
+Open je map in Literoom en
+koppel dubbele opnamen.
 
 4
-00:00:06,950 --> 00:00:10,190
-Koppel dubbele opnamen en
-geef je favorieten sterren.
-
-5
-00:00:10,190 --> 00:00:12,900
+00:00:08,390 --> 00:00:11,220
 Slimme selectie groepeert
 vergelijkbare beelden.
 
+5
+00:00:11,350 --> 00:00:12,620
+Controleer de scherpte.
+
 6
-00:00:12,950 --> 00:00:16,430
-Controleer de scherpte en kies
-de mooiste uit elke stapel.
+00:00:12,870 --> 00:00:15,660
+Blader schermvullend en
+geef je favorieten sterren.
 
 7
-00:00:16,430 --> 00:00:19,910
+00:00:15,910 --> 00:00:19,100
 Kies een uitsnede en zet de
 horizon recht met twee klikken.
 
 8
-00:00:19,910 --> 00:00:22,190
+00:00:19,430 --> 00:00:21,500
 Stel de belichting en de witbalans in.
 
 9
-00:00:22,190 --> 00:00:24,910
+00:00:21,750 --> 00:00:24,380
 Maak het gras groener zonder
 de lucht te veranderen.
 
 10
-00:00:24,910 --> 00:00:28,070
-Geef de schaduwen wat blauw
-en de hooglichten warmte.
+00:00:24,630 --> 00:00:27,940
+Controleer de belichting in
+het histogram of de golfvorm.
 
 11
-00:00:28,070 --> 00:00:31,990
-Verfijn het contrast met de tooncurve
-en voeg een subtiel vignet toe.
+00:00:27,990 --> 00:00:30,140
+Verfijn het contrast met de tooncurve.
 
 12
-00:00:31,990 --> 00:00:36,350
-Met een masker bewerk je alleen de lucht,
-een gezicht of zelfs de pupillen.
+00:00:30,390 --> 00:00:33,870
+Geef de schaduwen wat blauw en
+voeg een subtiel vignet toe.
 
 13
-00:00:36,350 --> 00:00:39,020
-Retoucheer vlekjes en verminder ruis.
+00:00:33,870 --> 00:00:37,430
+Bewerk met maskers de lucht,
+een gezicht of de pupillen.
 
 14
-00:00:39,030 --> 00:00:41,830
+00:00:37,430 --> 00:00:40,150
+Retoucheer vlekjes en verminder ruis.
+
+15
+00:00:40,150 --> 00:00:43,030
 Sleep de lijn over de foto
 om het verschil te zien.
 
-15
-00:00:41,830 --> 00:00:44,350
-Stem de serie af op je favoriete foto.
-
 16
-00:00:44,350 --> 00:00:47,100
+00:00:43,030 --> 00:00:46,110
+Stem licht en kleur af
+op een gekopieerde foto.
+
+17
+00:00:46,110 --> 00:00:48,780
 Je kunt ook alleen de
 lenscorrectie overnemen.
 
-17
-00:00:47,150 --> 00:00:50,750
+18
+00:00:48,830 --> 00:00:52,350
 Exporteer je selectie en maak een
 reservekopie van je catalogus.
 
-18
-00:00:50,750 --> 00:00:52,750
+19
+00:00:52,350 --> 00:00:54,350
 Je originelen blijven intact.
 
-19
-00:00:52,750 --> 00:00:56,540
+20
+00:00:54,350 --> 00:00:57,980
 In de instellingen regel je taal,
 updates en sneltoetsen.
+

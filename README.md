@@ -14,25 +14,25 @@ Literoom checks for signed updates and downloads them automatically by default. 
 
 ## Videolessen in het Nederlands
 
-[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.0.0** in 8 minuten en 53 seconden. Doorzoek alle 61 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
+[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.1.0** in 10 minuten en 31 seconden. Doorzoek alle 73 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
 
 | Les | Duur | Onderwerpen | Transcript |
 | --- | ---: | --- | --- |
-| [Literoom in één minuut](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 0:57 | Van de eerste selectie tot export en reservekopie | [Tekst](docs/overzicht.txt) |
-| [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 0:55 | RAW + JPEG koppelen, vlaggen, sterren, slimme selectie en scherpstelpunten | [Tekst](docs/les-01.txt) |
-| [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:41 | Belichting, precisie, getallen invoeren, vergelijken en zoomen | [Tekst](docs/les-02.txt) |
+| [Literoom in één minuut](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 0:59 | Van de eerste selectie tot export en reservekopie | [Tekst](docs/overzicht.txt) |
+| [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 1:06 | RAW + JPEG koppelen, schermvullend beoordelen, slimme selectie en scherpstelpunten | [Tekst](docs/les-01.txt) |
+| [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:53 | Precisie, waarden invoeren, correcties tijdelijk uitschakelen en vergelijken | [Tekst](docs/les-02.txt) |
 | [Pas alleen lenscorrectie toe](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:47 | Lensprofielen, instellingen kopiëren en selectief toepassen | [Tekst](docs/les-03.txt) |
-| [Zet de horizon recht](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 0:46 | Uitsnijden, gradenboog, raster en horizonlijn | [Tekst](docs/les-04.txt) |
-| [Stuur één kleur bij](https://daanvanhasselt.github.io/literoom-releases/#les-05) | 0:45 | Witbalans, pipetten, kleurenmixer en puntkleuren | [Tekst](docs/les-05.txt) |
-| [Geef het landschap meer diepte](https://daanvanhasselt.github.io/literoom-releases/#les-06) | 0:44 | Tooncurve, kleurgradatie, effecten en detailverlies | [Tekst](docs/les-06.txt) |
+| [Zet de horizon recht](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 0:57 | Originele verhouding, gradenboog, raster en horizonlijn | [Tekst](docs/les-04.txt) |
+| [Stuur één kleur bij](https://daanvanhasselt.github.io/literoom-releases/#les-05) | 0:55 | Witbalans meten, pipetten, kleurenmixer en puntkleuren | [Tekst](docs/les-05.txt) |
+| [Geef het landschap meer diepte](https://daanvanhasselt.github.io/literoom-releases/#les-06) | 1:07 | Tooncurve, golfvorm, RGB-parade, kleurgradatie en effecten | [Tekst](docs/les-06.txt) |
 | [Bewerk alleen de lucht](https://daanvanhasselt.github.io/literoom-releases/#les-07) | 0:47 | Maskers, schilderen, gummen en zachte randen | [Tekst](docs/les-07.txt) |
 | [Verfijn de pupillen](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 0:44 | Oogdetectie, vorm, positie en correcties per oog | [Tekst](docs/les-08.txt) |
-| [Verwijder vlekjes en ruis](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 0:49 | Klonen, repareren en ruisreductie | [Tekst](docs/les-09.txt) |
-| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 0:58 | Licht en kleur afstemmen, export, catalogus en sneltoetsen | [Tekst](docs/les-10.txt) |
+| [Verwijder vlekjes en ruis](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:07 | Klonen, repareren en ruis verminderen op ISO 3200 | [Tekst](docs/les-09.txt) |
+| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:09 | Referentie kopiëren, filmstrip, licht en kleur afstemmen, export en reservekopie | [Tekst](docs/les-10.txt) |
 
-Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. De eerdere leslinks blijven werken. Tijdcodes van voor 1.0.0 kunnen naar een ander fragment verwijzen.
+Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. De eerdere leslinks blijven werken. Tijdcodes van voor 1.1.0 kunnen naar een ander fragment verwijzen.
 
-De lessen gebruiken de reisfoto’s uit de app, een [Sony RX100-voorbeeld van raw.pixls.us](https://raw.pixls.us/) en het [NASA-portret uit scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
+De lessen gebruiken de reisfoto’s uit de app, een [Sony RX100-voorbeeld van raw.pixls.us](https://raw.pixls.us/), een [NASA-nachtopname op ISO 3200 uit rawpy](https://github.com/letmaik/rawpy/blob/main/test/iss030e122639.NEF) en het [NASA-portret uit scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
 
 ## Quick start
 

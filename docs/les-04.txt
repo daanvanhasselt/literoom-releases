@@ -1,4 +1,6 @@
-We maken een brede uitsnede van dit landschap. Druk op R. Kies de verhouding en sleep binnen het kader om de compositie te bepalen.
+Druk op R. Een nieuwe uitsnede staat op Origineel. De verhouding van de foto blijft dus gelijk. Kies Vrij als je de breedte en hoogte apart wilt aanpassen.
+
+Kies voor dit landschap zestien bij negen. Versleep een hoek om het kader te verkleinen. Sleep binnen het kader om de compositie te bepalen.
 
 Sleep de boog onder het kader om de foto te draaien. Houd Command vast voor kleine stapjes. Onder Raster kies je hoe sterk de lijnen zichtbaar zijn.
 

@@ -1,6 +1,8 @@
-De laatste stap is samenhang in de serie. Selecteer de foto’s die je wilt aanpassen en druk op A. Kies een bewerkt voorbeeld met vergelijkbaar licht.
+Kies een bewerkte foto met vergelijkbaar licht en druk op Command C. Literoom onthoudt de bewerkingen van dat moment, ook als je naar een andere map gaat.
 
-Kies licht, kleur of allebei. Literoom berekent per foto een correctie en laat het voorbeeld intact. Is er maar één foto zichtbaar? Dan geeft A een neutrale automatische correctie.
+Selecteer de doelfoto’s en druk op A. Je voorbeeld staat al klaar. Voor een andere referentie scrol je door de filmstrip of gebruik je de pijltjestoetsen. Je kunt ook zoeken op bestandsnaam.
+
+Kies licht, kleur of allebei en bevestig. Literoom corrigeert elke doelfoto apart. De referentie blijft ongewijzigd. Met Command Z draai je de hele stap terug.
 
 Open de export met Shift Command E. Kies voor delen bijvoorbeeld JPEG. Stel de kwaliteit en de lengte van de langste zijde in. Voor verdere bewerking kun je kiezen voor een zestienbits TIFF.
 

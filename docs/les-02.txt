@@ -2,7 +2,11 @@ De voorgrond is wat donker. Sleep Belichting naar rechts. Houd halverwege Comman
 
 Klik voor een exacte waarde op het getal. Typ je correctie en ga met Tab verder. Klik met Option op het getal om de standaardwaarde terug te zetten.
 
-Geef de kleuren iets meer levendigheid. Vink Kleur even uit om alleen die ingreep te controleren. Met B zie je het origineel.
+Geef de kleuren iets meer levendigheid. Kijk vooral naar de voorgrond.
+
+Vink Kleur uit. Je ziet nu de foto zonder die kleurcorrectie. De belichting blijft gelijk.
+
+Vink Kleur weer aan. Literoom hergebruikt recente beelden. Duurt het langer, dan verschijnt onder de foto een voortgangsbalk. Met B zie je het origineel.
 
 Druk op C. Sleep de scheidingslijn over de donkere delen. Zie je nu meer detail in de voorgrond?
 

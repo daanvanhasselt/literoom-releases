@@ -1,6 +1,10 @@
-Dit landschap mist wat contrast. Open de tooncurve. Trek het tweede punt iets omlaag en het vierde iets omhoog. Zo worden donkere delen dieper en lichte delen helderder.
+Open de tooncurve. Trek het tweede punt iets omlaag en het vierde iets omhoog. Zo krijgt dit landschap meer contrast. Houd tijdens het slepen Command ingedrukt voor kleinere stappen.
 
-Open Kleurgradatie. Sleep de greep voor de schaduwen een klein stukje naar blauw. Geef de hooglichten wat oranje. Hoe verder van het midden, hoe sterker de kleur.
+Het histogram blijft bovenaan staan. Kies daar Luminantie voor de helderheid of Golfvorm om te zien waar in de foto de lichte en donkere delen zitten. Links in de grafiek is links in de foto.
+
+De RGB-parade zet rood, groen en blauw naast elkaar. Zo zie je of één kanaal de bovengrens raakt. Je kunt ook één kleur apart bekijken.
+
+Sleep bij Kleurgradatie de schaduwen iets naar blauw en de hooglichten naar oranje. Ook hier kun je Command tijdens het slepen indrukken en weer loslaten.
 
 Is de kleur te sterk? Dubbelklik op de greep om alleen dat wiel terug te zetten.
 
