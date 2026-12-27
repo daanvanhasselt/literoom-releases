@@ -5,29 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.4.0</title>
-            <pubDate>Sun, 27 Dec 2026 04:47:23 +0100</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <title>1.4.1</title>
+            <pubDate>Sun, 27 Dec 2026 05:33:42 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- **Settings → Diagnostics** lets you share crash reports, technical events and performance measurements with Coulisse. Sharing is off by default. Automatic reports exclude photos, filenames and paths.
-- Send feedback or review a diagnostic report before sharing it with support.
-- Start a temporary live support session with a code. Approve the connection to share new technical events. Close the window to stop.
-- Turning off sharing ends live support and clears unsent diagnostics. Local logging remains available in Console.
+- **Settings → Diagnostics** now includes feature usage. Sharing is off by default. If you shared reports in 1.4.0, turn it on again to continue.
+- Each completed edit counts once. Literoom also records actions such as comparing photos, undoing and redoing. Photos, filenames, paths and adjustment values stay on your Mac.
+- To help pinpoint slowdowns, Literoom measures how long photos take to open and previews take to render, along with CPU time, peak memory and available disk space.
 
 ## Nederlands
 
-- Via **Instellingen → Diagnostiek** kun je crashrapporten, technische gebeurtenissen en prestatiemetingen delen met Coulisse. Delen staat standaard uit. Foto’s, bestandsnamen en paden blijven buiten de automatische rapportage.
-- Stuur feedback of bekijk eerst de inhoud van een diagnostisch rapport voordat je het deelt.
-- Start tijdelijke live ondersteuning met een code. Pas na je akkoord kan de ondersteuning nieuwe technische gebeurtenissen zien. Sluit het venster om te stoppen.
-- Schakel delen uit om live ondersteuning te stoppen en onverstuurde meldingen te wissen. Lokale diagnostiek blijft beschikbaar in Console.
+- Via **Instellingen → Diagnostiek** kun je nu ook delen welke functies je gebruikt. Delen staat standaard uit. Deelde je rapporten in 1.4.0? Zet dit dan opnieuw aan als je wilt blijven delen.
+- Elke afgeronde bewerking telt één keer. Literoom registreert ook acties zoals vergelijken, ongedaan maken en opnieuw uitvoeren. Foto’s, bestandsnamen, paden en ingestelde waarden blijven op je Mac.
+- Om vertragingen te onderzoeken meet Literoom hoe lang het openen van foto’s en het maken van voorvertoningen duurt. Ook meet de app CPU-tijd, piekgeheugen en beschikbare schijfruimte.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.4.0/Literoom-1.4.0-macOS.zip" length="15449467" type="application/octet-stream" sparkle:edSignature="xAlnOVNJhfGQzVg7qfA08muNMKEHe26Sc2BEeatcybM1eLIU8ORTefokt8tHba+6XDxxdC/5a9Rgmo7T57sUCA=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.4.1/Literoom-1.4.1-macOS.zip" length="15465124" type="application/octet-stream" sparkle:edSignature="q5+F/LsoNgPfVLAX7V81eu9vV7uvxbC0CzumCkbb08ERYtPsQ9LKGx6LkbBaJZEZxtQpUsxCi8tvDtBUNzaGDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: a29ds0hll2Iy8frOslm+HjRPBG6P3u0S2O4WCHV/FGaZn6ki9KHnM3jMjQPEjWn6xoTuH9gbVyx6GTReOEQFAg==
-length: 2418
+edSignature: 78vq0YHrz80WSkAzT4uvhSCrC847CBATgx1P/KL8b9jgYc0YpbxJBp02A5/63VUWtKbac5198dHjz/zIXiDHBw==
+length: 2335
 -->
