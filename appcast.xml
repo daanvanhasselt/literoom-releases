@@ -5,27 +5,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.3.0</title>
-            <pubDate>Sat, 26 Dec 2026 19:04:06 +0100</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <title>1.4.0</title>
+            <pubDate>Sun, 27 Dec 2026 04:47:23 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Open **Literoom → About Literoom → Changelog** to see what changed in each version, starting with the latest.
-- Click a version or use the arrow keys to browse. The full history is available offline in English and Dutch.
-- The window shows your installed version and build number. Open **Credits** for acknowledgments and licenses.
+- **Settings → Diagnostics** lets you share crash reports, technical events and performance measurements with Coulisse. Sharing is off by default. Automatic reports exclude photos, filenames and paths.
+- Send feedback or review a diagnostic report before sharing it with support.
+- Start a temporary live support session with a code. Approve the connection to share new technical events. Close the window to stop.
+- Turning off sharing ends live support and clears unsent diagnostics. Local logging remains available in Console.
 
 ## Nederlands
 
-- Bekijk via **Literoom → Over Literoom → Wijzigingen** wat er per versie is veranderd. De nieuwste versie staat bovenaan.
-- Klik op een versie of blader met de pijltjestoetsen. De volledige geschiedenis is offline beschikbaar in het Nederlands en Engels.
-- Bovenaan zie je de geïnstalleerde versie en het buildnummer. Onder **Credits** vind je de bronvermeldingen en licenties.
+- Via **Instellingen → Diagnostiek** kun je crashrapporten, technische gebeurtenissen en prestatiemetingen delen met Coulisse. Delen staat standaard uit. Foto’s, bestandsnamen en paden blijven buiten de automatische rapportage.
+- Stuur feedback of bekijk eerst de inhoud van een diagnostisch rapport voordat je het deelt.
+- Start tijdelijke live ondersteuning met een code. Pas na je akkoord kan de ondersteuning nieuwe technische gebeurtenissen zien. Sluit het venster om te stoppen.
+- Schakel delen uit om live ondersteuning te stoppen en onverstuurde meldingen te wissen. Lokale diagnostiek blijft beschikbaar in Console.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.3.0/Literoom-1.3.0-macOS.zip" length="15029834" type="application/octet-stream" sparkle:edSignature="LW0XWTScc/iGPMQCCVFvsKIIxJ77RkH8Yxy3XKiCsFsjkqzG5Fl/0EYUdoG+qWx1YVYaI0aGo4htb//hdTqIBg=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.4.0/Literoom-1.4.0-macOS.zip" length="15449467" type="application/octet-stream" sparkle:edSignature="xAlnOVNJhfGQzVg7qfA08muNMKEHe26Sc2BEeatcybM1eLIU8ORTefokt8tHba+6XDxxdC/5a9Rgmo7T57sUCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Oh8Nkk+t7OVPhh/qshIys4OreI4qfY3zxV49H9D8xVtKqDYTlc38E/2KxK5kFPOjun3MbmP7+n7NrSBh0TTbDg==
-length: 1979
+edSignature: a29ds0hll2Iy8frOslm+HjRPBG6P3u0S2O4WCHV/FGaZn6ki9KHnM3jMjQPEjWn6xoTuH9gbVyx6GTReOEQFAg==
+length: 2418
 -->
