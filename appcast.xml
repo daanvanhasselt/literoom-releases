@@ -5,25 +5,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.8.1</title>
-            <pubDate>Sun, 27 Dec 2026 20:43:25 +0100</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <title>1.9.0</title>
+            <pubDate>Sun, 27 Dec 2026 22:15:35 +0100</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Match Light & Color now protects bright areas of the face, even when the reference photo has a much brighter background. Portraits keep more skin detail and natural color.
-- If an earlier match washed out a face, select the same reference and match again with both options enabled. Other edits stay in place.
+- Start browsing large folders sooner. Literoom prioritizes visible thumbnails, keeps previews for your next visit and reuses more work when you zoom or switch photos.
+- Smart Selection analyzes several photos at once and reuses measurements for unchanged files. Progress bars show how far along a task is, with an estimate when the total is unknown.
+- Undo and Redo select the affected photos, even if you have moved on to another image.
+- Double-click a tone curve point to return it to the neutral diagonal without moving the other points.
+- New iris masks follow the eyelids. Choose Eyelids to adjust the upper and lower edges directly on the photo.
 
 ## Nederlands
 
-- Bij het afstemmen van licht en kleur houdt Literoom meer rekening met lichte delen van het gezicht. Zo blijven huidtinten en details beter behouden, ook als de achtergrond van de referentiefoto veel lichter is.
-- Is een gezicht door een eerdere correctie overbelicht geraakt? Kies dezelfde referentiefoto en stem licht en kleur opnieuw af met beide opties aangevinkt. Andere bewerkingen blijven behouden.
+- Je kunt sneller door grote mappen bladeren. Literoom geeft zichtbare miniaturen voorrang, bewaart voorvertoningen voor de volgende keer en hergebruikt ze bij het zoomen en wisselen van foto’s.
+- Slimme selectie analyseert meerdere foto’s tegelijk en hergebruikt de metingen van ongewijzigde bestanden. Voortgangsbalken laten zien hoe ver een taak is. Als het totaal onbekend is, zie je een schatting.
+- Bij ongedaan maken en opnieuw uitvoeren selecteert Literoom de bijbehorende foto’s, ook als je al verder hebt gebladerd.
+- Dubbelklik op een punt in de tooncurve om alleen dat punt terug te zetten op de neutrale diagonaal.
+- Nieuwe irismaskers volgen de oogleden. Kies Oogleden om de boven- en onderrand direct op de foto bij te stellen.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.8.1/Literoom-1.8.1-macOS.zip" length="89256778" type="application/octet-stream" sparkle:edSignature="nwbRhqqAlsRaXpikwO/mJC8Eenj0BvCsvk/o9At52lOA/4L1czlTcrcLwqv475MxSi6RJwVPj+KqOImDIgD1AA=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.9.0/Literoom-1.9.0-macOS.zip" length="92684728" type="application/octet-stream" sparkle:edSignature="14/5tJKY4Xm5JB1uZWyyyqjP7zPS2hJ/SfHV5+sgMBjcP4zWKK3zXh2oRjYiWbUE4q4TQhfths4SyO7JzwioAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: a018R9mWMsAlP38ETAL3parmSnavuVB5Sw/BTnmnyuKWaXYnCU23SB8K6zEmCRbhe9f69c0LOsXnFpcmX0NRAA==
-length: 1976
+edSignature: /82ZZ/v7MHOct6RGA6mZViI+ayb/JdM8bckWsrDExqGq8dcL002MSKvbc1pQgTRZ1d/MfYf+613Fm6JgMKJUAA==
+length: 2661
 -->
