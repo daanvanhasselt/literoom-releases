@@ -5,27 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.9.1</title>
-            <pubDate>Sun, 27 Dec 2026 23:02:42 +0100</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <title>1.9.2</title>
+            <pubDate>Sun, 27 Dec 2026 23:48:35 +0100</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Open Help → Video Tutorials (⌘?) for a new English overview and ten lessons narrated by Chris. Watch offline, search all 98 chapters or click a word in the transcript to jump to that moment.
-- The tutorials now show the English interface and include English captions. Your app language stays the same.
-- Existing lesson links still work. Shared timecodes from the Dutch edition may point to a different moment.
+- Open the grid and Literoom loads the photos on screen first, then prepares thumbnails for the rest of the filtered grid. The bar at the bottom shows progress.
+- Jump to another row and Literoom gives that area priority. Compact previews let you start browsing while sharper versions load.
+- For photos stored online, preloading can trigger downloads before you scroll. Leaving the grid stops preloading.
 
 ## Nederlands
 
-- Via Help → Videolessen (⌘?) vind je een nieuw Engelstalig overzicht en tien lessen, ingesproken door Chris. Kijk offline, doorzoek alle 98 hoofdstukken of klik op een woord in het transcript om daar verder te luisteren.
-- De lessen tonen de Engelse interface en hebben Engelse ondertitels. De taal van je app blijft hetzelfde.
-- Bestaande leslinks blijven werken. Gedeelde tijdcodes uit de Nederlandse editie kunnen naar een ander moment verwijzen.
+- In het raster laadt Literoom eerst de foto’s op je scherm en daarna de miniaturen van alle andere foto’s die door je filters komen. De balk onderaan toont de voortgang.
+- Spring je naar een andere rij, dan krijgt die voorrang. Dankzij compacte voorvertoningen kun je al bladeren terwijl de scherpere beelden laden.
+- Bij online opgeslagen foto’s kan het voorladen downloads starten voordat je scrolt. Zodra je het raster verlaat, stopt het voorladen.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.9.1/Literoom-1.9.1-macOS.zip" length="85112246" type="application/octet-stream" sparkle:edSignature="kPIDs2HpsdTV9jvldOpYxxK/6lT6Jzj5LzpE5y0fosOFKNInyXx1IpMRA1H/FmMZTDV4mjQ6ehaTkIRVWBX0Bw=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.9.2/Literoom-1.9.2-macOS.zip" length="85911076" type="application/octet-stream" sparkle:edSignature="moWynyrtVI2b6AJQbQptH+p1PMUxzKPJUS4AAOaR56MwO1iW245IRAVBEr0fKF5lN0UXbXLXViiHOQYut22SCw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wM6BfnPiI0ojwB5fYgcWix2B8lD9uKPDh5idhTIG2jL2C+v9xa/h05SN7CzWeUMxELdrhVEfZAbEYjYKbtLUBQ==
-length: 2130
+edSignature: rdZLEHQLzLNQfSYpzOeKcGhs6MiZgzvMQwD2xuTWmrobibnmH00CCGK37Rn+t/aNy21RTKD+Sa2//p37smWEAg==
+length: 2123
 -->
