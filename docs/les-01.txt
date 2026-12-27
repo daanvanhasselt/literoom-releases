@@ -17,3 +17,7 @@ Steek je geheugenkaart in je Mac. Kies in het menu Archief voor Kopieer van SD-k
 Met Alle foto’s vind je ook oudere opnames die nog ontbreken. Kies Alleen nieuwere foto’s om verder te gaan na de nieuwste opname in je doelmap.
 
 Klik op Zoek nieuwe foto’s. Literoom vergelijkt de inhoud en slaat identieke bestanden over. Controleer de lijst en klik op Kopieer. De originelen blijven op de kaart.
+
+Klik na het kopiëren op Toon in Literoom. Je wist daarmee de filters en gaat in het raster naar de eerste kopie.
+
+Staat de doelmap al open? Dan verschijnen de foto’s vanzelf, ook in submappen. Hernoem of verwijder je een foto in Finder, dan zie je dat hier terug.

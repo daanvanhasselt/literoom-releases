@@ -27,3 +27,5 @@ Benieuwd wat er nieuw is? Kies Over Literoom en blader met de pijltjestoetsen do
 Delen staat bij Diagnostiek standaard uit. Je kiest zelf of je crashrapporten deelt.
 
 Kopieer foto’s van je geheugenkaart. Literoom slaat dubbele bestanden over, ook als je ze hebt hernoemd.
+
+Nieuwe foto’s verschijnen vanzelf in een geopende map. Ook wijzigingen in Finder zie je meteen terug.

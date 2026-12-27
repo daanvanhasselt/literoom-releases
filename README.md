@@ -8,7 +8,9 @@ A lightweight, non-destructive RAW editor for macOS 14 and later on Apple silico
 
 Choose **File → Copy from SD Card…** (⇧⌘I). Select your card and a destination in Finder, such as a synced Google Drive folder. Choose **All Photos** to include older missing photos or **Newer Photos Only** to use the latest capture date in the destination and its subfolders. Files without capture dates use their modification times.
 
-Literoom needs read access to the card and write access to the destination. It checks files of the same size using SHA-256, skips identical copies even after renaming, and shows the proposed filenames before copying. Checking cloud files may download them. Your sync provider handles uploads.
+Literoom needs read access to the card and write access to the destination. It checks files of the same size using SHA-256, skips identical copies even after renaming, and shows each filename, date, time and size before copying. A clock marks the modification time when the capture date is missing. Checking cloud files may download them. Your sync provider handles uploads.
+
+Open a folder to see new copies and changes from Finder, including changes in subfolders. Your filters still apply. Choose **Show in Literoom** after copying to clear filters and select the first copy in the grid.
 
 ## Installation and updates
 
@@ -24,12 +26,12 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Videolessen in het Nederlands
 
-[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.5.0** in 11 minuten en 43 seconden. Doorzoek alle 81 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
+[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.6.0** in 12 minuten en 6 seconden. Doorzoek alle 84 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
 
 | Les | Duur | Onderwerpen | Transcript |
 | --- | ---: | --- | --- |
-| [Aan de slag met Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:17 | SD-kaart, selectie, export, instellingen, versiegeschiedenis en diagnostiek | [Tekst](docs/overzicht.txt) |
-| [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 1:36 | RAW + JPEG koppelen, slimme selectie, scherpstelpunten en kopiëren vanaf een SD-kaart | [Tekst](docs/les-01.txt) |
+| [Aan de slag met Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:23 | SD-kaart, mappen volgen, selectie, export, instellingen, versiegeschiedenis en diagnostiek | [Tekst](docs/overzicht.txt) |
+| [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 1:53 | RAW + JPEG koppelen, slimme selectie, scherpstelpunten en kopiëren vanaf een SD-kaart | [Tekst](docs/les-01.txt) |
 | [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:53 | Precisie, waarden invoeren, correcties tijdelijk uitschakelen en vergelijken | [Tekst](docs/les-02.txt) |
 | [Pas alleen lenscorrectie toe](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:47 | Lensprofielen, instellingen kopiëren en selectief toepassen | [Tekst](docs/les-03.txt) |
 | [Zet de horizon recht](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 0:57 | Originele verhouding, gradenboog, raster en horizonlijn | [Tekst](docs/les-04.txt) |
@@ -68,6 +70,8 @@ Sharing in **Settings → Diagnostics** is off by default. After upgrading from 
 [Download Literoom voor Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest). Sluit Literoom, pak het zipbestand uit en sleep de app naar Programma’s.
 
 Met **Archief → Kopieer van SD-kaart…** (⇧⌘I) kopieer je foto’s naar een lokale of gesynchroniseerde map. **Alle foto’s** zoekt ook oudere ontbrekende opnames. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in je doelmap en de onderliggende mappen. Identieke bestanden worden in beide gevallen overgeslagen. [Bekijk de uitleg in les 1](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=64.76).
+
+Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in submappen. Je filters blijven actief. Met [Toon in Literoom](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=95.28) wis je na het kopiëren de filters en ga je naar de eerste kopie in het raster.
 
 Via **Literoom → Over Literoom → Wijzigingen** kun je offline door alle versies bladeren. [Bekijk de uitleg in les 10](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=68.04).
 

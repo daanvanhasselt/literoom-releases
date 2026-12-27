@@ -142,3 +142,26 @@ Controleer de lijst en klik op Kopieer.
 00:01:33,169 --> 00:01:35,319
 De originelen blijven op de kaart.
 
+34
+00:01:35,403 --> 00:01:38,273
+Klik na het kopiëren op Toon in Literoom.
+
+35
+00:01:38,523 --> 00:01:42,593
+Je wist daarmee de filters en gaat
+in het raster naar de eerste kopie.
+
+36
+00:01:42,679 --> 00:01:44,309
+Staat de doelmap al open?
+
+37
+00:01:44,359 --> 00:01:47,709
+Dan verschijnen de foto’s
+vanzelf, ook in submappen.
+
+38
+00:01:47,879 --> 00:01:52,029
+Hernoem of verwijder je een foto in
+Finder, dan zie je dat hier terug.
+
