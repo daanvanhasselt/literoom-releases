@@ -36,7 +36,7 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 Kies **Help → Videolessen** (⌘?) in de app voor de lessen bij jouw versie. Ook zoeken, de ondertitels en het interactieve transcript werken zonder internet.
 
-[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.8.0** in 13 minuten en 39 seconden. Doorzoek alle 93 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
+[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.8.1** in 13 minuten en 39 seconden. Doorzoek alle 93 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
 
 | Les | Duur | Onderwerpen | Transcript |
 | --- | ---: | --- | --- |
@@ -50,7 +50,7 @@ Kies **Help → Videolessen** (⌘?) in de app voor de lessen bij jouw versie. O
 | [Bewerk alleen de lucht](https://daanvanhasselt.github.io/literoom-releases/#les-07) | 0:54 | Schilderen, gummen, zachte randen en [wisselen van masker](https://daanvanhasselt.github.io/literoom-releases/#les-07?t=46.28) | [Tekst](docs/les-07.txt) |
 | [Verfijn de iris](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 1:13 | Irismaskers, [alle oogparen](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=56.04) en [één iris afstellen](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=63.6) | [Tekst](docs/les-08.txt) |
 | [Verwijder vlekjes en ruis](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:07 | Klonen, repareren en ruis verminderen op ISO 3200 | [Tekst](docs/les-09.txt) |
-| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:36 | Referentie kopiëren, filmstrip, licht en kleur afstemmen, export, reservekopie, sneltoetsen, versiegeschiedenis en ondersteuning | [Tekst](docs/les-10.txt) |
+| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:36 | Referentie kopiëren, filmstrip, licht en kleur afstemmen bij portretten, export, reservekopie, sneltoetsen, versiegeschiedenis en ondersteuning | [Tekst](docs/les-10.txt) |
 
 Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. Alle leslinks en woordtijdcodes uit versie 1.7.0 blijven werken.
 
