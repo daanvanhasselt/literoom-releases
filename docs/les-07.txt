@@ -1,11 +1,11 @@
-Ik wil de lucht donkerder maken zonder de bergen mee te nemen. Kies bovenaan Masker toevoegen en dan Lucht. Klik op het oog om de selectie in rood te controleren.
+Let's darken the sky without affecting the mountains. Click Add Mask and choose Sky. Click the eye icon to see the selection in red.
 
-Ontbreekt er een stukje? Kies Schilder en strijk eroverheen. Met de linker blokhaak maak je het penseel kleiner. Met de rechter maak je het groter.
+Missed a patch? Choose Paint and brush over it. Press the left bracket key for a smaller brush or the right bracket key for a larger one.
 
-Met de gum haal je overtollig rood van de bergkam. Je mag ook buiten de foto beginnen. Met Command Z draai je één streek terug.
+Use Erase to remove any red spilling over the ridge. You can start outside the photo. Command Z undoes one stroke.
 
-Verhoog de doezelaar om de overgang zachter te maken. Boven de honderd loopt die ook verder buiten de rand. Met Dekking bepaal je de sterkte.
+Increase Feather to soften the transition. Above a hundred, it extends farther past the edge. Adjust Opacity to control the strength.
 
-Verberg het rood en verlaag de belichting. Kijk hoe de bergen hun helderheid behouden. Kies Globaal om weer de hele foto te bewerken. Met de prullenbak verwijder je het geselecteerde masker.
+Hide the red overlay and lower Exposure. Notice how the mountains stay bright. Click Global to edit the whole photo again. The trash button removes the selected mask.
 
-Heb je één masker? Klik op de naam naast Globaal om het weer te bewerken. Bij meerdere maskers kies je uit een lijst.
+With just one mask, click its name next to Global to edit it again. If you have several masks, choose one from the list.

@@ -1,27 +1,27 @@
-Open met Command O de map van je reis. Heb je elke foto dubbel opgenomen? Vink bij het openen beide formaten aan.
+Press Command O to open your travel folder. If you shot RAW and JPEG together, select both formats.
 
-Kies bij Formaat voor koppelen. Bij dezelfde naam in dezelfde map zie je nu alleen de ruwe opname. Wil je de andere versie bewerken? Vink dan alleen JPEG aan.
+Open Format and choose Pair RAW plus JPEG. Files with the same base name in the same folder appear as one RAW photo. To edit the JPEG, select just that format.
 
-Open het raster met G. Kies met P, keur af met X en wis de vlag met U. Geef met de cijfers sterren. Een afgekeurde foto blijft op je schijf.
+Press G for the grid. Pick with P, reject with X, and clear the flag with U. Use the number keys to rate a shot. Rejected photos stay on disk.
 
-Druk op Shift F om de foto schermvullend te bekijken. Blader met de pijltjestoetsen. Beweeg de aanwijzer naar de onderrand voor de bediening. Met Escape keer je terug.
+Press Shift F to fill the screen. Browse with the arrow keys. Move the pointer to the bottom to reveal the controls. Press Escape to return.
 
-Vink bovenaan meerdere markeringen aan. Kies bijvoorbeeld alle foto’s met minstens vier sterren die je nog wilt beoordelen of al hebt gekozen.
+Combine flags at the top. For example, show picked and unflagged photos with at least four stars.
 
-Klik op de stapeltjes en kies Analyseer. Toon de beste foto per stapel. Met Alle voorwaarden moet een foto aan elk aangevinkt criterium voldoen.
+Click the stack icon and choose Analyze. Show the best photo in each stack. Choose Match All to require every filter you checked.
 
-Ga met E naar de editor en druk op F. Een geel stippelkader is een schatting. Mintgroene kaders komen uit de camera.
+Press E to edit, then F to check focus. A dashed yellow box is an estimate. Mint green boxes come from the camera.
 
-Steek je geheugenkaart in je Mac. Kies in het menu Archief voor Kopieer van SD-kaart. Controleer de bron en kies je doelmap, bijvoorbeeld in Google Drive.
+Insert your card. In the File menu, choose Copy from SD Card. Check the source, then pick a destination like your Google Drive folder.
 
-Met Alle foto’s vind je ook oudere opnames die nog ontbreken. Kies Alleen nieuwere foto’s om verder te gaan na de nieuwste opname in je doelmap.
+All Photos includes older shots missing from the folder. Newer Photos Only starts after the most recent shot in the destination.
 
-Klik op Zoek nieuwe foto’s. Literoom vergelijkt de inhoud en slaat identieke bestanden over. Controleer de lijst en klik op Kopieer. De originelen blijven op de kaart.
+Click Check for New Photos. Literoom compares the files and skips identical copies. Review the list and click Copy. The originals stay on the card.
 
-Klik na het kopiëren op Toon in Literoom. Je wist daarmee de filters en gaat in het raster naar de eerste kopie.
+Click Show in Literoom to clear your filters and jump to the first new copy in the grid.
 
-Staat de doelmap al open? Dan verschijnen de foto’s vanzelf, ook in submappen. Hernoem of verwijder je een foto in Finder, dan zie je dat hier terug.
+If the destination is open, new photos appear automatically, even in subfolders. Rename or remove a file in Finder and the grid updates too.
 
-Druk op de letter I om de foto-informatie te bekijken. Zo zie je tijdens het bladeren met welke lens, sluitertijd en welk diafragma je elke foto hebt gemaakt.
+Press I for Photo Info. As you browse, check the lens, shutter speed, and aperture for each shot.
 
-Voeg je later foto’s toe aan de map? Klik opnieuw op Analyseer. Literoom hergebruikt de metingen van ongewijzigde foto’s. De balk laat zien hoe ver je bent.
+Added more photos? Click Analyze again. Literoom reuses measurements for unchanged files. The bar shows your progress.

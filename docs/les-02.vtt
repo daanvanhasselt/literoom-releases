@@ -1,117 +1,108 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:02.470
-De voorgrond is wat donker.
+00:00:00.550 --> 00:00:02.380
+The foreground looks dark.
 
 2
-00:00:02.470 --> 00:00:04.220
-Sleep Belichting naar rechts.
+00:00:02.470 --> 00:00:04.300
+Drag Exposure to the right.
 
 3
-00:00:04.310 --> 00:00:07.630
-Houd halverwege Command
-ingedrukt voor kleinere stappen.
+00:00:04.390 --> 00:00:06.790
+Hold Command halfway
+through the drag for finer
 
 4
-00:00:07.630 --> 00:00:10.030
-Laat de toets los om
-weer sneller te werken.
+00:00:06.790 --> 00:00:09.580
+control, then release
+it to speed up again.
 
 5
-00:00:10.030 --> 00:00:12.420
-Klik voor een exacte waarde op het getal.
+00:00:09.654 --> 00:00:13.444
+For an exact adjustment,
+click the number and type a value.
 
 6
-00:00:12.470 --> 00:00:14.990
-Typ je correctie en ga met Tab verder.
+00:00:13.574 --> 00:00:15.564
+Press Tab for the next field.
 
 7
-00:00:14.990 --> 00:00:18.420
-Klik met Option op het getal om de
-standaardwaarde terug te zetten.
+00:00:15.654 --> 00:00:17.884
+Option-click the number to reset it.
 
 8
-00:00:18.550 --> 00:00:20.910
-Geef de kleuren iets meer levendigheid.
+00:00:17.975 --> 00:00:19.725
+Add a little vibrance.
 
 9
-00:00:20.910 --> 00:00:22.710
-Kijk vooral naar de voorgrond.
+00:00:19.815 --> 00:00:22.445
+Watch how the colors in
+the foreground change.
 
 10
-00:00:22.710 --> 00:00:24.340
-Vink Kleur uit.
+00:00:22.534 --> 00:00:26.004
+Uncheck Color to see the shot
+without that correction.
 
 11
-00:00:24.390 --> 00:00:26.990
-Je ziet nu de foto zonder
-die kleurcorrectie.
+00:00:26.054 --> 00:00:27.964
+The exposure stays the same.
 
 12
-00:00:26.990 --> 00:00:28.630
-De belichting blijft gelijk.
+00:00:28.060 --> 00:00:29.650
+Turn Color back on.
 
 13
-00:00:28.630 --> 00:00:30.310
-Vink Kleur weer aan.
+00:00:29.820 --> 00:00:32.330
+Literoom reuses recent previews.
 
 14
-00:00:30.310 --> 00:00:32.750
-Literoom hergebruikt recente beelden.
+00:00:32.380 --> 00:00:35.170
+A bar below the photo
+shows rendering progress.
 
 15
-00:00:32.750 --> 00:00:36.350
-Duurt het langer, dan verschijnt
-onder de foto een voortgangsbalk.
+00:00:35.420 --> 00:00:37.570
+Press B to see the original.
 
 16
-00:00:36.350 --> 00:00:38.270
-Met B zie je het origineel.
+00:00:37.660 --> 00:00:41.530
+Press C and drag the divider
+across the darker areas.
 
 17
-00:00:38.270 --> 00:00:39.430
-Druk op C.
+00:00:41.580 --> 00:00:43.890
+Can you see more detail
+in the foreground?
 
 18
-00:00:39.430 --> 00:00:42.150
-Sleep de scheidingslijn
-over de donkere delen.
+00:00:43.969 --> 00:00:46.599
+Press V for a side-by-side comparison.
 
 19
-00:00:42.150 --> 00:00:44.190
-Zie je nu meer detail in de voorgrond?
+00:00:46.849 --> 00:00:49.959
+Pinch to zoom and swipe
+with two fingers to pan.
 
 20
-00:00:44.190 --> 00:00:47.110
-Druk op V voor beide
-versies naast elkaar.
+00:00:50.289 --> 00:00:52.999
+Press Command zero to
+fit the photo again.
 
 21
-00:00:47.110 --> 00:00:50.070
-Zoom met twee vingers en
-veeg om te verschuiven.
+00:00:53.074 --> 00:00:54.584
+Already on another photo?
 
 22
-00:00:50.070 --> 00:00:52.620
-Met Command nul past alles weer in beeld.
+00:00:54.834 --> 00:00:57.624
+Press Command Z to undo the last edit.
 
 23
-00:00:52.704 --> 00:00:53.584
-Al verder gebladerd?
+00:00:57.714 --> 00:00:59.984
+Literoom selects the photos it affected.
 
 24
-00:00:53.584 --> 00:00:57.024
-Met Command Z maak je de
-laatste bewerking ongedaan.
-
-25
-00:00:57.024 --> 00:01:00.214
-Literoom selecteert de
-bijbehorende foto’s.
-
-26
-00:01:00.544 --> 00:01:03.894
-Met Shift Command Z voer je
-de bewerking opnieuw uit.
+00:01:00.034 --> 00:01:02.744
+Press Shift Command Z to redo it.
 

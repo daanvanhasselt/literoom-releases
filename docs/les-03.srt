@@ -1,68 +1,64 @@
 1
-00:00:00,550 --> 00:00:03,070
-De hoeken van deze foto zijn donker.
+00:00:00,550 --> 00:00:02,220
+The corners look dark.
 
 2
-00:00:03,070 --> 00:00:07,750
-Bij een ondersteunde ruwe opname kun je
-een automatisch lensprofiel gebruiken.
+00:00:02,630 --> 00:00:05,110
+For supported RAW files,
+Literoom looks for a
 
 3
-00:00:07,750 --> 00:00:11,430
-Literoom zoekt eerst bij
-macOS en daarna bij Lensfun.
+00:00:05,110 --> 00:00:08,940
+lens profile in macOS first,
+then in Lensfun.
 
 4
-00:00:11,430 --> 00:00:13,180
-Hier werken we met een JPEG.
+00:00:09,027 --> 00:00:10,377
+This one's a JPEG.
 
 5
-00:00:13,350 --> 00:00:16,540
-Licht de hoeken handmatig
-op en controleer de randen.
+00:00:10,627 --> 00:00:13,537
+Brighten the corners manually
+and check the edges.
 
 6
-00:00:16,630 --> 00:00:18,860
-Kopieer de instellingen met Command C.
+00:00:13,587 --> 00:00:16,377
+Press Command C to copy the settings.
 
 7
-00:00:19,270 --> 00:00:22,660
-Selecteer de andere foto’s die
-met dezelfde lens zijn gemaakt.
+00:00:16,460 --> 00:00:19,410
+Select the other shots
+taken with the same lens.
 
 8
-00:00:22,710 --> 00:00:26,540
-Gebruik Command voor losse
-foto’s of Shift voor een reeks.
+00:00:19,500 --> 00:00:24,050
+Hold Command to pick individual
+photos or Shift to select a range.
 
 9
-00:00:26,710 --> 00:00:28,140
-Druk op Command V.
+00:00:24,127 --> 00:00:25,477
+Press Command V.
 
 10
-00:00:28,470 --> 00:00:31,580
-Vink alleen de lenscorrectie
-aan en kies Pas toe.
+00:00:25,807 --> 00:00:28,677
+Check only Lens Correction
+and click Apply.
 
 11
-00:00:31,910 --> 00:00:34,980
-Zo houdt iedere foto zijn
-eigen belichting en kleur.
+00:00:28,927 --> 00:00:31,797
+Each photo keeps its
+own exposure and color.
 
 12
-00:00:35,110 --> 00:00:36,900
-Zit je voorbeeld al in de selectie?
+00:00:31,873 --> 00:00:36,623
+If your reference is already selected,
+press Shift Command S to sync.
 
 13
-00:00:36,950 --> 00:00:40,620
-Open dan met Shift Command S het
-venster om te synchroniseren.
+00:00:36,753 --> 00:00:39,143
+Pick the source and the settings to copy.
 
 14
-00:00:40,870 --> 00:00:43,100
-Kies de bron en wat je wilt overnemen.
-
-15
-00:00:43,350 --> 00:00:45,820
-Command Z draait de hele stap terug.
+00:00:39,233 --> 00:00:42,023
+Command Z undoes the entire batch.
 

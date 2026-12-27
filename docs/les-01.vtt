@@ -1,201 +1,182 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:03.180
-Open met Command O de map van je reis.
+00:00:00.550 --> 00:00:03.420
+Press Command O to open
+your travel folder.
 
 2
-00:00:03.430 --> 00:00:05.660
-Heb je elke foto dubbel opgenomen?
+00:00:03.670 --> 00:00:07.900
+If you shot RAW and JPEG together,
+select both formats.
 
 3
-00:00:05.750 --> 00:00:08.060
-Vink bij het openen beide formaten aan.
+00:00:07.982 --> 00:00:11.412
+Open Format and choose
+Pair RAW plus JPEG.
 
 4
-00:00:08.390 --> 00:00:10.380
-Kies bij Formaat voor koppelen.
+00:00:11.742 --> 00:00:16.502
+Files with the same base name in the
+same folder appear as one RAW photo.
 
 5
-00:00:10.710 --> 00:00:14.460
-Bij dezelfde naam in dezelfde map
-zie je nu alleen de ruwe opname.
+00:00:16.502 --> 00:00:19.572
+To edit the JPEG,
+select just that format.
 
 6
-00:00:14.710 --> 00:00:16.460
-Wil je de andere versie bewerken?
+00:00:19.647 --> 00:00:21.557
+Press G for the grid.
 
 7
-00:00:16.470 --> 00:00:18.540
-Vink dan alleen JPEG aan.
+00:00:21.647 --> 00:00:26.237
+Pick with P, reject with X,
+and clear the flag with U.
 
 8
-00:00:18.710 --> 00:00:20.300
-Open het raster met G.
+00:00:26.367 --> 00:00:28.557
+Use the number keys to rate a shot.
 
 9
-00:00:20.630 --> 00:00:24.900
-Kies met P, keur af met
-X en wis de vlag met U.
+00:00:28.607 --> 00:00:30.917
+Rejected photos stay on disk.
 
 10
-00:00:25.030 --> 00:00:26.700
-Geef met de cijfers sterren.
+00:00:30.998 --> 00:00:33.388
+Press Shift F to fill the screen.
 
 11
-00:00:26.950 --> 00:00:29.260
-Een afgekeurde foto blijft op je schijf.
+00:00:33.638 --> 00:00:35.468
+Browse with the arrow keys.
 
 12
-00:00:29.590 --> 00:00:33.100
-Druk op Shift F om de foto
-schermvullend te bekijken.
+00:00:35.558 --> 00:00:38.468
+Move the pointer to the bottom
+to reveal the controls.
 
 13
-00:00:33.190 --> 00:00:34.940
-Blader met de pijltjestoetsen.
+00:00:38.518 --> 00:00:40.348
+Press Escape to return.
 
 14
-00:00:35.030 --> 00:00:37.660
-Beweeg de aanwijzer naar de
-onderrand voor de bediening.
+00:00:40.442 --> 00:00:42.112
+Combine flags at the top.
 
 15
-00:00:37.830 --> 00:00:39.660
-Met Escape keer je terug.
+00:00:42.362 --> 00:00:47.392
+For example, show picked and unflagged
+photos with at least four stars.
 
 16
-00:00:39.750 --> 00:00:42.060
-Vink bovenaan meerdere markeringen aan.
+00:00:47.482 --> 00:00:50.472
+Click the stack icon and choose Analyze.
 
 17
-00:00:42.310 --> 00:00:44.710
-Kies bijvoorbeeld alle
-foto’s met minstens vier
+00:00:50.602 --> 00:00:52.752
+Show the best photo in each stack.
 
 18
-00:00:44.710 --> 00:00:47.660
-sterren die je nog wilt
-beoordelen of al hebt gekozen.
+00:00:53.002 --> 00:00:56.752
+Choose Match All to require
+every filter you checked.
 
 19
-00:00:47.910 --> 00:00:50.540
-Klik op de stapeltjes en kies Analyseer.
+00:00:56.848 --> 00:01:00.198
+Press E to edit, then F to check focus.
 
 20
-00:00:50.870 --> 00:00:53.020
-Toon de beste foto per stapel.
+00:01:00.288 --> 00:01:03.008
+A dashed yellow box is an estimate.
 
 21
-00:00:53.110 --> 00:00:57.380
-Met Alle voorwaarden moet een foto
-aan elk aangevinkt criterium voldoen.
+00:01:03.008 --> 00:01:05.398
+Mint green boxes come from the camera.
 
 22
-00:00:57.510 --> 00:01:00.060
-Ga met E naar de editor en druk op F.
+00:01:05.482 --> 00:01:06.672
+Insert your card.
 
 23
-00:01:00.310 --> 00:01:02.460
-Een geel stippelkader is een schatting.
+00:01:07.082 --> 00:01:10.762
+In the File menu,
+choose Copy from SD Card.
 
 24
-00:01:02.470 --> 00:01:04.780
-Mintgroene kaders komen uit de camera.
+00:01:10.762 --> 00:01:14.832
+Check the source, then pick a destination
+like your Google Drive folder.
 
 25
-00:01:04.851 --> 00:01:07.001
-Steek je geheugenkaart in je Mac.
+00:01:14.926 --> 00:01:18.606
+All Photos includes older
+shots missing from the folder.
 
 26
-00:01:07.091 --> 00:01:10.841
-Kies in het menu Archief
-voor Kopieer van SD-kaart.
+00:01:18.606 --> 00:01:23.156
+Newer Photos Only starts after the
+most recent shot in the destination.
 
 27
-00:01:11.171 --> 00:01:15.401
-Controleer de bron en kies je doelmap,
-bijvoorbeeld in Google Drive.
+00:01:23.247 --> 00:01:25.397
+Click Check for New Photos.
 
 28
-00:01:15.497 --> 00:01:19.457
-Met Alle foto’s vind je ook
-oudere opnames die nog ontbreken.
+00:01:25.487 --> 00:01:28.957
+Literoom compares the files
+and skips identical copies.
 
 29
-00:01:19.457 --> 00:01:24.127
-Kies Alleen nieuwere foto’s om verder te
-gaan na de nieuwste opname in je doelmap.
+00:01:29.007 --> 00:01:31.117
+Review the list and click Copy.
 
 30
-00:01:24.209 --> 00:01:26.479
-Klik op Zoek nieuwe foto’s.
+00:01:31.167 --> 00:01:33.077
+The originals stay on the card.
 
 31
-00:01:26.609 --> 00:01:30.279
-Literoom vergelijkt de inhoud en
-slaat identieke bestanden over.
+00:01:33.161 --> 00:01:35.871
+Click Show in Literoom
+to clear your filters
 
 32
-00:01:30.369 --> 00:01:33.079
-Controleer de lijst en klik op Kopieer.
+00:01:35.881 --> 00:01:38.431
+and jump to the first
+new copy in the grid.
 
 33
-00:01:33.169 --> 00:01:35.319
-De originelen blijven op de kaart.
+00:01:38.503 --> 00:01:43.943
+If the destination is open, new photos
+appear automatically, even in subfolders.
 
 34
-00:01:35.403 --> 00:01:38.273
-Klik na het kopiëren op Toon in Literoom.
+00:01:43.943 --> 00:01:47.853
+Rename or remove a file in
+Finder and the grid updates too.
 
 35
-00:01:38.523 --> 00:01:42.593
-Je wist daarmee de filters en gaat
-in het raster naar de eerste kopie.
+00:01:47.947 --> 00:01:50.297
+Press I for Photo Info.
 
 36
-00:01:42.679 --> 00:01:44.309
-Staat de doelmap al open?
+00:01:50.427 --> 00:01:55.537
+As you browse, check the lens, shutter
+speed, and aperture for each shot.
 
 37
-00:01:44.359 --> 00:01:47.709
-Dan verschijnen de foto’s
-vanzelf, ook in submappen.
+00:01:55.615 --> 00:01:56.965
+Added more photos?
 
 38
-00:01:47.879 --> 00:01:52.029
-Hernoem of verwijder je een foto in
-Finder, dan zie je dat hier terug.
+00:01:56.975 --> 00:01:58.405
+Click Analyze again.
 
 39
-00:01:52.123 --> 00:01:55.683
-Druk op de letter I om de
-foto-informatie te bekijken.
+00:01:58.495 --> 00:02:02.015
+Literoom reuses measurements
+for unchanged files.
 
 40
-00:01:55.683 --> 00:01:58.163
-Zo zie je tijdens het
-bladeren met welke lens,
-
-41
-00:01:58.163 --> 00:02:01.873
-sluitertijd en welk diafragma
-je elke foto hebt gemaakt.
-
-42
-00:02:01.959 --> 00:02:04.069
-Voeg je later foto’s toe aan de map?
-
-43
-00:02:04.119 --> 00:02:06.149
-Klik opnieuw op Analyseer.
-
-44
-00:02:06.279 --> 00:02:09.829
-Literoom hergebruikt de metingen
-van ongewijzigde foto’s.
-
-45
-00:02:09.879 --> 00:02:11.949
-De balk laat zien hoe ver je bent.
+00:02:02.015 --> 00:02:03.765
+The bar shows your progress.
 

@@ -1,149 +1,131 @@
 1
-00:00:00,550 --> 00:00:04,780
-Kies een bewerkte foto met vergelijkbaar
-licht en druk op Command C.
+00:00:00,550 --> 00:00:05,060
+Choose an edited shot taken in
+similar light and press Command C.
 
 2
-00:00:05,110 --> 00:00:07,750
-Literoom onthoudt de
-bewerkingen van dat moment,
+00:00:05,190 --> 00:00:09,500
+Literoom remembers the edits as they are
+now, even if you open another folder.
 
 3
-00:00:07,750 --> 00:00:09,620
-ook als je naar een andere map gaat.
+00:00:09,576 --> 00:00:12,206
+Select your target photos and press A.
 
 4
-00:00:09,750 --> 00:00:12,300
-Selecteer de doelfoto’s en druk op A.
+00:00:12,296 --> 00:00:13,896
+Your reference is ready.
 
 5
-00:00:12,630 --> 00:00:14,220
-Je voorbeeld staat al klaar.
+00:00:13,896 --> 00:00:16,456
+To choose another,
+scroll through the filmstrip,
 
 6
-00:00:14,310 --> 00:00:16,390
-Voor een andere referentie
-scrol je door de
+00:00:16,456 --> 00:00:19,486
+use the arrow keys,
+or search by filename.
 
 7
-00:00:16,390 --> 00:00:18,900
-filmstrip of gebruik
-je de pijltjestoetsen.
+00:00:19,568 --> 00:00:23,038
+Choose light, color, or both and confirm.
 
 8
-00:00:18,950 --> 00:00:20,980
-Je kunt ook zoeken op bestandsnaam.
+00:00:23,168 --> 00:00:27,798
+Literoom adjusts each target individually
+and leaves your reference untouched.
 
 9
-00:00:21,030 --> 00:00:24,380
-Kies licht, kleur of allebei en bevestig.
+00:00:27,808 --> 00:00:30,278
+Command Z undoes the whole batch.
 
 10
-00:00:24,630 --> 00:00:27,340
-Literoom corrigeert elke doelfoto apart.
+00:00:30,371 --> 00:00:32,761
+Press Shift Command E to export.
 
 11
-00:00:27,350 --> 00:00:29,540
-De referentie blijft ongewijzigd.
+00:00:33,011 --> 00:00:35,571
+For sharing, choose JPEG and set the
 
 12
-00:00:29,590 --> 00:00:32,300
-Met Command Z draai je
-de hele stap terug.
+00:00:35,571 --> 00:00:38,121
+quality and the length
+of the longest edge.
 
 13
-00:00:32,390 --> 00:00:34,940
-Open de export met Shift Command E.
+00:00:38,211 --> 00:00:41,241
+For further editing,
+try a sixteen-bit TIFF.
 
 14
-00:00:35,190 --> 00:00:37,780
-Kies voor delen bijvoorbeeld JPEG.
+00:00:41,330 --> 00:00:43,970
+Literoom saves your edits automatically.
 
 15
-00:00:37,830 --> 00:00:40,700
-Stel de kwaliteit en de lengte
-van de langste zijde in.
+00:00:43,970 --> 00:00:47,120
+From the File menu,
+choose Back Up Catalog.
 
 16
-00:00:40,950 --> 00:00:44,060
-Voor verdere bewerking kun je
-kiezen voor een zestienbits TIFF.
+00:00:47,170 --> 00:00:50,840
+The backup includes masks,
+ratings, and file paths.
 
 17
-00:00:44,310 --> 00:00:46,900
-Literoom bewaart je
-bewerkingen automatisch.
+00:00:50,930 --> 00:00:53,320
+Back up your original photos separately.
 
 18
-00:00:46,950 --> 00:00:50,260
-Kies onder Archief voor een
-reservekopie van de catalogus.
+00:00:53,412 --> 00:00:55,322
+Want a different shortcut for export?
 
 19
-00:00:50,310 --> 00:00:53,700
-Daarin staan ook je maskers,
-sterren en bestandspaden.
+00:00:55,572 --> 00:00:57,642
+Press Option Command K.
 
 20
-00:00:53,750 --> 00:00:55,980
-Bewaar de originele foto’s apart.
+00:00:57,732 --> 00:00:59,962
+Click the shortcut and
+press the new keys.
 
 21
-00:00:56,070 --> 00:00:58,580
-Wil je vaker exporteren
-met een andere toets?
+00:01:00,212 --> 00:01:03,802
+Here, Command Z only
+undoes shortcut changes.
 
 22
-00:00:58,630 --> 00:01:01,340
-Open de sneltoetsen met Option Command K.
+00:01:03,875 --> 00:01:06,595
+To see what's new,
+open About Literoom and
 
 23
-00:01:01,590 --> 00:01:04,540
-Klik op de combinatie en
-druk je nieuwe toetsen in.
+00:01:06,595 --> 00:01:09,545
+use the arrow keys to
+browse past releases.
 
 24
-00:01:04,550 --> 00:01:08,060
-Command Z herstelt hier alleen
-wijzigingen aan sneltoetsen.
+00:01:09,635 --> 00:01:11,865
+Open Diagnostics in Settings.
 
 25
-00:01:08,142 --> 00:01:09,572
-Benieuwd wat er nieuw is?
+00:01:12,275 --> 00:01:14,265
+Sharing is off by default.
 
 26
-00:01:09,662 --> 00:01:13,812
-Kies Over Literoom en blader met de
-pijltjestoetsen door de versies.
+00:01:14,355 --> 00:01:18,265
+Turn it on to send feedback or
+review a report before sending it.
 
 27
-00:01:13,903 --> 00:01:15,973
-Open Diagnostiek in de instellingen.
+00:01:18,515 --> 00:01:20,825
+For live support, request a code.
 
 28
-00:01:16,303 --> 00:01:18,053
-Delen staat standaard uit.
+00:01:20,915 --> 00:01:24,665
+Support can see new technical
+events only after you approve.
 
 29
-00:01:18,383 --> 00:01:20,623
-Zet het aan om feedback te sturen of een
-
-30
-00:01:20,623 --> 00:01:23,093
-rapport te bekijken
-voordat je het verstuurt.
-
-31
-00:01:23,183 --> 00:01:25,573
-Voor live ondersteuning
-vraag je een code aan.
-
-32
-00:01:25,823 --> 00:01:29,573
-Pas na jouw akkoord ziet de ondersteuning
-nieuwe technische meldingen.
-
-33
-00:01:29,663 --> 00:01:31,573
-Sluit het venster om te stoppen.
+00:01:24,755 --> 00:01:26,905
+Close the window to end the session.
 

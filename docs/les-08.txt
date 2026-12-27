@@ -1,17 +1,17 @@
-Open een portret en kies bij Masker toevoegen voor Ogen. Literoom zoekt op je Mac de gekleurde ring rond de pupil. Zoom in om de plaatsing te controleren.
+Open a portrait and choose Eyes under Add Mask. Literoom finds the colored ring around each pupil on your Mac. Zoom in to check the fit.
 
-Klik op de halfgevulde cirkel. De gekleurde ring laat zien waar je de iris bewerkt. De pupil blijft vrij. Pas onder Masker de binnenrand aan als dat nodig is.
+Click the half-filled circle. The colored ring shows where your edits will apply. The pupil stays clear. Adjust the inner edge under Mask if needed.
 
-Versleep het midden voor de positie. De vierkantjes veranderen de breedte en de hoogte. Met het ronde punt draai je het masker.
+Drag the center to position the mask. Use the squares to change its width and height. Drag the round handle to rotate it.
 
-Kies Beide en verhoog de belichting een klein beetje. Wil je één oog apart bijstellen? Kies links of rechts, gezien vanuit de foto.
+Select Both and raise Exposure slightly. To adjust one eye, choose Left or Right as you see it in the photo.
 
-Een paar gemist? Klik op de plus en daarna midden in elk oog. De terugpijl herstelt de gevonden ogen en wist de oogbewerkingen. Met de andere pijl laat je opnieuw zoeken.
+Missed a pair? Click the plus and then the center of each eye. The back arrow restores the detected eyes and clears eye edits. The other arrow runs detection again.
 
-Zijn er meerdere gezichten? Bewerk één paar en klik op Kopieer effecten naar alle paren. Elk masker houdt zijn eigen vorm.
+Several faces in the shot? Edit one pair and click Copy Effects to All Pairs. Each mask keeps its own shape.
 
-Kies Alle paren om de belichting van alle ogen tegelijk te veranderen. Met Command Z draai je de hele aanpassing terug.
+Choose All Pairs to adjust exposure for every eye at once. Command Z undoes the entire change.
 
-Zoom verder in en klik op één iris. Sleep het ronde punt op de binnenrand tot de pupil vrij is. De andere maskers blijven staan.
+Zoom in closer and click one iris. Drag the round handle on the inner edge until the pupil is clear. The other masks stay in place.
 
-Valt een deel van het masker op de huid? Klik op Oogleden. Versleep het ronde middenpunt om de boog te verplaatsen. Leg de vierkantjes langs de wimperrand.
+Does the mask overlap the skin? Click Eyelids. Drag the round center point to move the arc, then line up the squares with the lashes.

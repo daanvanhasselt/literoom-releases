@@ -1,15 +1,15 @@
-Kies een bewerkte foto met vergelijkbaar licht en druk op Command C. Literoom onthoudt de bewerkingen van dat moment, ook als je naar een andere map gaat.
+Choose an edited shot taken in similar light and press Command C. Literoom remembers the edits as they are now, even if you open another folder.
 
-Selecteer de doelfoto’s en druk op A. Je voorbeeld staat al klaar. Voor een andere referentie scrol je door de filmstrip of gebruik je de pijltjestoetsen. Je kunt ook zoeken op bestandsnaam.
+Select your target photos and press A. Your reference is ready. To choose another, scroll through the filmstrip, use the arrow keys, or search by filename.
 
-Kies licht, kleur of allebei en bevestig. Literoom corrigeert elke doelfoto apart. De referentie blijft ongewijzigd. Met Command Z draai je de hele stap terug.
+Choose light, color, or both and confirm. Literoom adjusts each target individually and leaves your reference untouched. Command Z undoes the whole batch.
 
-Open de export met Shift Command E. Kies voor delen bijvoorbeeld JPEG. Stel de kwaliteit en de lengte van de langste zijde in. Voor verdere bewerking kun je kiezen voor een zestienbits TIFF.
+Press Shift Command E to export. For sharing, choose JPEG and set the quality and the length of the longest edge. For further editing, try a sixteen-bit TIFF.
 
-Literoom bewaart je bewerkingen automatisch. Kies onder Archief voor een reservekopie van de catalogus. Daarin staan ook je maskers, sterren en bestandspaden. Bewaar de originele foto’s apart.
+Literoom saves your edits automatically. From the File menu, choose Back Up Catalog. The backup includes masks, ratings, and file paths. Back up your original photos separately.
 
-Wil je vaker exporteren met een andere toets? Open de sneltoetsen met Option Command K. Klik op de combinatie en druk je nieuwe toetsen in. Command Z herstelt hier alleen wijzigingen aan sneltoetsen.
+Want a different shortcut for export? Press Option Command K. Click the shortcut and press the new keys. Here, Command Z only undoes shortcut changes.
 
-Benieuwd wat er nieuw is? Kies Over Literoom en blader met de pijltjestoetsen door de versies.
+To see what's new, open About Literoom and use the arrow keys to browse past releases.
 
-Open Diagnostiek in de instellingen. Delen staat standaard uit. Zet het aan om feedback te sturen of een rapport te bekijken voordat je het verstuurt. Voor live ondersteuning vraag je een code aan. Pas na jouw akkoord ziet de ondersteuning nieuwe technische meldingen. Sluit het venster om te stoppen.
+Open Diagnostics in Settings. Sharing is off by default. Turn it on to send feedback or review a report before sending it. For live support, request a code. Support can see new technical events only after you approve. Close the window to end the session.

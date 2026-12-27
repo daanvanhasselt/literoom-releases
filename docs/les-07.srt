@@ -1,93 +1,87 @@
 1
-00:00:00,550 --> 00:00:03,980
-Ik wil de lucht donkerder maken
-zonder de bergen mee te nemen.
+00:00:00,550 --> 00:00:03,740
+Let's darken the sky without
+affecting the mountains.
 
 2
-00:00:04,310 --> 00:00:07,820
-Kies bovenaan Masker
-toevoegen en dan Lucht.
+00:00:03,830 --> 00:00:06,500
+Click Add Mask and choose Sky.
 
 3
-00:00:07,910 --> 00:00:10,820
-Klik op het oog om de selectie
-in rood te controleren.
+00:00:06,630 --> 00:00:09,580
+Click the eye icon to see
+the selection in red.
 
 4
-00:00:10,870 --> 00:00:12,180
-Ontbreekt er een stukje?
+00:00:09,654 --> 00:00:10,804
+Missed a patch?
 
 5
-00:00:12,230 --> 00:00:14,460
-Kies Schilder en strijk eroverheen.
+00:00:10,854 --> 00:00:12,924
+Choose Paint and brush over it.
 
 6
-00:00:14,710 --> 00:00:17,420
-Met de linker blokhaak maak
-je het penseel kleiner.
+00:00:13,014 --> 00:00:15,644
+Press the left bracket
+key for a smaller brush
 
 7
-00:00:17,430 --> 00:00:19,180
-Met de rechter maak je het groter.
+00:00:15,814 --> 00:00:18,284
+or the right bracket
+key for a larger one.
 
 8
-00:00:19,430 --> 00:00:22,220
-Met de gum haal je overtollig
-rood van de bergkam.
+00:00:18,367 --> 00:00:22,077
+Use Erase to remove any red
+spilling over the ridge.
 
 9
-00:00:22,470 --> 00:00:24,420
-Je mag ook buiten de foto beginnen.
+00:00:22,127 --> 00:00:24,037
+You can start outside the photo.
 
 10
-00:00:24,470 --> 00:00:27,300
-Met Command Z draai je één streek terug.
+00:00:24,127 --> 00:00:26,677
+Command Z undoes one stroke.
 
 11
-00:00:27,350 --> 00:00:30,380
-Verhoog de doezelaar om de
-overgang zachter te maken.
+00:00:26,766 --> 00:00:29,316
+Increase Feather to
+soften the transition.
 
 12
-00:00:30,470 --> 00:00:33,180
-Boven de honderd loopt die
-ook verder buiten de rand.
+00:00:29,646 --> 00:00:32,836
+Above a hundred, it extends
+farther past the edge.
 
 13
-00:00:33,270 --> 00:00:35,380
-Met Dekking bepaal je de sterkte.
+00:00:33,166 --> 00:00:35,796
+Adjust Opacity to control the strength.
 
 14
-00:00:35,430 --> 00:00:37,940
-Verberg het rood en
-verlaag de belichting.
+00:00:35,870 --> 00:00:38,820
+Hide the red overlay and lower Exposure.
 
 15
-00:00:37,990 --> 00:00:40,420
-Kijk hoe de bergen hun
-helderheid behouden.
+00:00:39,150 --> 00:00:41,220
+Notice how the mountains stay bright.
 
 16
-00:00:40,470 --> 00:00:43,300
-Kies Globaal om weer de
-hele foto te bewerken.
+00:00:41,310 --> 00:00:43,980
+Click Global to edit
+the whole photo again.
 
 17
-00:00:43,350 --> 00:00:46,300
-Met de prullenbak verwijder
-je het geselecteerde masker.
+00:00:44,030 --> 00:00:46,900
+The trash button removes
+the selected mask.
 
 18
-00:00:46,382 --> 00:00:47,572
-Heb je één masker?
+00:00:46,986 --> 00:00:51,616
+With just one mask, click its name
+next to Global to edit it again.
 
 19
-00:00:47,822 --> 00:00:51,102
-Klik op de naam naast Globaal
-om het weer te bewerken.
-
-20
-00:00:51,102 --> 00:00:53,572
-Bij meerdere maskers
-kies je uit een lijst.
+00:00:51,706 --> 00:00:54,976
+If you have several masks,
+choose one from the list.
 

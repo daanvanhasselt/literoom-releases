@@ -1,123 +1,107 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:01.980
-Open de tooncurve.
+00:00:00.550 --> 00:00:01.750
+Open Tone Curve.
 
 2
-00:00:02.230 --> 00:00:05.740
-Trek het tweede punt iets omlaag
-en het vierde iets omhoog.
+00:00:01.750 --> 00:00:06.740
+Pull the second point down a little
+and the fourth one up to add contrast.
 
 3
-00:00:05.990 --> 00:00:08.220
-Zo krijgt dit landschap meer contrast.
+00:00:06.870 --> 00:00:09.820
+Hold Command as you
+drag for finer control.
 
 4
-00:00:08.390 --> 00:00:11.900
-Houd tijdens het slepen Command
-ingedrukt voor kleinere stappen.
+00:00:09.916 --> 00:00:11.826
+The histogram stays at the top.
 
 5
-00:00:11.910 --> 00:00:13.980
-Het histogram blijft bovenaan staan.
+00:00:12.156 --> 00:00:17.546
+Choose Luminance to check brightness, or
+Waveform to locate bright and dark areas.
 
 6
-00:00:14.310 --> 00:00:18.390
-Kies daar Luminantie voor de
-helderheid of Golfvorm om te
+00:00:17.596 --> 00:00:21.026
+The left side of the graph matches
+the left side of your photo.
 
 7
-00:00:18.390 --> 00:00:21.830
-zien waar in de foto de lichte
-en donkere delen zitten.
+00:00:21.110 --> 00:00:25.500
+RGB Parade shows red, green,
+and blue side by side.
 
 8
-00:00:21.830 --> 00:00:24.460
-Links in de grafiek is links in de foto.
+00:00:25.590 --> 00:00:27.820
+Look for any channel hitting the ceiling.
 
 9
-00:00:24.630 --> 00:00:28.860
-De RGB-parade zet rood,
-groen en blauw naast elkaar.
+00:00:28.070 --> 00:00:30.540
+You can also view one channel at a time.
 
 10
-00:00:29.190 --> 00:00:31.980
-Zo zie je of één kanaal
-de bovengrens raakt.
+00:00:30.632 --> 00:00:35.742
+In Color Grading, move the shadows toward
+blue and the highlights toward orange.
 
 11
-00:00:32.070 --> 00:00:34.380
-Je kunt ook één kleur apart bekijken.
+00:00:35.832 --> 00:00:39.262
+Hold or release Command at
+any point during the drag.
 
 12
-00:00:34.550 --> 00:00:39.580
-Sleep bij Kleurgradatie de schaduwen iets
-naar blauw en de hooglichten naar oranje.
+00:00:39.344 --> 00:00:40.454
+Too much color?
 
 13
-00:00:39.990 --> 00:00:43.900
-Ook hier kun je Command tijdens het
-slepen indrukken en weer loslaten.
+00:00:40.544 --> 00:00:43.574
+Double-click the handle
+to reset just that wheel.
 
 14
-00:00:44.070 --> 00:00:45.340
-Is de kleur te sterk?
+00:00:43.668 --> 00:00:47.428
+Under Effects, bring out
+texture and add some grain.
 
 15
-00:00:45.510 --> 00:00:48.620
-Dubbelklik op de greep om alleen
-dat wiel terug te zetten.
+00:00:47.428 --> 00:00:50.378
+A subtle vignette draws
+the eye toward the center.
 
 16
-00:00:48.790 --> 00:00:52.740
-Bij Effecten kun je de textuur
-versterken en korrel toevoegen.
+00:00:50.474 --> 00:00:53.024
+Press J to check for lost detail.
 
 17
-00:00:52.870 --> 00:00:55.700
-Met een licht vignet trek je
-de aandacht naar het midden.
+00:00:53.114 --> 00:00:56.784
+Blue marks clipped shadows and
+red marks blown highlights.
 
 18
-00:00:55.830 --> 00:00:58.740
-Controleer met J of er
-detail verloren gaat.
+00:00:56.874 --> 00:00:59.344
+Press J again to hide the warnings.
 
 19
-00:00:58.870 --> 00:01:01.590
-Blauw waarschuwt voor
-dichtgelopen schaduwen,
+00:00:59.422 --> 00:01:01.612
+Try Blur Vignette on a portrait.
 
 20
-00:01:01.590 --> 00:01:03.860
-rood voor uitgebeten hooglichten.
+00:01:01.662 --> 00:01:03.852
+The center of your crop stays sharp.
 
 21
-00:01:03.990 --> 00:01:06.620
-Druk nog eens op J om de
-waarschuwing te verbergen.
+00:01:03.902 --> 00:01:06.772
+Drag farther to the
+right for softer edges.
 
 22
-00:01:06.706 --> 00:01:09.176
-Probeer bij een portret
-het vervaagvignet.
+00:01:06.854 --> 00:01:10.924
+Double-click the second point on the
+tone curve to return it to the diagonal.
 
 23
-00:01:09.426 --> 00:01:11.656
-Het midden van je uitsnede blijft scherp.
-
-24
-00:01:11.986 --> 00:01:15.896
-Hoe verder je de regelaar naar rechts
-sleept, hoe zachter de randen worden.
-
-25
-00:01:15.967 --> 00:01:19.877
-Dubbelklik op het tweede punt om het
-terug te zetten op de diagonale lijn.
-
-26
-00:01:20.127 --> 00:01:22.357
-De andere punten blijven waar ze staan.
+00:01:11.014 --> 00:01:12.764
+The other points stay put.
 

@@ -1,15 +1,15 @@
-De voorgrond is wat donker. Sleep Belichting naar rechts. Houd halverwege Command ingedrukt voor kleinere stappen. Laat de toets los om weer sneller te werken.
+The foreground looks dark. Drag Exposure to the right. Hold Command halfway through the drag for finer control, then release it to speed up again.
 
-Klik voor een exacte waarde op het getal. Typ je correctie en ga met Tab verder. Klik met Option op het getal om de standaardwaarde terug te zetten.
+For an exact adjustment, click the number and type a value. Press Tab for the next field. Option-click the number to reset it.
 
-Geef de kleuren iets meer levendigheid. Kijk vooral naar de voorgrond.
+Add a little vibrance. Watch how the colors in the foreground change.
 
-Vink Kleur uit. Je ziet nu de foto zonder die kleurcorrectie. De belichting blijft gelijk.
+Uncheck Color to see the shot without that correction. The exposure stays the same.
 
-Vink Kleur weer aan. Literoom hergebruikt recente beelden. Duurt het langer, dan verschijnt onder de foto een voortgangsbalk. Met B zie je het origineel.
+Turn Color back on. Literoom reuses recent previews. A bar below the photo shows rendering progress. Press B to see the original.
 
-Druk op C. Sleep de scheidingslijn over de donkere delen. Zie je nu meer detail in de voorgrond?
+Press C and drag the divider across the darker areas. Can you see more detail in the foreground?
 
-Druk op V voor beide versies naast elkaar. Zoom met twee vingers en veeg om te verschuiven. Met Command nul past alles weer in beeld.
+Press V for a side-by-side comparison. Pinch to zoom and swipe with two fingers to pan. Press Command zero to fit the photo again.
 
-Al verder gebladerd? Met Command Z maak je de laatste bewerking ongedaan. Literoom selecteert de bijbehorende foto’s. Met Shift Command Z voer je de bewerking opnieuw uit.
+Already on another photo? Press Command Z to undo the last edit. Literoom selects the photos it affected. Press Shift Command Z to redo it.

@@ -1,81 +1,77 @@
 1
-00:00:00,550 --> 00:00:02,820
-Is je foto te warm of te koel?
+00:00:00,550 --> 00:00:03,340
+Does the photo look too warm or too cool?
 
 2
-00:00:02,950 --> 00:00:07,430
-Kies de pipet bij Kleur en klik op een
-vlak dat neutraal grijs hoort te zijn.
+00:00:03,670 --> 00:00:05,910
+Choose the eyedropper under Color and
 
 3
-00:00:07,430 --> 00:00:10,110
-De pipet stelt temperatuur en tint in.
+00:00:05,910 --> 00:00:08,380
+click an area that
+should be neutral gray.
 
 4
-00:00:10,110 --> 00:00:13,420
-Bij weinig detail kijkt
-hij ook vlak rond je klik.
+00:00:08,453 --> 00:00:11,403
+The eyedropper adjusts
+Temperature and Tint.
 
 5
-00:00:13,510 --> 00:00:15,740
-Is het vlak helemaal wit of te donker?
+00:00:11,493 --> 00:00:14,523
+It checks nearby pixels
+if detail is scarce.
 
 6
-00:00:15,910 --> 00:00:17,750
-Klik dan op een andere plek.
+00:00:14,613 --> 00:00:18,603
+If the area is pure white or
+too dark, try another spot.
 
 7
-00:00:17,750 --> 00:00:20,310
-Nu wil ik het gele gras groener maken.
+00:00:18,680 --> 00:00:20,990
+Let's make this yellow grass greener.
 
 8
-00:00:20,310 --> 00:00:22,940
-Open de kleurenmixer en
-klik op de gele stip.
+00:00:21,320 --> 00:00:24,190
+Open Color Mixer and
+click the yellow dot.
 
 9
-00:00:23,270 --> 00:00:25,820
-De witte ring vertelt
-welke kleur actief is.
+00:00:24,280 --> 00:00:26,830
+A white ring marks the active color.
 
 10
-00:00:26,310 --> 00:00:28,060
-Sleep Kleurtoon naar rechts.
+00:00:26,923 --> 00:00:28,673
+Drag Hue to the right.
 
 11
-00:00:28,390 --> 00:00:30,060
-Kijk naar het gras en de lucht.
+00:00:28,763 --> 00:00:30,673
+Watch the grass and the sky.
 
 12
-00:00:30,310 --> 00:00:34,700
-Alleen het geel en de aangrenzende
-tinten schuiven mee, overal in de foto.
+00:00:30,763 --> 00:00:34,433
+Only yellow and nearby hues
+shift across the photo.
 
 13
-00:00:35,030 --> 00:00:37,260
-Wil je één specifieke tint aanpakken?
+00:00:34,512 --> 00:00:38,502
+To target a particular shade,
+sample it with the mixer eyedropper.
 
 14
-00:00:37,510 --> 00:00:39,900
-Klik met de pipet van
-de mixer op de foto.
+00:00:38,832 --> 00:00:42,502
+Use Range to include more or
+fewer neighboring colors.
 
 15
-00:00:40,230 --> 00:00:43,500
-Met Bereik bepaal je hoeveel
-naburige kleuren meedoen.
+00:00:42,597 --> 00:00:45,027
+Saturation controls intensity.
 
 16
-00:00:43,830 --> 00:00:46,620
-Met Verzadiging regel je de intensiteit.
+00:00:45,157 --> 00:00:48,547
+Luminance makes the selected
+color lighter or darker.
 
 17
-00:00:46,790 --> 00:00:50,220
-Luminantie maakt de gekozen
-kleur lichter of donkerder.
-
-18
-00:00:50,390 --> 00:00:53,900
-Vink de mixer uit en weer aan
-om het verschil te beoordelen.
+00:00:48,677 --> 00:00:51,147
+Switch the mixer off and on to compare.
 

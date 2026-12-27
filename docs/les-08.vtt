@@ -1,133 +1,126 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:04.620
-Open een portret en kies bij
-Masker toevoegen voor Ogen.
+00:00:00.550 --> 00:00:04.420
+Open a portrait and choose
+Eyes under Add Mask.
 
 2
-00:00:05.030 --> 00:00:08.300
-Literoom zoekt op je Mac de
-gekleurde ring rond de pupil.
+00:00:04.550 --> 00:00:08.260
+Literoom finds the colored ring
+around each pupil on your Mac.
 
 3
-00:00:08.390 --> 00:00:10.460
-Zoom in om de plaatsing te controleren.
+00:00:08.390 --> 00:00:09.980
+Zoom in to check the fit.
 
 4
-00:00:10.790 --> 00:00:12.820
-Klik op de halfgevulde cirkel.
+00:00:10.151 --> 00:00:12.061
+Click the half-filled circle.
 
 5
-00:00:12.950 --> 00:00:15.820
-De gekleurde ring laat zien
-waar je de iris bewerkt.
+00:00:12.151 --> 00:00:14.941
+The colored ring shows where
+your edits will apply.
 
 6
-00:00:15.830 --> 00:00:17.180
-De pupil blijft vrij.
+00:00:15.031 --> 00:00:16.781
+The pupil stays clear.
 
 7
-00:00:17.510 --> 00:00:20.740
-Pas onder Masker de binnenrand
-aan als dat nodig is.
+00:00:16.871 --> 00:00:19.741
+Adjust the inner edge
+under Mask if needed.
 
 8
-00:00:20.870 --> 00:00:22.940
-Versleep het midden voor de positie.
+00:00:19.908 --> 00:00:22.538
+Drag the center to position the mask.
 
 9
-00:00:23.030 --> 00:00:25.820
-De vierkantjes veranderen
-de breedte en de hoogte.
+00:00:22.628 --> 00:00:25.258
+Use the squares to change
+its width and height.
 
 10
-00:00:26.070 --> 00:00:28.220
-Met het ronde punt draai je het masker.
+00:00:25.588 --> 00:00:27.978
+Drag the round handle to rotate it.
 
 11
-00:00:28.550 --> 00:00:31.860
-Kies Beide en verhoog de
-belichting een klein beetje.
+00:00:28.072 --> 00:00:31.432
+Select Both and raise Exposure slightly.
 
 12
-00:00:31.990 --> 00:00:33.820
-Wil je één oog apart bijstellen?
+00:00:31.432 --> 00:00:35.582
+To adjust one eye, choose Left or
+Right as you see it in the photo.
 
 13
-00:00:34.070 --> 00:00:37.020
-Kies links of rechts,
-gezien vanuit de foto.
+00:00:35.661 --> 00:00:36.451
+Missed a pair?
 
 14
-00:00:37.110 --> 00:00:38.060
-Een paar gemist?
+00:00:36.781 --> 00:00:39.571
+Click the plus and then
+the center of each eye.
 
 15
-00:00:38.310 --> 00:00:41.260
-Klik op de plus en daarna
-midden in elk oog.
+00:00:39.821 --> 00:00:43.851
+The back arrow restores the
+detected eyes and clears eye edits.
 
 16
-00:00:41.350 --> 00:00:44.940
-De terugpijl herstelt de gevonden
-ogen en wist de oogbewerkingen.
+00:00:43.901 --> 00:00:46.291
+The other arrow runs detection again.
 
 17
-00:00:45.190 --> 00:00:47.420
-Met de andere pijl laat
-je opnieuw zoeken.
+00:00:46.385 --> 00:00:48.135
+Several faces in the shot?
 
 18
-00:00:47.506 --> 00:00:49.256
-Zijn er meerdere gezichten?
+00:00:48.225 --> 00:00:51.735
+Edit one pair and click
+Copy Effects to All Pairs.
 
 19
-00:00:49.346 --> 00:00:53.776
-Bewerk één paar en klik op
-Kopieer effecten naar alle paren.
+00:00:51.985 --> 00:00:54.215
+Each mask keeps its own shape.
 
 20
-00:00:53.906 --> 00:00:56.056
-Elk masker houdt zijn eigen vorm.
+00:00:54.366 --> 00:00:58.436
+Choose All Pairs to adjust
+exposure for every eye at once.
 
 21
-00:00:56.140 --> 00:01:00.290
-Kies Alle paren om de belichting van
-alle ogen tegelijk te veranderen.
+00:00:58.766 --> 00:01:01.876
+Command Z undoes the entire change.
 
 22
-00:01:00.620 --> 00:01:03.650
-Met Command Z draai je de
-hele aanpassing terug.
+00:01:01.955 --> 00:01:04.745
+Zoom in closer and click one iris.
 
 23
-00:01:03.729 --> 00:01:06.519
-Zoom verder in en klik op één iris.
+00:01:05.075 --> 00:01:09.155
+Drag the round handle on the inner
+edge until the pupil is clear.
 
 24
-00:01:06.849 --> 00:01:10.529
-Sleep het ronde punt op de
-binnenrand tot de pupil vrij is.
+00:01:09.155 --> 00:01:11.225
+The other masks stay in place.
 
 25
-00:01:10.529 --> 00:01:12.439
-De andere maskers blijven staan.
+00:01:11.321 --> 00:01:13.631
+Does the mask overlap the skin?
 
 26
-00:01:12.520 --> 00:01:14.670
-Valt een deel van het masker op de huid?
+00:01:13.721 --> 00:01:15.231
+Click Eyelids.
 
 27
-00:01:14.840 --> 00:01:16.190
-Klik op Oogleden.
+00:01:15.321 --> 00:01:18.121
+Drag the round center
+point to move the arc,
 
 28
-00:01:16.520 --> 00:01:19.670
-Versleep het ronde middenpunt
-om de boog te verplaatsen.
-
-29
-00:01:19.800 --> 00:01:22.270
-Leg de vierkantjes langs de wimperrand.
+00:01:18.121 --> 00:01:20.831
+then line up the squares with the lashes.
 

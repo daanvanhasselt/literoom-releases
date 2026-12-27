@@ -1,13 +1,13 @@
-In een egale lucht valt elk vlekje op. Open Retoucheren, kies Klonen en klik op de plek die je wilt wegwerken. Maak de cirkel net iets groter dan de plek.
+Even a tiny spot stands out in a clear sky. Open Retouch, choose Clone, and click the spot. Make the circle just a little larger than the blemish.
 
-Versleep de witte cirkel naar schone lucht met dezelfde helderheid. De groene cirkel bepaalt waar de kopie terechtkomt. Let tijdens het slepen vooral op de rand.
+Drag the white circle to clear sky of similar brightness. The green circle marks where the copy goes. Watch the edge as you drag.
 
-Zie je nog een kleurverschil? Kies Repareren om de kleur af te stemmen op de omgeving. Klik op Gereed om het resultaat zonder cirkels te bekijken.
+Still see a color difference? Choose Heal to blend the patch into its surroundings. Click Done to check the result without the circles.
 
-Bekijk nu deze nachtopname. Rechts bovenaan staat de ISO-waarde. Bij tweeëndertighonderd zie je vooral in de donkere delen veel korrel.
+Look at this night shot. The ISO is in the top right. At thirty-two hundred, grain is especially visible in the shadows.
 
-Druk op D. Literoom meet de ruis en gebruikt ook de ISO-waarde als die bekend is. Druk op de spatiebalk om het resultaat op ware grootte te bekijken.
+Press D. Literoom measures noise and takes the ISO into account when available. Press the space bar to inspect the result at actual size.
 
-Luminantie vermindert korrel. Kleurruis pakt gekleurde spikkels aan. Worden fijne structuren te glad? Verhoog dan Detailbehoud en vergelijk met het origineel.
+Luminance reduces grain. Color noise reduction tackles colored specks. If fine textures look too smooth, increase Detail and compare with the original.
 
-Druk op C. Vergelijk links en rechts van de lijn de donkere lucht en de kleine lichtpuntjes. Zo vind je de balans tussen minder ruis en scherpe details.
+Press C. Compare the dark sky and the tiny lights on either side of the divider. Find a balance between smooth shadows and sharp detail.

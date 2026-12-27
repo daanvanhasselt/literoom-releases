@@ -1,9 +1,9 @@
-De hoeken van deze foto zijn donker. Bij een ondersteunde ruwe opname kun je een automatisch lensprofiel gebruiken. Literoom zoekt eerst bij macOS en daarna bij Lensfun.
+The corners look dark. For supported RAW files, Literoom looks for a lens profile in macOS first, then in Lensfun.
 
-Hier werken we met een JPEG. Licht de hoeken handmatig op en controleer de randen. Kopieer de instellingen met Command C.
+This one's a JPEG. Brighten the corners manually and check the edges. Press Command C to copy the settings.
 
-Selecteer de andere foto’s die met dezelfde lens zijn gemaakt. Gebruik Command voor losse foto’s of Shift voor een reeks.
+Select the other shots taken with the same lens. Hold Command to pick individual photos or Shift to select a range.
 
-Druk op Command V. Vink alleen de lenscorrectie aan en kies Pas toe. Zo houdt iedere foto zijn eigen belichting en kleur.
+Press Command V. Check only Lens Correction and click Apply. Each photo keeps its own exposure and color.
 
-Zit je voorbeeld al in de selectie? Open dan met Shift Command S het venster om te synchroniseren. Kies de bron en wat je wilt overnemen. Command Z draait de hele stap terug.
+If your reference is already selected, press Shift Command S to sync. Pick the source and the settings to copy. Command Z undoes the entire batch.

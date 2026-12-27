@@ -1,37 +1,37 @@
-Na een reis kom je thuis met honderden foto’s. Hoe kies je de beste? Open je map in Literoom en koppel dubbele opnamen.
+Back from a trip with hundreds of photos? Open the folder in Literoom and pair your RAW files with their JPEGs.
 
-Slimme selectie groepeert vergelijkbare beelden. Controleer de scherpte.
+Smart Selection groups similar shots so you can check which ones are sharp.
 
-Blader schermvullend en geef je favorieten sterren.
+Browse full screen and give your favorites a star rating.
 
-Kies een uitsnede en zet de horizon recht met twee klikken.
+Choose a crop and straighten the horizon with two clicks.
 
-Stel de belichting en de witbalans in. Maak het gras groener zonder de lucht te veranderen.
+Adjust the exposure and white balance. Make the grass greener while keeping the sky the same shade of blue.
 
-Controleer de belichting in het histogram of de golfvorm.
+Check the light in your photo using the histogram or the waveform.
 
-Verfijn het contrast met de tooncurve. Geef de schaduwen wat blauw en voeg een subtiel vignet toe.
+Fine-tune the contrast with the tone curve. Add a hint of blue to the shadows and a subtle vignette.
 
-Bewerk met maskers de lucht, een gezicht of de iris. Retoucheer vlekjes en verminder ruis.
+Use masks to edit the sky, a face, or just the irises. Retouch spots and reduce noise.
 
-Sleep de lijn over de foto om het verschil te zien.
+Drag the divider across the photo to compare your edit with the original.
 
-Stem licht en kleur af op een gekopieerde foto. Je kunt ook alleen de lenscorrectie overnemen.
+Match the light and color to a photo you copied, or copy just the lens correction.
 
-Exporteer je selectie en maak een reservekopie van je catalogus. Je originelen blijven intact.
+Export your picks and back up your catalog. Your originals stay intact.
 
-In de instellingen regel je taal, updates en sneltoetsen.
+Open Settings to change the language, manage updates, or customize keyboard shortcuts.
 
-Benieuwd wat er nieuw is? Kies Over Literoom en blader met de pijltjestoetsen door de versies.
+To see what's new, open About Literoom and use the arrow keys to browse past releases.
 
-Delen staat bij Diagnostiek standaard uit. Je kiest zelf of je crashrapporten deelt.
+Sharing is off by default in Diagnostics. You decide whether to share crash reports.
 
-Kopieer foto’s van je geheugenkaart. Literoom slaat dubbele bestanden over, ook als je ze hebt hernoemd.
+Copy photos from a memory card. Literoom skips identical files, even if you've renamed them.
 
-Nieuwe foto’s verschijnen vanzelf in een geopende map. Ook wijzigingen in Finder zie je meteen terug.
+An open folder updates automatically when new photos arrive or you make changes in Finder.
 
-Zoom verder in, ook tijdens het uitsnijden. Vervaag de randen van een portret en bewerk op een groepsfoto alle ogen tegelijk.
+Zoom in while you crop. Soften the edges of a portrait or brighten everyone's eyes in a group shot.
 
-Druk op de letter I om de foto-informatie te bekijken. Zo zie je tijdens het bladeren met welke lens, sluitertijd en welk diafragma je elke foto hebt gemaakt.
+Press I for Photo Info. As you browse, check the lens, shutter speed, and aperture for each shot.
 
-Je kunt al door de eerste foto’s bladeren terwijl de rest nog laadt. Bij de slimme selectie zie je hoe ver de analyse is.
+You can start browsing while the other photos load. In Smart Selection, the bar shows how far the analysis has progressed.

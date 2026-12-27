@@ -1,17 +1,17 @@
-Open de tooncurve. Trek het tweede punt iets omlaag en het vierde iets omhoog. Zo krijgt dit landschap meer contrast. Houd tijdens het slepen Command ingedrukt voor kleinere stappen.
+Open Tone Curve. Pull the second point down a little and the fourth one up to add contrast. Hold Command as you drag for finer control.
 
-Het histogram blijft bovenaan staan. Kies daar Luminantie voor de helderheid of Golfvorm om te zien waar in de foto de lichte en donkere delen zitten. Links in de grafiek is links in de foto.
+The histogram stays at the top. Choose Luminance to check brightness, or Waveform to locate bright and dark areas. The left side of the graph matches the left side of your photo.
 
-De RGB-parade zet rood, groen en blauw naast elkaar. Zo zie je of één kanaal de bovengrens raakt. Je kunt ook één kleur apart bekijken.
+RGB Parade shows red, green, and blue side by side. Look for any channel hitting the ceiling. You can also view one channel at a time.
 
-Sleep bij Kleurgradatie de schaduwen iets naar blauw en de hooglichten naar oranje. Ook hier kun je Command tijdens het slepen indrukken en weer loslaten.
+In Color Grading, move the shadows toward blue and the highlights toward orange. Hold or release Command at any point during the drag.
 
-Is de kleur te sterk? Dubbelklik op de greep om alleen dat wiel terug te zetten.
+Too much color? Double-click the handle to reset just that wheel.
 
-Bij Effecten kun je de textuur versterken en korrel toevoegen. Met een licht vignet trek je de aandacht naar het midden.
+Under Effects, bring out texture and add some grain. A subtle vignette draws the eye toward the center.
 
-Controleer met J of er detail verloren gaat. Blauw waarschuwt voor dichtgelopen schaduwen, rood voor uitgebeten hooglichten. Druk nog eens op J om de waarschuwing te verbergen.
+Press J to check for lost detail. Blue marks clipped shadows and red marks blown highlights. Press J again to hide the warnings.
 
-Probeer bij een portret het vervaagvignet. Het midden van je uitsnede blijft scherp. Hoe verder je de regelaar naar rechts sleept, hoe zachter de randen worden.
+Try Blur Vignette on a portrait. The center of your crop stays sharp. Drag farther to the right for softer edges.
 
-Dubbelklik op het tweede punt om het terug te zetten op de diagonale lijn. De andere punten blijven waar ze staan.
+Double-click the second point on the tone curve to return it to the diagonal. The other points stay put.

@@ -1,11 +1,11 @@
-Is je foto te warm of te koel? Kies de pipet bij Kleur en klik op een vlak dat neutraal grijs hoort te zijn.
+Does the photo look too warm or too cool? Choose the eyedropper under Color and click an area that should be neutral gray.
 
-De pipet stelt temperatuur en tint in. Bij weinig detail kijkt hij ook vlak rond je klik. Is het vlak helemaal wit of te donker? Klik dan op een andere plek.
+The eyedropper adjusts Temperature and Tint. It checks nearby pixels if detail is scarce. If the area is pure white or too dark, try another spot.
 
-Nu wil ik het gele gras groener maken. Open de kleurenmixer en klik op de gele stip. De witte ring vertelt welke kleur actief is.
+Let's make this yellow grass greener. Open Color Mixer and click the yellow dot. A white ring marks the active color.
 
-Sleep Kleurtoon naar rechts. Kijk naar het gras en de lucht. Alleen het geel en de aangrenzende tinten schuiven mee, overal in de foto.
+Drag Hue to the right. Watch the grass and the sky. Only yellow and nearby hues shift across the photo.
 
-Wil je één specifieke tint aanpakken? Klik met de pipet van de mixer op de foto. Met Bereik bepaal je hoeveel naburige kleuren meedoen.
+To target a particular shade, sample it with the mixer eyedropper. Use Range to include more or fewer neighboring colors.
 
-Met Verzadiging regel je de intensiteit. Luminantie maakt de gekozen kleur lichter of donkerder. Vink de mixer uit en weer aan om het verschil te beoordelen.
+Saturation controls intensity. Luminance makes the selected color lighter or darker. Switch the mixer off and on to compare.
