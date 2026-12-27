@@ -22,15 +22,19 @@ Literoom automatically checks for signed updates. You choose when to install an 
 
 Under **Settings → General**, language and appearance follow macOS by default. You can override either preference independently.
 
+Choose **Help → Video Tutorials** (⌘?) for the overview and ten Dutch lessons, with captions, full transcripts and search. They come with the app and work offline.
+
 Open **Literoom → About Literoom → Changelog** to browse the full version history offline.
 
 ## Videolessen in het Nederlands
 
-[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.6.0** in 12 minuten en 6 seconden. Doorzoek alle 84 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
+Kies **Help → Videolessen** (⌘?) in de app voor de lessen bij jouw versie. Ook zoeken, de ondertitels en het interactieve transcript werken zonder internet.
+
+[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.7.0** in 12 minuten en 19 seconden. Doorzoek alle 84 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
 
 | Les | Duur | Onderwerpen | Transcript |
 | --- | ---: | --- | --- |
-| [Aan de slag met Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:23 | SD-kaart, mappen volgen, selectie, export, instellingen, versiegeschiedenis en diagnostiek | [Tekst](docs/overzicht.txt) |
+| [Aan de slag met Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:28 | SD-kaart, mappen volgen, selectie, export, instellingen, versiegeschiedenis en diagnostiek | [Tekst](docs/overzicht.txt) |
 | [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 1:53 | RAW + JPEG koppelen, slimme selectie, scherpstelpunten en kopiëren vanaf een SD-kaart | [Tekst](docs/les-01.txt) |
 | [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:53 | Precisie, waarden invoeren, correcties tijdelijk uitschakelen en vergelijken | [Tekst](docs/les-02.txt) |
 | [Pas alleen lenscorrectie toe](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:47 | Lensprofielen, instellingen kopiëren en selectief toepassen | [Tekst](docs/les-03.txt) |
@@ -38,11 +42,11 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 | [Stuur één kleur bij](https://daanvanhasselt.github.io/literoom-releases/#les-05) | 0:55 | Witbalans meten, pipetten, kleurenmixer en puntkleuren | [Tekst](docs/les-05.txt) |
 | [Geef het landschap meer diepte](https://daanvanhasselt.github.io/literoom-releases/#les-06) | 1:07 | Tooncurve, golfvorm, RGB-parade, kleurgradatie en effecten | [Tekst](docs/les-06.txt) |
 | [Bewerk alleen de lucht](https://daanvanhasselt.github.io/literoom-releases/#les-07) | 0:47 | Maskers, schilderen, gummen en zachte randen | [Tekst](docs/les-07.txt) |
-| [Verfijn de pupillen](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 0:44 | Oogdetectie, vorm, positie en correcties per oog | [Tekst](docs/les-08.txt) |
+| [Verfijn de iris](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 0:48 | Irismaskers, binnenrand en correcties per oog | [Tekst](docs/les-08.txt) |
 | [Verwijder vlekjes en ruis](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:07 | Klonen, repareren en ruis verminderen op ISO 3200 | [Tekst](docs/les-09.txt) |
-| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:32 | Referentie kopiëren, filmstrip, licht en kleur afstemmen, export, reservekopie, sneltoetsen, versiegeschiedenis en ondersteuning | [Tekst](docs/les-10.txt) |
+| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:36 | Referentie kopiëren, filmstrip, licht en kleur afstemmen, export, reservekopie, sneltoetsen, versiegeschiedenis en ondersteuning | [Tekst](docs/les-10.txt) |
 
-Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. De eerdere leslinks blijven werken. Tijdcodes van voor 1.2.0 kunnen naar een ander fragment verwijzen.
+Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. De eerdere leslinks blijven werken. Eerdere tijdcodes in het overzicht en les 8 kunnen naar een ander fragment verwijzen.
 
 De lessen gebruiken de reisfoto’s uit de app, een [Sony RX100-voorbeeld van raw.pixls.us](https://raw.pixls.us/), een [NASA-nachtopname op ISO 3200 uit rawpy](https://github.com/letmaik/rawpy/blob/main/test/iss030e122639.NEF) en het [NASA-portret uit scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
 
