@@ -21,3 +21,5 @@ Klik op Zoek nieuwe foto’s. Literoom vergelijkt de inhoud en slaat identieke b
 Klik na het kopiëren op Toon in Literoom. Je wist daarmee de filters en gaat in het raster naar de eerste kopie.
 
 Staat de doelmap al open? Dan verschijnen de foto’s vanzelf, ook in submappen. Hernoem of verwijder je een foto in Finder, dan zie je dat hier terug.
+
+Druk op de letter I om de foto-informatie te bekijken. Zo zie je tijdens het bladeren met welke lens, sluitertijd en welk diafragma je elke foto hebt gemaakt.

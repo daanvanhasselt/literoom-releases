@@ -9,3 +9,5 @@ Voor een precieze correctie gebruik je de waterlijn. Kies Horizon tekenen en kli
 Klik verder naar rechts op dezelfde lijn. Versleep een eindpunt of gebruik de pijltjestoetsen. Met Tab wissel je tussen de punten.
 
 Kies Horizon toepassen en controleer de uitsnede. Met Command Z kun je nog een stap terug. Klik op Gereed. Wil je later iets bijstellen? Open dan opnieuw de uitsnede en kies Horizon bewerken.
+
+Wil je de horizon nauwkeuriger plaatsen? Zoom in met twee vingers en veeg naar het andere uiteinde. Met Command nul zie je weer de hele foto. Je uitsnede blijft staan.

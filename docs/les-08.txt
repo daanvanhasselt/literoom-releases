@@ -7,3 +7,9 @@ Versleep het midden voor de positie. De vierkantjes veranderen de breedte en de 
 Kies Beide en verhoog de belichting een klein beetje. Wil je één oog apart bijstellen? Kies links of rechts, gezien vanuit de foto.
 
 Een paar gemist? Klik op de plus en daarna midden in elk oog. De terugpijl herstelt de gevonden ogen en wist de oogbewerkingen. Met de andere pijl laat je opnieuw zoeken.
+
+Zijn er meerdere gezichten? Bewerk één paar en klik op Kopieer effecten naar alle paren. Elk masker houdt zijn eigen vorm.
+
+Kies Alle paren om de belichting van alle ogen tegelijk te veranderen. Met Command Z draai je de hele aanpassing terug.
+
+Zoom verder in en klik op één iris. Sleep het ronde punt op de binnenrand tot de pupil vrij is. De andere maskers blijven staan.

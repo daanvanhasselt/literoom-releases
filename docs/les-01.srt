@@ -165,3 +165,18 @@ vanzelf, ook in submappen.
 Hernoem of verwijder je een foto in
 Finder, dan zie je dat hier terug.
 
+39
+00:01:52,123 --> 00:01:55,683
+Druk op de letter I om de
+foto-informatie te bekijken.
+
+40
+00:01:55,683 --> 00:01:58,163
+Zo zie je tijdens het
+bladeren met welke lens,
+
+41
+00:01:58,163 --> 00:02:01,873
+sluitertijd en welk diafragma
+je elke foto hebt gemaakt.
+

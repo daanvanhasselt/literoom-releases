@@ -77,3 +77,17 @@ hele foto te bewerken.
 Met de prullenbak verwijder
 je het geselecteerde masker.
 
+18
+00:00:46,382 --> 00:00:47,572
+Heb je één masker?
+
+19
+00:00:47,822 --> 00:00:51,102
+Klik op de naam naast Globaal
+om het weer te bewerken.
+
+20
+00:00:51,102 --> 00:00:53,572
+Bij meerdere maskers
+kies je uit een lijst.
+
