@@ -5,29 +5,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.7.0</title>
-            <pubDate>Sun, 27 Dec 2026 16:44:40 +0100</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <title>1.8.0</title>
+            <pubDate>Sun, 27 Dec 2026 20:01:33 +0100</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- New **Eyes** masks select the iris and leave the pupil clear. Adjust the inner edge for one or both eyes. Earlier edits keep their original shape.
-- Eye masks are saved as soon as detection succeeds, even before you move a slider. Return to the photo to continue editing.
-- Choose **Help → Video Tutorials** or press **⌘?** to open the overview and ten Dutch lessons in a separate window. They match your installed version and work without an internet connection.
-- Search all 84 chapters, jump to a word in the transcript or turn on Dutch captions. Closing the window stops playback.
+- Press **I** to see camera settings, capture time and file details as you browse.
+- Choose **All pairs** in Eyes to edit a group portrait, or copy one pair’s effects to all pairs. Click an iris to adjust its shape separately. Zoom in to drag the inner edge around the pupil.
+- Zoom up to four times further. Pinch to zoom and pan with two fingers in Crop & Straighten, even while placing the horizon. Press **⌘0** to fit the photo.
+- Use **Effects → Blur Vignette** to soften the edges of your crop while keeping the center sharp.
+- When you have one mask, click its name next to **Global**. The updated video tutorials are available offline in Help.
 
 ## Nederlands
 
-- Nieuwe maskers voor **Ogen** selecteren de iris en laten de pupil vrij. Stel de binnenrand in voor één oog of beide ogen. Eerdere bewerkingen behouden hun vorm.
-- Literoom bewaart oogmaskers zodra de detectie slaagt, ook als je nog geen regelaar hebt aangeraakt. Blader terug naar de foto om verder te werken.
-- Kies **Help → Videolessen** of druk op **⌘?** voor het overzicht en tien Nederlandse lessen in een eigen venster. Ze horen bij de geïnstalleerde versie en werken zonder internet.
-- Doorzoek alle 84 hoofdstukken, klik op een woord in het transcript om daar verder te luisteren of zet de ondertiteling aan. Als je het venster sluit, stopt de video.
+- Druk op **I** om tijdens het bladeren de cameragegevens, het opnametijdstip en de bestandsinformatie te zien.
+- Kies bij Ogen **Alle paren** om een groepsportret te bewerken, of kopieer de effecten van één paar naar alle paren. Klik op een iris om de vorm apart aan te passen. Zoom in om de binnenrand rond de pupil te verslepen.
+- Zoom tot vier keer verder in. Ook tijdens het uitsnijden en rechtzetten kun je met twee vingers zoomen en pannen. Met **⌘0** zie je weer de hele foto.
+- Met **Effecten → Vervaagvignet** verzacht je de randen van je uitsnede terwijl het midden scherp blijft.
+- Heb je één masker, klik dan op de naam naast **Globaal**. De bijgewerkte videolessen staan offline in Help.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.7.0/Literoom-1.7.0-macOS.zip" length="79895118" type="application/octet-stream" sparkle:edSignature="ooddvjCTXFiXsQb9R6TWb50KIZd1FiTa5zFwgnNz1CUCZTYaG5MCapAppTU9jvhJ1su1yL0GhYRO9RnJvxt8Dg=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.8.0/Literoom-1.8.0-macOS.zip" length="89255193" type="application/octet-stream" sparkle:edSignature="zaSJxfypIP/Ud37wqnanDEAQ6a87HjNJiFzbqY8t8vVASDvArRHdoRZ+BV1N6GbPn19bsqW8AcsB/he15RbkBg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VhpPjetDtoUD4Xu59CiEHYXCW08uVI8L2ZL57WG9wa3WLv1Md5bmUjmtVlFUnG2USKkPqWvkBRErzeN0rdqjDw==
-length: 2517
+edSignature: qVIANCttCbgdjyEInkFLa5HmnM9v2n8sTaJTYzJezmXFLE344W6RWJHYpWedUT0fhU2BmhAKNyf1pWlcXlfsCg==
+length: 2626
 -->
