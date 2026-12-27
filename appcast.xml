@@ -5,27 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.4.2</title>
-            <pubDate>Sun, 27 Dec 2026 06:18:07 +0100</pubDate>
-            <sparkle:version>12</sparkle:version>
-            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+            <title>1.5.0</title>
+            <pubDate>Sun, 27 Dec 2026 15:03:31 +0100</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- **Settings → Diagnostics** now explains which workspace and performance details you can share. Sharing is off by default. If you shared reports in a previous version, turn it on again to continue.
-- Millisecond timestamps and separate timings for waiting, loading, developing and analyzing previews help support investigate slowdowns.
-- Reports can include the active workspace, whether a photo opened from the recent preview cache and a broad CPU core range. Photos, filenames, paths and adjustment values stay on your Mac.
+- Choose **File → Copy from SD Card…** (⇧⌘I) to copy photos without leaving your current series. Literoom suggests the DCIM folder when it finds one card and remembers the destination you choose in Finder.
+- **All Photos** includes older shots you missed. **Newer Photos Only** compares capture times with the latest photo in the destination and its subfolders. Files without a capture date use their last modification time.
+- Both options skip identical files, including renamed copies, using SHA-256. Review filenames and total size before copying. Existing files and originals on the card stay untouched. Checking cloud folders can download photos.
 
 ## Nederlands
 
-- Onder **Instellingen → Diagnostiek** lees je welke gegevens over het werkgebied en de prestaties je kunt delen. Delen staat standaard uit. Deelde je eerder rapporten? Zet dit dan opnieuw aan als je wilt blijven delen.
-- Tijdstippen in milliseconden helpen bij het onderzoeken van vertragingen. Voor voorvertoningen meet Literoom het wachten, laden, ontwikkelen en analyseren afzonderlijk.
-- Rapporten kunnen vermelden welk werkgebied actief was, of een foto uit de cache kwam en in welke groep het aantal CPU-kernen valt. Foto’s, bestandsnamen, paden en ingestelde waarden blijven op je Mac.
+- Kies **Archief → Kopieer van SD-kaart…** (⇧⌘I) om foto’s te kopiëren terwijl je huidige serie open blijft. Literoom stelt bij één herkenbare kaart de DCIM-map voor en onthoudt de doelmap die je in Finder kiest.
+- **Alle foto’s** neemt ook oudere ontbrekende opnames mee. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in de doelmap en de onderliggende mappen. Ontbreekt de opnamedatum, dan telt de wijzigingsdatum van het bestand.
+- Beide opties herkennen identieke bestanden met SHA-256, ook na hernoemen. Controleer vooraf de bestandsnamen en de totale grootte. Bestaande bestanden en de originelen op je kaart blijven intact. Bij de controle kan Literoom foto’s uit de cloud downloaden.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.4.2/Literoom-1.4.2-macOS.zip" length="15472688" type="application/octet-stream" sparkle:edSignature="zF1TsGodfFB3gagK8cxOK6fm/5I4VHcHUl0s7/3GStIGlbaBSGQwNC99iZT8pZOiSIO5B9hX1CdgrqeaRG3UBw=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.5.0/Literoom-1.5.0-macOS.zip" length="15633890" type="application/octet-stream" sparkle:edSignature="EcIxFg0Hw7zqOkC9iGN29hsLNth5hfGKGUsFyi1GfZd+YCwNCjXrvW1p8hPp+wEeBrJfqiK6+zZ0x+EO/WtkDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: TcUPwdCreSHcLhCsRrxKOevYP/luP45hMXBIWI6cgVJfgvOI7FTpwJpCnRsq7a+hKv8o3omDIKuYca/YRs5PCA==
-length: 2385
+edSignature: 02XKNUScQIHnCK2YH7otMqM90hWmSN9fTOw9nR1oojU7VuyyqQQe0M20KTX/Fpw4yYi52pkczafEKh5YZiheBg==
+length: 2656
 -->
