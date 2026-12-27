@@ -5,27 +5,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.5.0</title>
-            <pubDate>Sun, 27 Dec 2026 15:03:31 +0100</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <title>1.6.0</title>
+            <pubDate>Sun, 27 Dec 2026 16:11:08 +0100</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Choose **File → Copy from SD Card…** (⇧⌘I) to copy photos without leaving your current series. Literoom suggests the DCIM folder when it finds one card and remembers the destination you choose in Finder.
-- **All Photos** includes older shots you missed. **Newer Photos Only** compares capture times with the latest photo in the destination and its subfolders. Files without a capture date use their last modification time.
-- Both options skip identical files, including renamed copies, using SHA-256. Review filenames and total size before copying. Existing files and originals on the card stay untouched. Checking cloud folders can download photos.
+- Open a folder to follow changes in it and its subfolders. Photos appear as you copy them. The grid and editor also update when you replace, rename or remove files in Finder.
+- Your selection and filters stay in place as photos arrive. When Literoom recognizes a move within the open folders, your edits, ratings and undo history follow the photo.
+- **Copy from SD Card** checks capture dates faster for CR2 and JPEG files. Review each filename, date, time and size before copying. A clock marks a file’s modification time when the capture date is missing.
+- After copying, choose **Show in Literoom** to clear filters and select the first copy in the grid. If you’re working in another folder, it stays open until you choose to switch.
 
 ## Nederlands
 
-- Kies **Archief → Kopieer van SD-kaart…** (⇧⌘I) om foto’s te kopiëren terwijl je huidige serie open blijft. Literoom stelt bij één herkenbare kaart de DCIM-map voor en onthoudt de doelmap die je in Finder kiest.
-- **Alle foto’s** neemt ook oudere ontbrekende opnames mee. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in de doelmap en de onderliggende mappen. Ontbreekt de opnamedatum, dan telt de wijzigingsdatum van het bestand.
-- Beide opties herkennen identieke bestanden met SHA-256, ook na hernoemen. Controleer vooraf de bestandsnamen en de totale grootte. Bestaande bestanden en de originelen op je kaart blijven intact. Bij de controle kan Literoom foto’s uit de cloud downloaden.
+- Open een map om wijzigingen in die map en de submappen te volgen. Foto’s verschijnen tijdens het kopiëren. Ook als je in Finder een foto vervangt, hernoemt of verwijdert, worden het raster en de editor bijgewerkt.
+- Je selectie en filters blijven staan als er foto’s bijkomen. Herkent Literoom een verplaatsing binnen de geopende mappen, dan verhuizen bewerkingen, sterren en de geschiedenis van je bewerkingen mee.
+- **Kopieer van SD-kaart** controleert de opnamedatum van CR2- en JPEG-bestanden sneller. Bekijk per bestand de naam, datum, tijd en grootte. Ontbreekt de opnamedatum, dan staat er een klokje bij de wijzigingsdatum.
+- Kies na het kopiëren **Toon in Literoom** om de filters te wissen en de eerste kopie te selecteren in het raster. Werk je in een andere map, dan blijft die open totdat je zelf overschakelt.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.5.0/Literoom-1.5.0-macOS.zip" length="15633890" type="application/octet-stream" sparkle:edSignature="EcIxFg0Hw7zqOkC9iGN29hsLNth5hfGKGUsFyi1GfZd+YCwNCjXrvW1p8hPp+wEeBrJfqiK6+zZ0x+EO/WtkDg=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.6.0/Literoom-1.6.0-macOS.zip" length="15725713" type="application/octet-stream" sparkle:edSignature="AAQmRuuERrPTuSd2Jtm6aLVyqsDhAsZY1hG4m7Zf61rblBhdiWcNdDP7ZXf8mVltkQPhpYjThSX3pxh06B3dCw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 02XKNUScQIHnCK2YH7otMqM90hWmSN9fTOw9nR1oojU7VuyyqQQe0M20KTX/Fpw4yYi52pkczafEKh5YZiheBg==
-length: 2656
+edSignature: SYwP7tzorxE6Pm+MEiVa/QFJ6TMLpBAOC1H3+6vPDDT9DNbFGwmK49hYuFOCF5sCUO0RNn0wTLQk5npEBNp6DA==
+length: 2832
 -->
