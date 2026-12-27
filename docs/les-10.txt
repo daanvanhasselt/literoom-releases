@@ -11,3 +11,5 @@ Literoom bewaart je bewerkingen automatisch. Kies onder Archief voor een reserve
 Wil je vaker exporteren met een andere toets? Open de sneltoetsen met Option Command K. Klik op de combinatie en druk je nieuwe toetsen in. Command Z herstelt hier alleen wijzigingen aan sneltoetsen.
 
 Benieuwd wat er nieuw is? Kies Over Literoom en blader met de pijltjestoetsen door de versies.
+
+Open Diagnostiek in de instellingen. Delen staat standaard uit. Zet het aan om feedback te sturen of een rapport te bekijken voordat je het verstuurt. Voor live ondersteuning vraag je een code aan. Pas na jouw akkoord ziet de ondersteuning nieuwe technische meldingen. Sluit het venster om te stoppen.

@@ -18,11 +18,11 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Videolessen in het Nederlands
 
-[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.3.0** in 10 minuten en 42 seconden. Doorzoek alle 75 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
+[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.4.0** in 11 minuten en 6 seconden. Doorzoek alle 77 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
 
 | Les | Duur | Onderwerpen | Transcript |
 | --- | ---: | --- | --- |
-| [Literoom in één minuut](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:05 | Van selectie en export tot instellingen en versiegeschiedenis | [Tekst](docs/overzicht.txt) |
+| [Literoom in één minuut](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:10 | Van selectie en export tot instellingen, versiegeschiedenis en diagnostiek | [Tekst](docs/overzicht.txt) |
 | [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 1:06 | RAW + JPEG koppelen, schermvullend beoordelen, slimme selectie en scherpstelpunten | [Tekst](docs/les-01.txt) |
 | [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:53 | Precisie, waarden invoeren, correcties tijdelijk uitschakelen en vergelijken | [Tekst](docs/les-02.txt) |
 | [Pas alleen lenscorrectie toe](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:47 | Lensprofielen, instellingen kopiëren en selectief toepassen | [Tekst](docs/les-03.txt) |
@@ -32,7 +32,7 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 | [Bewerk alleen de lucht](https://daanvanhasselt.github.io/literoom-releases/#les-07) | 0:47 | Maskers, schilderen, gummen en zachte randen | [Tekst](docs/les-07.txt) |
 | [Verfijn de pupillen](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 0:44 | Oogdetectie, vorm, positie en correcties per oog | [Tekst](docs/les-08.txt) |
 | [Verwijder vlekjes en ruis](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:07 | Klonen, repareren en ruis verminderen op ISO 3200 | [Tekst](docs/les-09.txt) |
-| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:15 | Referentie kopiëren, filmstrip, licht en kleur afstemmen, export, reservekopie, sneltoetsen en versiegeschiedenis | [Tekst](docs/les-10.txt) |
+| [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:32 | Referentie kopiëren, filmstrip, licht en kleur afstemmen, export, reservekopie, sneltoetsen, versiegeschiedenis en ondersteuning | [Tekst](docs/les-10.txt) |
 
 Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. De eerdere leslinks blijven werken. Tijdcodes van voor 1.2.0 kunnen naar een ander fragment verwijzen.
 
@@ -55,6 +55,8 @@ De lessen gebruiken de reisfoto’s uit de app, een [Sony RX100-voorbeeld van ra
 
 Your originals stay on disk. Literoom keeps ratings, adjustments and file paths in your local Application Support folder. It only needs access to the photos and export locations you select. Local diagnostics use Apple’s unified log for version numbers and technical events without recording filenames, paths or photo content. Update checks contact GitHub. RAW decoding and automatic lens correction depend on macOS and the camera file.
 
+Sharing in **Settings → Diagnostics** is off by default. If enabled, Coulisse receives crash stacks, app and macOS versions, a random session ID, technical events, timings and resource measurements. Automatic reports exclude photos, filenames and paths. You can send text feedback, review a report before sending or approve a temporary live support session. Turning sharing off clears unsent diagnostics.
+
 ## Nederlands
 
 [Download Literoom voor Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest). Sluit Literoom, pak het zipbestand uit en sleep de app naar Programma’s.
@@ -64,3 +66,5 @@ Via **Literoom → Over Literoom → Wijzigingen** kun je offline door alle vers
 Literoom is een RAW-editor voor macOS 14 en hoger. Via **Instellingen → Algemeen** kies je de taal en de weergave. Standaard volgt Literoom de taal van je Mac en gebruikt het Engels als terugvaloptie. Met **⌘O** open je een map, met **G** bekijk je het raster en met **E** bewerk je de foto. Druk op **⇧F** om schermvullend te bladeren en op **Esc** om terug te keren. Met **Formaat** combineer je meerdere bestandstypen met vlaggen en sterren. Koppel RAW en JPEG met dezelfde basisnaam in dezelfde map om alleen de RAW te zien. Druk op **A** om licht en kleur af te stemmen. Kies een referentie in de filmstrip of kopieer de referentie met **⌘C** voordat je de doelfoto’s selecteert. Bij één zichtbare foto zonder andere gekopieerde referentie geeft **A** een neutrale automatische correctie. Druk op **F** voor de scherpstelpunten. Een geel kader geeft een geschatte scherptezone aan.
 
 Vergelijk met **B**, **C** of **V**. Schakel bovenaan de inspector tussen histogram, golfvorm en RGB-parade. Houd **⌘** ingedrukt tijdens het slepen om de tooncurve of kleurwielen nauwkeuriger in te stellen. Met **⌘C** kopieer je instellingen en met **⌘V** kies je wat je wilt toepassen. Gebruik **⇧⌘S** om binnen je selectie te synchroniseren, **⇧⌘E** om te exporteren en **⌥⌘K** om sneltoetsen aan te passen. Je originelen blijven intact. Automatische updatecontroles beheer je via **Literoom → Instellingen → Updates**.
+
+**Instellingen → Diagnostiek** staat standaard uit. Als je delen aanzet, ontvangt Coulisse crashgegevens, versiegegevens, een willekeurige sessiecode, technische gebeurtenissen en metingen van prestaties en systeemgebruik. Foto’s, bestandsnamen en paden blijven buiten de automatische rapportage. Je kunt zelf feedback schrijven, een rapport controleren vóór verzending of tijdelijke live ondersteuning toestaan. Uitschakelen wist onverstuurde meldingen. [Bekijk de uitleg over diagnostiek en ondersteuning](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=73.8).

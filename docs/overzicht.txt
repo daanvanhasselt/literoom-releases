@@ -23,3 +23,5 @@ Exporteer je selectie en maak een reservekopie van je catalogus. Je originelen b
 In de instellingen regel je taal, updates en sneltoetsen.
 
 Benieuwd wat er nieuw is? Kies Over Literoom en blader met de pijltjestoetsen door de versies.
+
+Delen staat bij Diagnostiek standaard uit. Je kiest zelf of je crashrapporten deelt.
