@@ -5,27 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.4.1</title>
-            <pubDate>Sun, 27 Dec 2026 05:33:42 +0100</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+            <title>1.4.2</title>
+            <pubDate>Sun, 27 Dec 2026 06:18:07 +0100</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- **Settings → Diagnostics** now includes feature usage. Sharing is off by default. If you shared reports in 1.4.0, turn it on again to continue.
-- Each completed edit counts once. Literoom also records actions such as comparing photos, undoing and redoing. Photos, filenames, paths and adjustment values stay on your Mac.
-- To help pinpoint slowdowns, Literoom measures how long photos take to open and previews take to render, along with CPU time, peak memory and available disk space.
+- **Settings → Diagnostics** now explains which workspace and performance details you can share. Sharing is off by default. If you shared reports in a previous version, turn it on again to continue.
+- Millisecond timestamps and separate timings for waiting, loading, developing and analyzing previews help support investigate slowdowns.
+- Reports can include the active workspace, whether a photo opened from the recent preview cache and a broad CPU core range. Photos, filenames, paths and adjustment values stay on your Mac.
 
 ## Nederlands
 
-- Via **Instellingen → Diagnostiek** kun je nu ook delen welke functies je gebruikt. Delen staat standaard uit. Deelde je rapporten in 1.4.0? Zet dit dan opnieuw aan als je wilt blijven delen.
-- Elke afgeronde bewerking telt één keer. Literoom registreert ook acties zoals vergelijken, ongedaan maken en opnieuw uitvoeren. Foto’s, bestandsnamen, paden en ingestelde waarden blijven op je Mac.
-- Om vertragingen te onderzoeken meet Literoom hoe lang het openen van foto’s en het maken van voorvertoningen duurt. Ook meet de app CPU-tijd, piekgeheugen en beschikbare schijfruimte.
+- Onder **Instellingen → Diagnostiek** lees je welke gegevens over het werkgebied en de prestaties je kunt delen. Delen staat standaard uit. Deelde je eerder rapporten? Zet dit dan opnieuw aan als je wilt blijven delen.
+- Tijdstippen in milliseconden helpen bij het onderzoeken van vertragingen. Voor voorvertoningen meet Literoom het wachten, laden, ontwikkelen en analyseren afzonderlijk.
+- Rapporten kunnen vermelden welk werkgebied actief was, of een foto uit de cache kwam en in welke groep het aantal CPU-kernen valt. Foto’s, bestandsnamen, paden en ingestelde waarden blijven op je Mac.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.4.1/Literoom-1.4.1-macOS.zip" length="15465124" type="application/octet-stream" sparkle:edSignature="q5+F/LsoNgPfVLAX7V81eu9vV7uvxbC0CzumCkbb08ERYtPsQ9LKGx6LkbBaJZEZxtQpUsxCi8tvDtBUNzaGDg=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.4.2/Literoom-1.4.2-macOS.zip" length="15472688" type="application/octet-stream" sparkle:edSignature="zF1TsGodfFB3gagK8cxOK6fm/5I4VHcHUl0s7/3GStIGlbaBSGQwNC99iZT8pZOiSIO5B9hX1CdgrqeaRG3UBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 78vq0YHrz80WSkAzT4uvhSCrC847CBATgx1P/KL8b9jgYc0YpbxJBp02A5/63VUWtKbac5198dHjz/zIXiDHBw==
-length: 2335
+edSignature: TcUPwdCreSHcLhCsRrxKOevYP/luP45hMXBIWI6cgVJfgvOI7FTpwJpCnRsq7a+hKv8o3omDIKuYca/YRs5PCA==
+length: 2385
 -->
