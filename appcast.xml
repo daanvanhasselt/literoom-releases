@@ -5,31 +5,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.9.0</title>
-            <pubDate>Sun, 27 Dec 2026 22:15:35 +0100</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <title>1.9.1</title>
+            <pubDate>Sun, 27 Dec 2026 23:02:42 +0100</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Start browsing large folders sooner. Literoom prioritizes visible thumbnails, keeps previews for your next visit and reuses more work when you zoom or switch photos.
-- Smart Selection analyzes several photos at once and reuses measurements for unchanged files. Progress bars show how far along a task is, with an estimate when the total is unknown.
-- Undo and Redo select the affected photos, even if you have moved on to another image.
-- Double-click a tone curve point to return it to the neutral diagonal without moving the other points.
-- New iris masks follow the eyelids. Choose Eyelids to adjust the upper and lower edges directly on the photo.
+- Open Help → Video Tutorials (⌘?) for a new English overview and ten lessons narrated by Chris. Watch offline, search all 98 chapters or click a word in the transcript to jump to that moment.
+- The tutorials now show the English interface and include English captions. Your app language stays the same.
+- Existing lesson links still work. Shared timecodes from the Dutch edition may point to a different moment.
 
 ## Nederlands
 
-- Je kunt sneller door grote mappen bladeren. Literoom geeft zichtbare miniaturen voorrang, bewaart voorvertoningen voor de volgende keer en hergebruikt ze bij het zoomen en wisselen van foto’s.
-- Slimme selectie analyseert meerdere foto’s tegelijk en hergebruikt de metingen van ongewijzigde bestanden. Voortgangsbalken laten zien hoe ver een taak is. Als het totaal onbekend is, zie je een schatting.
-- Bij ongedaan maken en opnieuw uitvoeren selecteert Literoom de bijbehorende foto’s, ook als je al verder hebt gebladerd.
-- Dubbelklik op een punt in de tooncurve om alleen dat punt terug te zetten op de neutrale diagonaal.
-- Nieuwe irismaskers volgen de oogleden. Kies Oogleden om de boven- en onderrand direct op de foto bij te stellen.
+- Via Help → Videolessen (⌘?) vind je een nieuw Engelstalig overzicht en tien lessen, ingesproken door Chris. Kijk offline, doorzoek alle 98 hoofdstukken of klik op een woord in het transcript om daar verder te luisteren.
+- De lessen tonen de Engelse interface en hebben Engelse ondertitels. De taal van je app blijft hetzelfde.
+- Bestaande leslinks blijven werken. Gedeelde tijdcodes uit de Nederlandse editie kunnen naar een ander moment verwijzen.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.9.0/Literoom-1.9.0-macOS.zip" length="92684728" type="application/octet-stream" sparkle:edSignature="14/5tJKY4Xm5JB1uZWyyyqjP7zPS2hJ/SfHV5+sgMBjcP4zWKK3zXh2oRjYiWbUE4q4TQhfths4SyO7JzwioAA=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.9.1/Literoom-1.9.1-macOS.zip" length="85112246" type="application/octet-stream" sparkle:edSignature="kPIDs2HpsdTV9jvldOpYxxK/6lT6Jzj5LzpE5y0fosOFKNInyXx1IpMRA1H/FmMZTDV4mjQ6ehaTkIRVWBX0Bw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /82ZZ/v7MHOct6RGA6mZViI+ayb/JdM8bckWsrDExqGq8dcL002MSKvbc1pQgTRZ1d/MfYf+613Fm6JgMKJUAA==
-length: 2661
+edSignature: wM6BfnPiI0ojwB5fYgcWix2B8lD9uKPDh5idhTIG2jL2C+v9xa/h05SN7CzWeUMxELdrhVEfZAbEYjYKbtLUBQ==
+length: 2130
 -->
