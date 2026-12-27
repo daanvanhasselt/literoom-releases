@@ -4,7 +4,9 @@ A lightweight, non-destructive RAW editor for macOS 14 and later on Apple silico
 
 [Download Literoom for Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest) · [Release history](https://github.com/daanvanhasselt/literoom-releases/releases) · [Video tutorials](https://daanvanhasselt.github.io/literoom-releases/)
 
-Large folders now show visible thumbnails first. Smart Selection reuses measurements for unchanged photos. A progress bar shows work in progress, with an estimate when the total is unknown.
+The grid loads visible photos first, then prepares thumbnails for all other photos that match your filters. The bar at the bottom shows progress. Scroll to a different row and it gets priority. If your photos are stored online, this can start downloads before you scroll. Leaving the grid stops preloading.
+
+Smart Selection reuses measurements for unchanged photos. A progress bar shows work in progress, with an estimate when the total is unknown.
 
 Press **I** or click **ⓘ** to see camera settings, capture time, dimensions and file size for the active photo. Leave Photo Info open while browsing in the grid, editor or full screen.
 
@@ -38,12 +40,12 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Video tutorials
 
-[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.9.1** in 13 minutes and 48 seconds. Press **/** to search all 98 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
+[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.9.2** in 13 minutes and 48 seconds. Press **/** to search all 98 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
 
 | Tutorial | Duration | Topics | Transcript |
 | --- | ---: | --- | --- |
 | [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:55 | Import, selection, editing, export and settings | [Text](docs/overzicht.txt) |
-| [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:05 | Flags, ratings, Smart Selection, SD cards and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=107.84) | [Text](docs/les-01.txt) |
+| [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:05 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=19.52), flags, ratings, Smart Selection, SD cards and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=107.84) | [Text](docs/les-01.txt) |
 | [Edit and compare](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 1:04 | Precision controls, numeric values, before and after, undo | [Text](docs/les-02.txt) |
 | [Copy only the lens correction](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:43 | Lens profiles and selective batch edits | [Text](docs/les-03.txt) |
 | [Straighten the horizon](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 1:03 | Crop ratios, rotation, horizon, grid and [zoom](https://daanvanhasselt.github.io/literoom-releases/#les-04?t=53.32) | [Text](docs/les-04.txt) |
