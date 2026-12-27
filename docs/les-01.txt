@@ -23,3 +23,5 @@ Klik na het kopiëren op Toon in Literoom. Je wist daarmee de filters en gaat in
 Staat de doelmap al open? Dan verschijnen de foto’s vanzelf, ook in submappen. Hernoem of verwijder je een foto in Finder, dan zie je dat hier terug.
 
 Druk op de letter I om de foto-informatie te bekijken. Zo zie je tijdens het bladeren met welke lens, sluitertijd en welk diafragma je elke foto hebt gemaakt.
+
+Voeg je later foto’s toe aan de map? Klik opnieuw op Analyseer. Literoom hergebruikt de metingen van ongewijzigde foto’s. De balk laat zien hoe ver je bent.

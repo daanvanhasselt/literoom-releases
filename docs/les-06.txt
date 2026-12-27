@@ -13,3 +13,5 @@ Bij Effecten kun je de textuur versterken en korrel toevoegen. Met een licht vig
 Controleer met J of er detail verloren gaat. Blauw waarschuwt voor dichtgelopen schaduwen, rood voor uitgebeten hooglichten. Druk nog eens op J om de waarschuwing te verbergen.
 
 Probeer bij een portret het vervaagvignet. Het midden van je uitsnede blijft scherp. Hoe verder je de regelaar naar rechts sleept, hoe zachter de randen worden.
+
+Dubbelklik op het tweede punt om het terug te zetten op de diagonale lijn. De andere punten blijven waar ze staan.

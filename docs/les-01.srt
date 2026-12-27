@@ -180,3 +180,20 @@ bladeren met welke lens,
 sluitertijd en welk diafragma
 je elke foto hebt gemaakt.
 
+42
+00:02:01,959 --> 00:02:04,069
+Voeg je later foto’s toe aan de map?
+
+43
+00:02:04,119 --> 00:02:06,149
+Klik opnieuw op Analyseer.
+
+44
+00:02:06,279 --> 00:02:09,829
+Literoom hergebruikt de metingen
+van ongewijzigde foto’s.
+
+45
+00:02:09,879 --> 00:02:11,949
+De balk laat zien hoe ver je bent.
+

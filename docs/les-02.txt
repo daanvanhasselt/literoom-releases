@@ -11,3 +11,5 @@ Vink Kleur weer aan. Literoom hergebruikt recente beelden. Duurt het langer, dan
 Druk op C. Sleep de scheidingslijn over de donkere delen. Zie je nu meer detail in de voorgrond?
 
 Druk op V voor beide versies naast elkaar. Zoom met twee vingers en veeg om te verschuiven. Met Command nul past alles weer in beeld.
+
+Al verder gebladerd? Met Command Z maak je de laatste bewerking ongedaan. Literoom selecteert de bijbehorende foto’s. Met Shift Command Z voer je de bewerking opnieuw uit.

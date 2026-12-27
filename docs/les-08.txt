@@ -13,3 +13,5 @@ Zijn er meerdere gezichten? Bewerk één paar en klik op Kopieer effecten naar a
 Kies Alle paren om de belichting van alle ogen tegelijk te veranderen. Met Command Z draai je de hele aanpassing terug.
 
 Zoom verder in en klik op één iris. Sleep het ronde punt op de binnenrand tot de pupil vrij is. De andere maskers blijven staan.
+
+Valt een deel van het masker op de huid? Klik op Oogleden. Versleep het ronde middenpunt om de boog te verplaatsen. Leg de vierkantjes langs de wimperrand.

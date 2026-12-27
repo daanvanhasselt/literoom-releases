@@ -94,3 +94,22 @@ veeg om te verschuiven.
 00:00:50,070 --> 00:00:52,620
 Met Command nul past alles weer in beeld.
 
+23
+00:00:52,704 --> 00:00:53,584
+Al verder gebladerd?
+
+24
+00:00:53,584 --> 00:00:57,024
+Met Command Z maak je de
+laatste bewerking ongedaan.
+
+25
+00:00:57,024 --> 00:01:00,214
+Literoom selecteert de
+bijbehorende foto’s.
+
+26
+00:01:00,544 --> 00:01:03,894
+Met Shift Command Z voer je
+de bewerking opnieuw uit.
+

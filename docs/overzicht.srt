@@ -158,3 +158,13 @@ bladeren met welke lens,
 sluitertijd en welk diafragma
 je elke foto hebt gemaakt.
 
+35
+00:01:41,061 --> 00:01:44,731
+Je kunt al door de eerste foto’s
+bladeren terwijl de rest nog laadt.
+
+36
+00:01:44,821 --> 00:01:48,091
+Bij de slimme selectie zie
+je hoe ver de analyse is.
+

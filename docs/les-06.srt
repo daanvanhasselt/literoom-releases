@@ -110,3 +110,12 @@ Het midden van je uitsnede blijft scherp.
 Hoe verder je de regelaar naar rechts
 sleept, hoe zachter de randen worden.
 
+25
+00:01:15,967 --> 00:01:19,877
+Dubbelklik op het tweede punt om het
+terug te zetten op de diagonale lijn.
+
+26
+00:01:20,127 --> 00:01:22,357
+De andere punten blijven waar ze staan.
+

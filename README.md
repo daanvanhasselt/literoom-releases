@@ -4,6 +4,8 @@ A lightweight, non-destructive RAW editor for macOS 14 and later on Apple silico
 
 [Download Literoom for Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest) · [Release history](https://github.com/daanvanhasselt/literoom-releases/releases) · [Nederlandse videolessen](https://daanvanhasselt.github.io/literoom-releases/)
 
+Large folders now show visible thumbnails first. Smart Selection reuses measurements for unchanged photos. A progress bar shows work in progress, with an estimate when the total is unknown.
+
 Press **I** or click **ⓘ** to see camera settings, capture time, dimensions and file size for the active photo. Leave Photo Info open while browsing in the grid, editor or full screen.
 
 ## Copy from a camera card
@@ -16,7 +18,9 @@ Open a folder to see new copies and changes from Finder, including changes in su
 
 ## Editing portraits
 
-Choose **Add Mask → Eyes → All pairs** to adjust every pair on a group portrait. Click an iris to fine-tune its shape. Under **Effects**, use **Blur Vignette** to soften the edges of your crop while keeping the center sharp.
+Choose **Add Mask → Eyes → All pairs** to adjust every pair on a group portrait. Click an iris to fine-tune its shape. Choose **Eyelids** to fit the mask along the lash line. Under **Effects**, use **Blur Vignette** to soften the edges of your crop while keeping the center sharp.
+
+Double-click a tone curve point to return it to the neutral diagonal. Undo (⌘Z) and Redo (⇧⌘Z) select the photos affected by the edit.
 
 ## Installation and updates
 
@@ -36,23 +40,23 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 Kies **Help → Videolessen** (⌘?) in de app voor de lessen bij jouw versie. Ook zoeken, de ondertitels en het interactieve transcript werken zonder internet.
 
-[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.8.1** in 13 minuten en 39 seconden. Doorzoek alle 93 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
+[Open de interactieve speler](https://daanvanhasselt.github.io/literoom-releases/). Bekijk het overzicht en de tien lessen voor **Literoom 1.9.0** in 14 minuten en 24 seconden. Doorzoek alle 98 hoofdstukken met **/** of klik in het transcript om direct naar een woord te springen. Met **Delen** kopieer je een link naar het huidige moment.
 
 | Les | Duur | Onderwerpen | Transcript |
 | --- | ---: | --- | --- |
-| [Aan de slag met Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:46 | SD-kaart, mappen volgen, selectie, export, instellingen, versiegeschiedenis en diagnostiek | [Tekst](docs/overzicht.txt) |
-| [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:03 | [Foto-informatie](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=112), RAW + JPEG koppelen, slimme selectie, scherpstelpunten en kopiëren vanaf een SD-kaart | [Tekst](docs/les-01.txt) |
-| [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 0:53 | Precisie, waarden invoeren, correcties tijdelijk uitschakelen en vergelijken | [Tekst](docs/les-02.txt) |
+| [Aan de slag met Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:53 | SD-kaart, mappen volgen, selectie, export, instellingen, versiegeschiedenis en diagnostiek · [Voortgang bij het analyseren](https://daanvanhasselt.github.io/literoom-releases/#overzicht?t=100.96) | [Tekst](docs/overzicht.txt) |
+| [Kies je beste foto’s](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:13 | [Foto-informatie](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=112), RAW + JPEG koppelen, slimme selectie, scherpstelpunten en kopiëren vanaf een SD-kaart · [Nieuwe foto’s analyseren](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=121.84) | [Tekst](docs/les-01.txt) |
+| [Bewerk en vergelijk](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 1:05 | Precisie, waarden invoeren, correcties tijdelijk uitschakelen en vergelijken · [Terug naar de bewerkte foto](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=52.6) | [Tekst](docs/les-02.txt) |
 | [Pas alleen lenscorrectie toe](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:47 | Lensprofielen, instellingen kopiëren en selectief toepassen | [Tekst](docs/les-03.txt) |
 | [Zet de horizon recht](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 1:08 | Gradenboog, raster, horizonlijn en [zoomen tijdens het rechtzetten](https://daanvanhasselt.github.io/literoom-releases/#les-04?t=56.68) | [Tekst](docs/les-04.txt) |
 | [Stuur één kleur bij](https://daanvanhasselt.github.io/literoom-releases/#les-05) | 0:55 | Witbalans meten, pipetten, kleurenmixer en puntkleuren | [Tekst](docs/les-05.txt) |
-| [Geef het landschap meer diepte](https://daanvanhasselt.github.io/literoom-releases/#les-06) | 1:17 | Tooncurve, golfvorm, RGB-parade, kleurgradatie en [vervaagvignet](https://daanvanhasselt.github.io/literoom-releases/#les-06?t=66.6) | [Tekst](docs/les-06.txt) |
+| [Geef het landschap meer diepte](https://daanvanhasselt.github.io/literoom-releases/#les-06) | 1:23 | Tooncurve, golfvorm, RGB-parade, kleurgradatie en [vervaagvignet](https://daanvanhasselt.github.io/literoom-releases/#les-06?t=66.6) · [Eén punt terugzetten](https://daanvanhasselt.github.io/literoom-releases/#les-06?t=75.84) | [Tekst](docs/les-06.txt) |
 | [Bewerk alleen de lucht](https://daanvanhasselt.github.io/literoom-releases/#les-07) | 0:54 | Schilderen, gummen, zachte randen en [wisselen van masker](https://daanvanhasselt.github.io/literoom-releases/#les-07?t=46.28) | [Tekst](docs/les-07.txt) |
-| [Verfijn de iris](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 1:13 | Irismaskers, [alle oogparen](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=56.04) en [één iris afstellen](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=63.6) | [Tekst](docs/les-08.txt) |
+| [Verfijn de iris](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 1:23 | Irismaskers, [alle oogparen](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=56.04) en [één iris afstellen](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=63.6) · [Het masker langs de oogleden leggen](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=72.4) | [Tekst](docs/les-08.txt) |
 | [Verwijder vlekjes en ruis](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:07 | Klonen, repareren en ruis verminderen op ISO 3200 | [Tekst](docs/les-09.txt) |
 | [Stem je serie af en exporteer](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:36 | Referentie kopiëren, filmstrip, licht en kleur afstemmen bij portretten, export, reservekopie, sneltoetsen, versiegeschiedenis en ondersteuning | [Tekst](docs/les-10.txt) |
 
-Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. Alle leslinks en woordtijdcodes uit versie 1.7.0 blijven werken.
+Per les vind je [de video, ondertitels en tekst](docs/) bij elkaar. Alle leslinks en woordtijdcodes uit versie 1.8.1 blijven werken.
 
 De lessen gebruiken de reisfoto’s uit de app, een [Sony RX100-voorbeeld van raw.pixls.us](https://raw.pixls.us/), een [NASA-nachtopname op ISO 3200 uit rawpy](https://github.com/letmaik/rawpy/blob/main/test/iss030e122639.NEF) en het [NASA-portret uit scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
 
@@ -86,6 +90,8 @@ Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in subma
 Via **Literoom → Over Literoom → Wijzigingen** kun je offline door alle versies bladeren. [Bekijk de uitleg in les 10](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=68.04).
 
 Literoom is een RAW-editor voor macOS 14 en hoger. Via **Instellingen → Algemeen** kies je de taal en de weergave. Standaard volgt Literoom de taal van je Mac en gebruikt het Engels als terugvaloptie. Met **⌘O** open je een map, met **G** bekijk je het raster en met **E** bewerk je de foto. Druk op **⇧F** om schermvullend te bladeren en op **Esc** om terug te keren. Met **Formaat** combineer je meerdere bestandstypen met vlaggen en sterren. Koppel RAW en JPEG met dezelfde basisnaam in dezelfde map om alleen de RAW te zien. Druk op **A** om licht en kleur af te stemmen. Kies een referentie in de filmstrip of kopieer de referentie met **⌘C** voordat je de doelfoto’s selecteert. Bij één zichtbare foto zonder andere gekopieerde referentie geeft **A** een neutrale automatische correctie. Druk op **F** voor de scherpstelpunten. Een geel kader geeft een geschatte scherptezone aan.
+
+In grote mappen verschijnen de zichtbare miniaturen eerst. Slimme selectie hergebruikt de metingen van ongewijzigde foto’s. Waar nodig schat Literoom de voortgang. Met **⌘Z** en **⇧⌘Z** keer je terug naar de foto’s van de bewerking. Dubbelklik op een punt in de tooncurve om het terug te zetten op de neutrale diagonaal. Bij irismaskers kun je via **Oogleden** de randen langs de wimpers leggen.
 
 Vergelijk met **B**, **C** of **V**. Schakel bovenaan de inspector tussen histogram, golfvorm en RGB-parade. Houd **⌘** ingedrukt tijdens het slepen om de tooncurve of kleurwielen nauwkeuriger in te stellen. Met **⌘C** kopieer je instellingen en met **⌘V** kies je wat je wilt toepassen. Gebruik **⇧⌘S** om binnen je selectie te synchroniseren, **⇧⌘E** om te exporteren en **⌥⌘K** om sneltoetsen aan te passen. Je originelen blijven intact. Automatische updatecontroles beheer je via **Literoom → Instellingen → Updates**.
 

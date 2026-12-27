@@ -33,3 +33,5 @@ Nieuwe foto’s verschijnen vanzelf in een geopende map. Ook wijzigingen in Find
 Zoom verder in, ook tijdens het uitsnijden. Vervaag de randen van een portret en bewerk op een groepsfoto alle ogen tegelijk.
 
 Druk op de letter I om de foto-informatie te bekijken. Zo zie je tijdens het bladeren met welke lens, sluitertijd en welk diafragma je elke foto hebt gemaakt.
+
+Je kunt al door de eerste foto’s bladeren terwijl de rest nog laadt. Bij de slimme selectie zie je hoe ver de analyse is.
