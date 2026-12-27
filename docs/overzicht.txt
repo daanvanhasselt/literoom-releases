@@ -25,3 +25,5 @@ In de instellingen regel je taal, updates en sneltoetsen.
 Benieuwd wat er nieuw is? Kies Over Literoom en blader met de pijltjestoetsen door de versies.
 
 Delen staat bij Diagnostiek standaard uit. Je kiest zelf of je crashrapporten deelt.
+
+Kopieer foto’s van je geheugenkaart. Literoom slaat dubbele bestanden over, ook als je ze hebt hernoemd.
