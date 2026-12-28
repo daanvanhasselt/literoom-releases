@@ -5,27 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.9.2</title>
-            <pubDate>Sun, 27 Dec 2026 23:48:35 +0100</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
+            <title>1.10.0</title>
+            <pubDate>Mon, 28 Dec 2026 11:22:28 +0100</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Open the grid and Literoom loads the photos on screen first, then prepares thumbnails for the rest of the filtered grid. The bar at the bottom shows progress.
-- Jump to another row and Literoom gives that area priority. Compact previews let you start browsing while sharper versions load.
-- For photos stored online, preloading can trigger downloads before you scroll. Leaving the grid stops preloading.
+- In **Settings → Diagnostics**, you can now choose **Share replay until quit** after enabling diagnostics. This separate option is off by default. It shares a simplified view of supported windows, pointer movement and clicks. Your photos, filenames and edits stay private. Turn it off at any time. Replays are kept for up to 30 days.
 
 ## Nederlands
 
-- In het raster laadt Literoom eerst de foto’s op je scherm en daarna de miniaturen van alle andere foto’s die door je filters komen. De balk onderaan toont de voortgang.
-- Spring je naar een andere rij, dan krijgt die voorrang. Dankzij compacte voorvertoningen kun je al bladeren terwijl de scherpere beelden laden.
-- Bij online opgeslagen foto’s kan het voorladen downloads starten voordat je scrolt. Zodra je het raster verlaat, stopt het voorladen.
+- Na het inschakelen van diagnostiek kun je onder **Instellingen → Diagnostiek** kiezen voor **Deel sessie tot afsluiten**. Deze aparte optie staat standaard uit. Je deelt een vereenvoudigde weergave van ondersteunde vensters, muisbewegingen en klikken. Je foto’s, bestandsnamen en bewerkingswaarden blijven privé. Je kunt het delen op elk moment stoppen. Opnames worden maximaal 30 dagen bewaard.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.9.2/Literoom-1.9.2-macOS.zip" length="85911076" type="application/octet-stream" sparkle:edSignature="moWynyrtVI2b6AJQbQptH+p1PMUxzKPJUS4AAOaR56MwO1iW245IRAVBEr0fKF5lN0UXbXLXViiHOQYut22SCw=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.10.0/Literoom-1.10.0-macOS.zip" length="85967633" type="application/octet-stream" sparkle:edSignature="TTrHmjT5k0XoO2QZu4KfxM9GAbhxO7lwKSqthjuAJxoGmXp1z2HbyuvDpQVvHBCR5eE/9yRc04jMFyHP3YsvAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rdZLEHQLzLNQfSYpzOeKcGhs6MiZgzvMQwD2xuTWmrobibnmH00CCGK37Rn+t/aNy21RTKD+Sa2//p37smWEAg==
-length: 2123
+edSignature: UxPoDj5gd6MTC7nFxSTXMlZFmxC4ie43CTfWmouvSyowVHvN9vH3gDp7dIO3EzpeKv/FFVwTz4NjRxq0HvRUDw==
+length: 2002
 -->
