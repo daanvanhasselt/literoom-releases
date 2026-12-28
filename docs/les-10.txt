@@ -12,4 +12,4 @@ Want a different shortcut for export? Press Option Command K. Click the shortcut
 
 To see what's new, open About Literoom and use the arrow keys to browse past releases.
 
-Open Diagnostics in Settings. Sharing is off by default. Turn it on to send feedback or review a report before sending it. For live support, request a code. Support can see new technical events only after you approve. Close the window to end the session.
+Open Diagnostics in Settings to change your saved choices. You can turn off replay separately and still send feedback or review a report before sending it. For live support, request a code. Support can see new technical events only after you approve. Close the window to end the session.

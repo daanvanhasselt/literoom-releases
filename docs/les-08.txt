@@ -14,4 +14,4 @@ Choose All Pairs to adjust exposure for every eye at once. Command Z undoes the 
 
 Zoom in closer and click one iris. Drag the round handle on the inner edge until the pupil is clear. The other masks stay in place.
 
-Does the mask overlap the skin? Click Eyelids. Drag the round center point to move the arc, then line up the squares with the lashes.
+Does the mask overlap the skin? Click Eyelids. Drag the three points on each lid to follow the lashes. They stay in place when you move, resize or rotate the iris.

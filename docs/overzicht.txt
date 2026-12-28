@@ -24,7 +24,7 @@ Open Settings to change the language, manage updates, or customize keyboard shor
 
 To see what's new, open About Literoom and use the arrow keys to browse past releases.
 
-Sharing is off by default in Diagnostics. You decide whether to share crash reports.
+Both switches start on. Save your choices to start sharing, or choose Don’t share.
 
 Copy photos from a memory card. Literoom skips identical files, even if you've renamed them.
 
