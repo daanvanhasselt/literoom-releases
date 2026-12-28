@@ -40,7 +40,7 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Video tutorials
 
-[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.9.2** in 13 minutes and 48 seconds. Press **/** to search all 98 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
+[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.10.0** in 13 minutes and 48 seconds. Press **/** to search all 98 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
 
 | Tutorial | Duration | Topics | Transcript |
 | --- | ---: | --- | --- |
@@ -77,6 +77,8 @@ The lessons use the sample travel photos, a [Sony RX100 image from raw.pixls.us]
 
 Your originals stay on disk. Literoom keeps ratings, adjustments and file paths in your local Application Support folder. It needs access to the photos, camera cards and destination folders you select. Local diagnostics use Apple’s unified log for version numbers and technical events without recording filenames, paths or photo content. Update checks contact GitHub. RAW decoding and automatic lens correction depend on macOS and the camera file.
 
+In **Settings → Diagnostics**, you can now choose **Share replay until quit** after enabling diagnostics. This separate option is off by default. It shares a simplified view of supported windows, pointer movement and clicks. Your photos, filenames and edits stay private. Turn it off at any time. Replays are kept for up to 30 days.
+
 Sharing in **Settings → Diagnostics** is off by default. After upgrading from 1.4.1 or earlier, turn sharing back on if you want to participate. If enabled, Coulisse receives crash stacks, app and macOS versions, a random session ID, technical events, workspace and feature usage, cache hits, CPU core range, photo opening and preview timings, and resource measurements. Automatic reports exclude photos, filenames, paths and adjustment values. You can send text feedback, review a report before sending or approve a temporary live support session. Turning sharing off clears unsent diagnostics.
 
 ## Nederlands
@@ -94,5 +96,7 @@ Literoom is een RAW-editor voor macOS 14 en hoger. Via **Instellingen → Algeme
 In grote mappen verschijnen de zichtbare miniaturen eerst. Slimme selectie hergebruikt de metingen van ongewijzigde foto’s. Waar nodig schat Literoom de voortgang. Met **⌘Z** en **⇧⌘Z** keer je terug naar de foto’s van de bewerking. Dubbelklik op een punt in de tooncurve om het terug te zetten op de neutrale diagonaal. Bij irismaskers kun je via **Oogleden** de randen langs de wimpers leggen.
 
 Vergelijk met **B**, **C** of **V**. Schakel bovenaan de inspector tussen histogram, golfvorm en RGB-parade. Houd **⌘** ingedrukt tijdens het slepen om de tooncurve of kleurwielen nauwkeuriger in te stellen. Met **⌘C** kopieer je instellingen en met **⌘V** kies je wat je wilt toepassen. Gebruik **⇧⌘S** om binnen je selectie te synchroniseren, **⇧⌘E** om te exporteren en **⌥⌘K** om sneltoetsen aan te passen. Je originelen blijven intact. Automatische updatecontroles beheer je via **Literoom → Instellingen → Updates**.
+
+Na het inschakelen van diagnostiek kun je onder **Instellingen → Diagnostiek** kiezen voor **Deel sessie tot afsluiten**. Deze aparte optie staat standaard uit. Je deelt een vereenvoudigde weergave van ondersteunde vensters, muisbewegingen en klikken. Je foto’s, bestandsnamen en bewerkingswaarden blijven privé. Je kunt het delen op elk moment stoppen. Opnames worden maximaal 30 dagen bewaard.
 
 **Instellingen → Diagnostiek** staat standaard uit. Wil je na de update vanaf 1.4.1 of eerder blijven delen? Zet dit dan opnieuw aan. Als je delen aanzet, ontvangt Coulisse crashgegevens, versiegegevens, een willekeurige sessiecode, technische gebeurtenissen, scherm- en functiegebruik, cachegebruik, CPU-klasse, laadtijden van foto’s en voorvertoningen en metingen van systeemgebruik. Foto’s, bestandsnamen, paden en ingestelde waarden blijven buiten de automatische rapportage. Je kunt zelf feedback schrijven, een rapport controleren vóór verzending of tijdelijke live ondersteuning toestaan. Uitschakelen wist onverstuurde meldingen. [Bekijk de uitleg over diagnostiek en ondersteuning](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=69.52).
