@@ -131,3 +131,17 @@ events only after you approve.
 00:01:25,475 --> 00:01:27,625
 Close the window to end the session.
 
+30
+00:01:27,700 --> 00:01:32,490
+While the code is visible,
+click Copy Code or press Command C.
+
+31
+00:01:32,740 --> 00:01:35,530
+The button confirms the whole
+code is on your clipboard.
+
+32
+00:01:35,780 --> 00:01:38,250
+This also works for a diagnostic report.
+

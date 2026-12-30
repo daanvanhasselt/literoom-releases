@@ -35,3 +35,5 @@ Zoom in while you crop. Soften the edges of a portrait or brighten everyone's ey
 Press I for Photo Info. As you browse, check the lens, shutter speed, and aperture for each shot.
 
 You can start browsing while the other photos load. In Smart Selection, the bar shows how far the analysis has progressed.
+
+To copy a support code, click Copy Code or press Command C.

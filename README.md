@@ -40,11 +40,11 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Video tutorials
 
-[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.11.0** in 13 minutes and 51 seconds. Press **/** to search all 98 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
+[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.11.1** in 14 minutes and 7 seconds. Press **/** to search all 100 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
 
 | Tutorial | Duration | Topics | Transcript |
 | --- | ---: | --- | --- |
-| [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 1:55 | Import, selection, editing, export and settings | [Text](docs/overzicht.txt) |
+| [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 2:00 | Import, selection, editing, export and settings | [Text](docs/overzicht.txt) |
 | [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:05 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=19.52), flags, ratings, Smart Selection, SD cards and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=107.84) | [Text](docs/les-01.txt) |
 | [Edit and compare](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 1:04 | Precision controls, numeric values, before and after, undo | [Text](docs/les-02.txt) |
 | [Copy only the lens correction](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:43 | Lens profiles and selective batch edits | [Text](docs/les-03.txt) |
@@ -54,7 +54,7 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 | [Edit just the sky](https://daanvanhasselt.github.io/literoom-releases/#les-07) | 0:56 | Brush, eraser, feathering and [switching masks](https://daanvanhasselt.github.io/literoom-releases/#les-07?t=46.88) | [Text](docs/les-07.txt) |
 | [Refine the iris](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 1:24 | Iris masks, [all pairs](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=54.2) and eyelids | [Text](docs/les-08.txt) |
 | [Remove spots and reduce noise](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:05 | Clone, heal and reduce noise at ISO 3200 | [Text](docs/les-09.txt) |
-| [Match and export a series](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:32 | Reference photos, matching portraits, export, backup, shortcuts, changelog and support | [Text](docs/les-10.txt) |
+| [Match and export a series](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:43 | Reference photos, matching portraits, export, backup, shortcuts, changelog and [copying a support code](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=87.6) | [Text](docs/les-10.txt) |
 
 [Browse the video, captions and text files](docs/). Earlier lesson links still work. Timecodes have changed with the new English narration.
 
@@ -79,7 +79,7 @@ Your originals stay on disk. Literoom keeps ratings, adjustments and file paths 
 
 On first launch after installation or upgrade, both diagnostics and session replay are preselected. Sharing starts only after you save your choices. Choose **Don’t share** to disable both. Literoom remembers your choices. In **Settings → Diagnostics**, you can turn off **Share session replay** separately. Replay shares the layout of supported windows, open panels, control labels, the selected thumbnail’s position, pointer movements and clicks. Your photos, filenames and edits stay private. Turn it off at any time. Replays are kept for up to 30 days.
 
-If you share diagnostics, Coulisse receives crash stacks, app and macOS versions, a random session ID, technical events, workspace and feature usage, cache hits, CPU core range, photo opening and preview timings, and resource measurements. Automatic reports exclude photos, filenames, paths and adjustment values. You can send text feedback, review a report before sending or approve a temporary live support session. Turning sharing off clears unsent diagnostics.
+If you share diagnostics, Coulisse receives crash stacks, app and macOS versions, a random session ID, technical events, workspace and feature usage, cache hits, CPU core range, photo opening and preview timings, and resource measurements. Automatic reports exclude photos, filenames, paths and adjustment values. You can send text feedback, review a report before sending or approve a temporary live support session. Use **Copy code** or **⌘C** to copy a support or report code. Turning sharing off clears unsent diagnostics.
 
 ## Nederlands
 
@@ -99,4 +99,4 @@ Vergelijk met **B**, **C** of **V**. Schakel bovenaan de inspector tussen histog
 
 Bij de eerste start na installatie of update staan diagnostiek en sessieweergave beide aangevinkt. Literoom begint pas met delen nadat je de keuzes opslaat. Kies **Niet delen** om beide uit te zetten. Literoom onthoudt je keuzes. Via **Instellingen → Diagnostiek** kun je **Deel sessieweergave** apart uitschakelen. Bij sessieweergave deel je de indeling van ondersteunde vensters, open panelen, namen van knoppen en schuifregelaars, de positie van de geselecteerde miniatuur, muisbewegingen en klikken. Je foto’s, bestandsnamen en bewerkingswaarden blijven privé. Je kunt het delen op elk moment stoppen. Opnames worden maximaal 30 dagen bewaard.
 
-Als je diagnostiek deelt, ontvangt Coulisse crashgegevens, versiegegevens, een willekeurige sessiecode, technische gebeurtenissen, scherm- en functiegebruik, cachegebruik, CPU-klasse, laadtijden van foto’s en voorvertoningen en metingen van systeemgebruik. Foto’s, bestandsnamen, paden en ingestelde waarden blijven buiten de automatische rapportage. Je kunt zelf feedback schrijven, een rapport controleren vóór verzending of tijdelijke live ondersteuning toestaan. Uitschakelen wist onverstuurde meldingen. [Bekijk de uitleg over diagnostiek en ondersteuning](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=69.52).
+Als je diagnostiek deelt, ontvangt Coulisse crashgegevens, versiegegevens, een willekeurige sessiecode, technische gebeurtenissen, scherm- en functiegebruik, cachegebruik, CPU-klasse, laadtijden van foto’s en voorvertoningen en metingen van systeemgebruik. Foto’s, bestandsnamen, paden en ingestelde waarden blijven buiten de automatische rapportage. Je kunt zelf feedback schrijven, een rapport controleren vóór verzending of tijdelijke live ondersteuning toestaan. Kopieer de support- of rapportcode met **Kopieer code** of **⌘C**. Uitschakelen wist onverstuurde meldingen. [Bekijk de uitleg over diagnostiek en ondersteuning](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=69.52).
