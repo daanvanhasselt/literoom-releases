@@ -12,6 +12,6 @@ Want a different shortcut for export? Press Option Command K. Click the shortcut
 
 To see what's new, open About Literoom and use the arrow keys to browse past releases.
 
-Open Diagnostics in Settings to change your saved choices. You can turn off replay separately and still send feedback or review a report before sending it. For live support, request a code. Support can see new technical events only after you approve. Close the window to end the session.
+Open Diagnostics in Settings to change your saved choices. You can turn off replay separately and still send feedback or review a report before sending it. For live support, request a code. Choose Diagnostics only to share technical events. To show the controls and pointer too, choose Diagnostics and live interface. Photos stay hidden. Return to editing and click Stop Sharing when you finish.
 
 While the code is visible, click Copy Code or press Command C. The button confirms the whole code is on your clipboard. This also works for a diagnostic report.

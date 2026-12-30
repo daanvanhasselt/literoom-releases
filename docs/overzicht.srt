@@ -150,7 +150,11 @@ In Smart Selection, the bar shows
 how far the analysis has progressed.
 
 33
-00:01:50,029 --> 00:01:55,059
-To copy a support code,
-click Copy Code or press Command C.
+00:01:50,029 --> 00:01:52,419
+Copy your support code with Command C.
+
+34
+00:01:52,749 --> 00:01:57,299
+Choose diagnostics only or let
+support see the controls as you work.
 
