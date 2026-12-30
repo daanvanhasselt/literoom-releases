@@ -5,29 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.11.0</title>
-            <pubDate>Tue, 29 Dec 2026 00:18:25 +0100</pubDate>
-            <sparkle:version>23</sparkle:version>
-            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+            <title>1.11.1</title>
+            <pubDate>Wed, 30 Dec 2026 18:26:48 +0100</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.11.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Drag three points independently on each upper and lower eyelid. The lids stay in place when you move, rotate or resize the iris.
-- In **Crop & Straighten**, the handles and rotation dial stay aligned with the crop when you zoom out.
-- Shared replays now show which controls and panels you use and where the selected thumbnail appears. Photos, filenames and adjustment values stay hidden.
-- Review your diagnostics and session replay choices once. Both switches are preselected. Sharing starts only after you save your choices. Choose **Don’t share** to turn both off. Change either setting later in **Settings → Diagnostics**.
+- Click **Copy code** or press **⌘C** to copy the entire live support or diagnostic report code without selecting it first. **Copied** confirms it’s on your clipboard.
 
 ## Nederlands
 
-- Versleep drie punten per boven- en onderooglid afzonderlijk. De oogleden blijven op hun plek wanneer je de iris verplaatst, draait of van grootte verandert.
-- Bij **Uitsnijden en rechtzetten** blijven de handgrepen en de rotatieboog bij het uitzoomen op het uitsnedekader aansluiten.
-- Bij gedeelde sessies zie je welke knoppen en panelen zijn gebruikt en waar de geselecteerde miniatuur staat. Foto’s, bestandsnamen en bewerkingswaarden blijven verborgen.
-- Kies eenmalig of je diagnostiek en sessieweergave wilt delen. Beide schakelaars staan standaard aan. Delen begint pas als je je keuzes opslaat. Kies **Niet delen** om beide uit te zetten. Je kunt je keuzes later wijzigen via **Instellingen → Diagnostiek**.
+- Klik op **Kopieer code** of druk op **⌘C** om de hele code voor live ondersteuning of een diagnostisch rapport te kopiëren. Je hoeft de tekst niet eerst te selecteren. Zodra de code op je klembord staat, zie je **Gekopieerd**.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.11.0/Literoom-1.11.0-macOS.zip" length="86213389" type="application/octet-stream" sparkle:edSignature="wWueN5BjBWKmdOqUB6YNEirLm1ac9zaTUpHzh7S/G1Lmf3IRs252guhQXgJ7GwpwRNuI/nYjdbXlABAL3hB7Ag=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.11.1/Literoom-1.11.1-macOS.zip" length="86884025" type="application/octet-stream" sparkle:edSignature="beyWOq/kM/3qNXGYhtKeUAZJzfC0O0EQyBozntjyj2CDrF4SXNBTm8ha/efkMXzTv/KOIOoIz1ann+tJuMSXAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 99gulwxWK2xaiSBiuj60LhIpaoWBnJDvpF+neR5CEsCDNAOIJjtqHZ/PTXKRywAoGc6PsUHtSJng8BeDj1Q4Cg==
-length: 2617
+edSignature: IEoMyGUBNxTSdD4UaeiKM+V/FUXkp17r0HMMHXtk+4roKSMkDn8r1R+GJ3PM5aA4KZ+u71DmWCBXhU9HADTgBg==
+length: 1666
 -->
