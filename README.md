@@ -12,7 +12,7 @@ Press **I** or click **ⓘ** to see camera settings, capture time, dimensions an
 
 ## Copy from a camera card
 
-Choose **File → Copy from SD Card…** (⇧⌘I). Select your card and a destination in Finder, such as a synced Google Drive folder. Choose **All Photos** to include older missing photos or **Newer Photos Only** to use the latest capture date in the destination and its subfolders. Files without capture dates use their modification times.
+Click the SD card icon next to the folder button when Literoom detects a card with a **DCIM** folder. You can also choose **File → Copy from SD Card…** (⇧⌘I) at any time. Check the source and choose a destination in Finder, such as a synced Google Drive folder. Choose **All Photos** to include older missing photos or **Newer Photos Only** to use the latest capture date in the destination and its subfolders. Files without capture dates use their modification times.
 
 Literoom needs read access to the card and write access to the destination. It checks files of the same size using SHA-256, skips identical copies even after renaming, and shows each filename, date, time and size before copying. A clock marks the modification time when the capture date is missing. Checking cloud files may download them. Your sync provider handles uploads.
 
@@ -40,12 +40,12 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Video tutorials
 
-[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.13.0** in 14 minutes and 42 seconds. Press **/** to search all 101 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
+[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.14.0** in 14 minutes and 50 seconds. Press **/** to search all 102 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
 
 | Tutorial | Duration | Topics | Transcript |
 | --- | ---: | --- | --- |
-| [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 2:03 | Import, selection, editing, export and settings | [Text](docs/overzicht.txt) |
-| [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:09 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=23.84), flags, ratings, Smart Selection, SD cards and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=112.12) | [Text](docs/les-01.txt) |
+| [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 2:05 | Import, selection, editing, export and settings | [Text](docs/overzicht.txt) |
+| [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:16 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=23.84), flags, ratings, Smart Selection, [SD cards](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68) and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=119.64) | [Text](docs/les-01.txt) |
 | [Edit and compare](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 1:09 | Precision controls, numeric values, before and after, undo | [Text](docs/les-02.txt) |
 | [Copy only the lens correction](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:43 | Lens profiles and selective batch edits | [Text](docs/les-03.txt) |
 | [Straighten the horizon](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 1:03 | Crop ratios, rotation, horizon, grid and [zoom](https://daanvanhasselt.github.io/literoom-releases/#les-04?t=53.32) | [Text](docs/les-04.txt) |
@@ -86,9 +86,9 @@ If you share diagnostics, Coulisse receives crash stacks, app and macOS versions
 
 [Download Literoom voor Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest). Sluit Literoom, pak het zipbestand uit en sleep de app naar Programma’s.
 
-Met **Archief → Kopieer van SD-kaart…** (⇧⌘I) kopieer je foto’s naar een lokale of gesynchroniseerde map. **Alle foto’s** zoekt ook oudere ontbrekende opnames. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in je doelmap en de onderliggende mappen. Identieke bestanden worden in beide gevallen overgeslagen. [Bekijk de uitleg in les 1](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68).
+Zodra Literoom een kaart met een map **DCIM** herkent, verschijnt naast de mapknop een SD-kaartknop. Met die knop of via **Archief → Kopieer van SD-kaart…** (⇧⌘I) kopieer je foto’s naar een lokale of gesynchroniseerde map. **Alle foto’s** zoekt ook oudere ontbrekende opnames. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in je doelmap en de onderliggende mappen. Identieke bestanden worden in beide gevallen overgeslagen. [Bekijk de uitleg in les 1](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68).
 
-Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in submappen. Je filters blijven actief. Met [Toon in Literoom](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=97.36) wis je na het kopiëren de filters en ga je naar de eerste kopie in het raster.
+Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in submappen. Je filters blijven actief. Met [Toon in Literoom](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=104.88) wis je na het kopiëren de filters en ga je naar de eerste kopie in het raster.
 
 Via **Literoom → Over Literoom → Wijzigingen** kun je offline door alle versies bladeren. [Bekijk de uitleg in les 10](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=66.08).
 

@@ -12,7 +12,9 @@ Click the stack icon and choose Analyze. Show the best photo in each stack. Choo
 
 Press E to edit, then F to check focus. A dashed yellow box is an estimate. Mint green boxes come from the camera.
 
-Insert your card. In the File menu, choose Copy from SD Card. Check the source, then pick a destination like your Google Drive folder.
+Insert your camera card. When Literoom finds the photo folder, a card icon appears beside the folder icon. Click the card to start.
+
+You can also choose Copy from SD Card in the File menu. Check the source and choose a destination, like your Google Drive folder.
 
 All Photos includes older shots missing from the folder. Newer Photos Only starts after the most recent shot in the destination.
 
