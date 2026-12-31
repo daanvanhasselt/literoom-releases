@@ -1,6 +1,6 @@
 The foreground looks dark. Drag Exposure to the right. Hold Command halfway through the drag for finer control, then release it to speed up again.
 
-For an exact adjustment, click the number and type a value. Press Tab for the next field. Option-click the number to reset it.
+Click the number once and use the up and down arrows. Hold Command for finer steps or Shift for larger steps. Double-click to type a value. Press Tab for the next field. Option-click the number to reset it.
 
 Add a little vibrance. Watch how the colors in the foreground change.
 

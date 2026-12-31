@@ -2,7 +2,7 @@ Choose an edited shot taken in similar light and press Command C. Literoom remem
 
 Select your target photos and press A. Your reference is ready. To choose another, scroll through the filmstrip, use the arrow keys, or search by filename.
 
-Choose light, color, or both and confirm. Literoom adjusts each target individually and leaves your reference untouched. Command Z undoes the whole batch.
+Choose light, color, or both. Try one photo, then include it in a batch with the same reference. The correction stays the same, and the reference stays untouched. Command Z undoes the batch.
 
 Press Shift Command E to export. For sharing, choose JPEG and set the quality and the length of the longest edge. For further editing, try a sixteen-bit TIFF.
 

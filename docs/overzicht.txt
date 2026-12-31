@@ -10,7 +10,7 @@ Adjust the exposure and white balance. Make the grass greener while keeping the 
 
 Check the light in your photo using the histogram or the waveform.
 
-Fine-tune the contrast with the tone curve. Add a hint of blue to the shadows and a subtle vignette.
+Use the arrow keys to fine-tune slider values. Shape contrast with the tone curve and place a vignette around your subject.
 
 Use masks to edit the sky, a face, or just the irises. Retouch spots and reduce noise.
 

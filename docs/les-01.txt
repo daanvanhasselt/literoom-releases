@@ -1,4 +1,4 @@
-Press Command O to open your travel folder. If you shot RAW and JPEG together, select both formats.
+To practice, choose Sample Photos from the File menu. For your own shots, press Command O and open a folder. If you shot RAW and JPEG together, select both formats.
 
 Open Format and choose Pair RAW plus JPEG. Files with the same base name in the same folder appear as one RAW photo. To edit the JPEG, select just that format.
 

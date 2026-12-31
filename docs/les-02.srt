@@ -17,90 +17,99 @@ control, then release
 it to speed up again.
 
 5
-00:00:09,654 --> 00:00:13,444
-For an exact adjustment,
-click the number and type a value.
+00:00:09,654 --> 00:00:12,964
+Click the number once and
+use the up and down arrows.
 
 6
-00:00:13,574 --> 00:00:15,564
-Press Tab for the next field.
+00:00:13,014 --> 00:00:16,844
+Hold Command for finer steps
+or Shift for larger steps.
 
 7
-00:00:15,654 --> 00:00:17,884
-Option-click the number to reset it.
+00:00:17,174 --> 00:00:19,164
+Double-click to type a value.
 
 8
-00:00:17,975 --> 00:00:19,725
-Add a little vibrance.
+00:00:19,254 --> 00:00:21,084
+Press Tab for the next field.
 
 9
-00:00:19,815 --> 00:00:22,445
+00:00:21,334 --> 00:00:23,564
+Option-click the number to reset it.
+
+10
+00:00:23,644 --> 00:00:25,394
+Add a little vibrance.
+
+11
+00:00:25,484 --> 00:00:28,114
 Watch how the colors in
 the foreground change.
 
-10
-00:00:22,534 --> 00:00:26,004
+12
+00:00:28,203 --> 00:00:31,673
 Uncheck Color to see the shot
 without that correction.
 
-11
-00:00:26,054 --> 00:00:27,964
+13
+00:00:31,723 --> 00:00:33,633
 The exposure stays the same.
 
-12
-00:00:28,060 --> 00:00:29,650
+14
+00:00:33,728 --> 00:00:35,318
 Turn Color back on.
 
-13
-00:00:29,820 --> 00:00:32,330
+15
+00:00:35,488 --> 00:00:37,998
 Literoom reuses recent previews.
 
-14
-00:00:32,380 --> 00:00:35,170
+16
+00:00:38,048 --> 00:00:40,838
 A bar below the photo
 shows rendering progress.
 
-15
-00:00:35,420 --> 00:00:37,570
+17
+00:00:41,088 --> 00:00:43,238
 Press B to see the original.
 
-16
-00:00:37,660 --> 00:00:41,530
+18
+00:00:43,329 --> 00:00:47,199
 Press C and drag the divider
 across the darker areas.
 
-17
-00:00:41,580 --> 00:00:43,890
+19
+00:00:47,249 --> 00:00:49,559
 Can you see more detail
 in the foreground?
 
-18
-00:00:43,969 --> 00:00:46,599
+20
+00:00:49,638 --> 00:00:52,268
 Press V for a side-by-side comparison.
 
-19
-00:00:46,849 --> 00:00:49,959
+21
+00:00:52,518 --> 00:00:55,628
 Pinch to zoom and swipe
 with two fingers to pan.
 
-20
-00:00:50,289 --> 00:00:52,999
+22
+00:00:55,958 --> 00:00:58,668
 Press Command zero to
 fit the photo again.
 
-21
-00:00:53,074 --> 00:00:54,584
+23
+00:00:58,742 --> 00:01:00,252
 Already on another photo?
 
-22
-00:00:54,834 --> 00:00:57,624
+24
+00:01:00,502 --> 00:01:03,292
 Press Command Z to undo the last edit.
 
-23
-00:00:57,714 --> 00:00:59,984
+25
+00:01:03,382 --> 00:01:05,652
 Literoom selects the photos it affected.
 
-24
-00:01:00,034 --> 00:01:02,744
+26
+00:01:05,702 --> 00:01:08,412
 Press Shift Command Z to redo it.
 

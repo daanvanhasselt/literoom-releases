@@ -1,182 +1,187 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:03.420
-Press Command O to open
-your travel folder.
+00:00:00.550 --> 00:00:04.140
+To practice, choose Sample
+Photos from the File menu.
 
 2
-00:00:03.670 --> 00:00:07.900
+00:00:04.230 --> 00:00:07.980
+For your own shots,
+press Command O and open a folder.
+
+3
+00:00:08.070 --> 00:00:12.220
 If you shot RAW and JPEG together,
 select both formats.
 
-3
-00:00:07.982 --> 00:00:11.412
+4
+00:00:12.293 --> 00:00:15.723
 Open Format and choose
 Pair RAW plus JPEG.
 
-4
-00:00:11.742 --> 00:00:16.502
+5
+00:00:16.053 --> 00:00:20.813
 Files with the same base name in the
 same folder appear as one RAW photo.
 
-5
-00:00:16.502 --> 00:00:19.572
+6
+00:00:20.813 --> 00:00:23.883
 To edit the JPEG,
 select just that format.
 
-6
-00:00:19.647 --> 00:00:21.557
+7
+00:00:23.957 --> 00:00:25.867
 Press G for the grid.
 
-7
-00:00:21.647 --> 00:00:26.237
+8
+00:00:25.957 --> 00:00:30.547
 Pick with P, reject with X,
 and clear the flag with U.
 
-8
-00:00:26.367 --> 00:00:28.557
+9
+00:00:30.677 --> 00:00:32.867
 Use the number keys to rate a shot.
 
-9
-00:00:28.607 --> 00:00:30.917
+10
+00:00:32.917 --> 00:00:35.227
 Rejected photos stay on disk.
 
-10
-00:00:30.998 --> 00:00:33.388
+11
+00:00:35.308 --> 00:00:37.698
 Press Shift F to fill the screen.
 
-11
-00:00:33.638 --> 00:00:35.468
+12
+00:00:37.948 --> 00:00:39.778
 Browse with the arrow keys.
 
-12
-00:00:35.558 --> 00:00:38.468
+13
+00:00:39.868 --> 00:00:42.778
 Move the pointer to the bottom
 to reveal the controls.
 
-13
-00:00:38.518 --> 00:00:40.348
+14
+00:00:42.828 --> 00:00:44.658
 Press Escape to return.
 
-14
-00:00:40.442 --> 00:00:42.112
+15
+00:00:44.752 --> 00:00:46.422
 Combine flags at the top.
 
-15
-00:00:42.362 --> 00:00:47.392
+16
+00:00:46.672 --> 00:00:51.702
 For example, show picked and unflagged
 photos with at least four stars.
 
-16
-00:00:47.482 --> 00:00:50.472
+17
+00:00:51.792 --> 00:00:54.782
 Click the stack icon and choose Analyze.
 
-17
-00:00:50.602 --> 00:00:52.752
+18
+00:00:54.912 --> 00:00:57.062
 Show the best photo in each stack.
 
-18
-00:00:53.002 --> 00:00:56.752
+19
+00:00:57.312 --> 00:01:01.062
 Choose Match All to require
 every filter you checked.
 
-19
-00:00:56.848 --> 00:01:00.198
+20
+00:01:01.158 --> 00:01:04.508
 Press E to edit, then F to check focus.
 
-20
-00:01:00.288 --> 00:01:03.008
+21
+00:01:04.598 --> 00:01:07.318
 A dashed yellow box is an estimate.
 
-21
-00:01:03.008 --> 00:01:05.398
+22
+00:01:07.318 --> 00:01:09.708
 Mint green boxes come from the camera.
 
-22
-00:01:05.482 --> 00:01:06.672
+23
+00:01:09.792 --> 00:01:10.982
 Insert your card.
 
-23
-00:01:07.082 --> 00:01:10.762
+24
+00:01:11.392 --> 00:01:15.072
 In the File menu,
 choose Copy from SD Card.
 
-24
-00:01:10.762 --> 00:01:14.832
+25
+00:01:15.072 --> 00:01:19.142
 Check the source, then pick a destination
 like your Google Drive folder.
 
-25
-00:01:14.926 --> 00:01:18.606
+26
+00:01:19.236 --> 00:01:22.916
 All Photos includes older
 shots missing from the folder.
 
-26
-00:01:18.606 --> 00:01:23.156
+27
+00:01:22.916 --> 00:01:27.466
 Newer Photos Only starts after the
 most recent shot in the destination.
 
-27
-00:01:23.247 --> 00:01:25.397
+28
+00:01:27.557 --> 00:01:29.707
 Click Check for New Photos.
 
-28
-00:01:25.487 --> 00:01:28.957
+29
+00:01:29.797 --> 00:01:33.267
 Literoom compares the files
 and skips identical copies.
 
-29
-00:01:29.007 --> 00:01:31.117
+30
+00:01:33.317 --> 00:01:35.427
 Review the list and click Copy.
 
-30
-00:01:31.167 --> 00:01:33.077
+31
+00:01:35.477 --> 00:01:37.387
 The originals stay on the card.
 
-31
-00:01:33.161 --> 00:01:35.871
+32
+00:01:37.471 --> 00:01:40.181
 Click Show in Literoom
 to clear your filters
 
-32
-00:01:35.881 --> 00:01:38.431
+33
+00:01:40.191 --> 00:01:42.741
 and jump to the first
 new copy in the grid.
 
-33
-00:01:38.503 --> 00:01:43.943
+34
+00:01:42.814 --> 00:01:48.254
 If the destination is open, new photos
 appear automatically, even in subfolders.
 
-34
-00:01:43.943 --> 00:01:47.853
+35
+00:01:48.254 --> 00:01:52.164
 Rename or remove a file in
 Finder and the grid updates too.
 
-35
-00:01:47.947 --> 00:01:50.297
+36
+00:01:52.257 --> 00:01:54.607
 Press I for Photo Info.
 
-36
-00:01:50.427 --> 00:01:55.537
+37
+00:01:54.737 --> 00:01:59.847
 As you browse, check the lens, shutter
 speed, and aperture for each shot.
 
-37
-00:01:55.615 --> 00:01:56.965
+38
+00:01:59.925 --> 00:02:01.275
 Added more photos?
 
-38
-00:01:56.975 --> 00:01:58.405
+39
+00:02:01.285 --> 00:02:02.715
 Click Analyze again.
 
-39
-00:01:58.495 --> 00:02:02.015
+40
+00:02:02.805 --> 00:02:06.325
 Literoom reuses measurements
 for unchanged files.
 
-40
-00:02:02.015 --> 00:02:03.765
+41
+00:02:06.325 --> 00:02:08.075
 The bar shows your progress.
 

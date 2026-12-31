@@ -14,4 +14,6 @@ Press J to check for lost detail. Blue marks clipped shadows and red marks blown
 
 Try Blur Vignette on a portrait. The center of your crop stays sharp. Drag farther to the right for softer edges.
 
+Click the name of either vignette to expand it. Choose Pick center and click the face. Radius sets the area that stays clear. Increase Falloff for a softer transition.
+
 Double-click the second point on the tone curve to return it to the diagonal. The other points stay put.
