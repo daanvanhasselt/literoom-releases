@@ -5,25 +5,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.14.0</title>
-            <pubDate>Thu, 31 Dec 2026 15:28:14 +0100</pubDate>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+            <title>1.15.0</title>
+            <pubDate>Thu, 31 Dec 2026 16:50:06 +0100</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- When Literoom detects a camera card with a DCIM folder, an SD card button appears next to Open. Click it to copy photos. The button disappears when you eject the card.
-- Open Photos or Folders now uses a plain folder icon.
+- Press Shift-A or click the wand to open Auto Adjust. Preview ten styles, from Neutral to Noir. Use the arrow keys to browse and click Before to compare.
+- Apply a style to one photo or a whole selection. Literoom adjusts light and color for each shot and keeps your crop and masks. Press Command-Z to undo the batch.
+- Press A to match a reference photo. Match Light & Color now accounts for changes in framing and background, with more protection for faces and bright details.
+- You can turn on English captions in the tutorial player. The File menu stays visible after you close the tutorials or About window.
 
 ## Nederlands
 
-- Zodra Literoom een camerakaart met een DCIM-map herkent, verschijnt naast Openen een SD-kaartknop. Klik erop om foto’s te kopiëren. Bij uitwerpen verdwijnt de knop.
-- Open foto’s of mappen heeft nu een mapicoon zonder plusje.
+- Druk op Shift-A of klik op het toverstafje voor Automatisch corrigeren. Bekijk tien stijlen, van Neutraal tot Noir. Blader met de pijltjestoetsen en klik op Voor om te vergelijken.
+- Pas een stijl toe op één foto of op je hele selectie. Literoom bepaalt licht en kleur per foto en behoudt je uitsnede en maskers. Met Command-Z maak je de hele reeks in één keer ongedaan.
+- Druk op A om een referentiefoto te kiezen. Literoom houdt bij het afstemmen van licht en kleur nu rekening met verschillen in kadrering en achtergrond en beschermt gezichten en lichte details beter.
+- Je kunt Engelse ondertitels aanzetten in de videolessen. Het menu Archief blijft zichtbaar als je de lessen of het venster Over Literoom sluit.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.14.0/Literoom-1.14.0-macOS.zip" length="89679660" type="application/octet-stream" sparkle:edSignature="QysKIKKwIA5/Rs2IkW7bOl2Ao5+mEZx+sEanZ3vLWwDwhil8/kDQHj5p5YCG8mr8twzOwxxh7n6S9MSjp95iBw=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.15.0/Literoom-1.15.0-macOS.zip" length="92914071" type="application/octet-stream" sparkle:edSignature="CfIF7au1HaA5YGufsarWyfoYpCu9kFWH6vMYMesDdukjPBjhwh0L36K6hnQV8EvkuF7nXWm0cs05gGDUi/SuCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +fmkH6SwcN6MYN6hsiR6dDJiZgU/S6clrudesOY2HDrREhHUUq0iJj2TyH9PTVfrvnmykORghuubBefTA8uRAA==
-length: 1720
+edSignature: OPJIkGVPE0lhJ2DEnYpTQLiP9yATPboroMcZBvjIFgMZYqZANOxRlRKdDy17M8eXto1xayDmJZD3ZIc7r1tcCQ==
+length: 2600
 -->
