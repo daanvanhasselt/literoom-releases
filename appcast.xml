@@ -5,25 +5,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.12.0</title>
-            <pubDate>Wed, 30 Dec 2026 20:04:06 +0100</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
+            <title>1.13.0</title>
+            <pubDate>Thu, 31 Dec 2026 12:21:43 +0100</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- During live support, choose diagnostics only or let support see the controls, pointer and clicks. Photos, filenames and adjustment values stay hidden.
-- Once connected, return to editing. Stop sharing in the editor or Settings.
+- Match Light & Color now gives the same result for a photo on its own and in a batch. Repeating a match no longer stacks corrections.
+- Expand Vignette or Blur Vignette in Effects to pick a center on the photo and adjust radius and falloff independently.
+- Click a slider value and use ↑ or ↓ to adjust it. Hold Command for finer steps or Shift for larger steps. Double-click to type.
+- Find the practice collection under File → Sample Photos.
 
 ## Nederlands
 
-- Kies bij live ondersteuning voor alleen diagnostiek of laat de helpdesk ook meekijken met de bediening. Je foto’s, bestandsnamen en bewerkingswaarden blijven verborgen.
-- Na goedkeuring kun je het venster sluiten en doorwerken. Stop het delen in de editor of via Instellingen.
+- Licht en kleur afstemmen geeft voor een losse foto hetzelfde resultaat als in een reeks. Bij opnieuw afstemmen stapelen correcties zich niet meer op.
+- Klap Vignet of Vervaagvignet uit onder Effecten. Kies het middelpunt op de foto en stel straal en verloop afzonderlijk in.
+- Klik op een schuifwaarde en pas die aan met ↑ of ↓. Houd Command ingedrukt voor kleinere stappen of Shift voor grotere. Dubbelklik om te typen.
+- Je vindt de oefenfoto’s onder Archief → Voorbeeldserie.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.12.0/Literoom-1.12.0-macOS.zip" length="87180978" type="application/octet-stream" sparkle:edSignature="gU5PEtwLLgGTuCVdFEbrg0Ad5V0ZIZscopjG96qzADrpGmN7pmxsDE+wMPjrzbU21hDcd9yGL2rymU3haxgvAA=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.13.0/Literoom-1.13.0-macOS.zip" length="88682010" type="application/octet-stream" sparkle:edSignature="nY8wJoMObJsx7012tp1n2AkqFy00zZ6fVqXenvayZ7Onaf5/ZSQY1vwdNT/JOgnFORzzWwfP+Mlqzwbe3aalAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UhXEQmR27B0xNBJucXUDsKB1BpLdJ0P28dx/BPbHjhhYAtO4NW8wwzIChOyVOaY6eoGM80HYmHw6MOG+UqfnCA==
-length: 1773
+edSignature: 16T3ZDaio4rCas45d2l7VgE4Z/MEtIAy8UC6GsH/6U4DQ8oo5xXxnb3Zed1jH1CQry8RErILuIE21enmlWY5Ag==
+length: 2202
 -->
