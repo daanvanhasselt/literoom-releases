@@ -61,101 +61,110 @@ Drag the divider across the photo to
 compare your edit with the original.
 
 14
-00:00:49,209 --> 00:00:54,799
+00:00:49,209 --> 00:00:52,079
+Press Shift A to preview ten styles.
+
+15
+00:00:52,169 --> 00:00:55,679
+Literoom adjusts each photo in
+your selection individually.
+
+16
+00:00:55,753 --> 00:01:01,343
 Match the light and color to a photo you
 copied, or copy just the lens correction.
 
-15
-00:00:54,891 --> 00:00:57,771
+17
+00:01:01,436 --> 00:01:04,316
 Export your picks and
 back up your catalog.
 
-16
-00:00:57,771 --> 00:00:59,761
+18
+00:01:04,316 --> 00:01:06,306
 Your originals stay intact.
 
-17
-00:00:59,842 --> 00:01:02,162
+19
+00:01:06,386 --> 00:01:08,706
 Open Settings to change the language,
 
-18
-00:01:02,162 --> 00:01:05,512
+20
+00:01:08,706 --> 00:01:12,056
 manage updates,
 or customize keyboard shortcuts.
 
-19
-00:01:05,603 --> 00:01:08,323
+21
+00:01:12,147 --> 00:01:14,867
 To see what's new,
 open About Literoom and
 
-20
-00:01:08,323 --> 00:01:11,273
+22
+00:01:14,867 --> 00:01:17,817
 use the arrow keys to
 browse past releases.
 
-21
-00:01:11,363 --> 00:01:13,313
+23
+00:01:17,908 --> 00:01:19,858
 Both switches start on.
 
-22
-00:01:13,443 --> 00:01:17,273
+24
+00:01:19,988 --> 00:01:23,818
 Save your choices to start sharing,
 or choose Don’t share.
 
-23
-00:01:17,359 --> 00:01:20,949
+25
+00:01:23,904 --> 00:01:27,494
 Click the card icon beside
 the folder to copy photos.
 
-24
-00:01:21,039 --> 00:01:24,869
+26
+00:01:27,584 --> 00:01:31,414
 Literoom skips identical files,
 even if you've renamed them.
 
-25
-00:01:24,948 --> 00:01:27,588
+27
+00:01:31,493 --> 00:01:34,133
 An open folder updates
 automatically when new
 
-26
-00:01:27,588 --> 00:01:30,698
+28
+00:01:34,133 --> 00:01:37,243
 photos arrive or you
 make changes in Finder.
 
-27
-00:01:30,787 --> 00:01:32,537
+29
+00:01:37,332 --> 00:01:39,082
 Zoom in while you crop.
 
-28
-00:01:32,947 --> 00:01:37,417
+30
+00:01:39,492 --> 00:01:43,962
 Soften the edges of a portrait or
 brighten everyone's eyes in a group shot.
 
-29
-00:01:37,489 --> 00:01:39,559
+31
+00:01:44,033 --> 00:01:46,103
 Press I for Photo Info.
 
-30
-00:01:39,969 --> 00:01:44,999
+32
+00:01:46,513 --> 00:01:51,543
 As you browse, check the lens, shutter
 speed, and aperture for each shot.
 
-31
-00:01:45,078 --> 00:01:47,868
+33
+00:01:51,622 --> 00:01:54,412
 You can start browsing while
 the other photos load.
 
-32
-00:01:47,958 --> 00:01:52,428
+34
+00:01:54,502 --> 00:01:58,972
 In Smart Selection, the bar shows
 how far the analysis has progressed.
 
-33
-00:01:52,510 --> 00:01:54,900
+35
+00:01:59,055 --> 00:02:01,445
 Copy your support code with Command C.
 
-34
-00:01:55,230 --> 00:01:59,780
+36
+00:02:01,775 --> 00:02:06,325
 Choose diagnostics only or let
 support see the controls as you work.
 

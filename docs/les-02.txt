@@ -13,3 +13,9 @@ Press C and drag the divider across the darker areas. Can you see more detail in
 Press V for a side-by-side comparison. Pinch to zoom and swipe with two fingers to pan. Press Command zero to fit the photo again.
 
 Already on another photo? Press Command Z to undo the last edit. Literoom selects the photos it affected. Press Shift Command Z to redo it.
+
+Select two photos and press Shift A, or click the wand. Start with Neutral. The ten previews show how each style would look on the active photo.
+
+Press the down arrow to try Vintage. Click Before to compare it with your current edit. Click Before again, then apply the style to both photos.
+
+Literoom sets light and color separately for each shot. Your crops and masks stay in place. Fine-tune the sliders, or press Command Z right after applying to undo the whole batch.
