@@ -18,6 +18,8 @@ Drag the divider across the photo to compare your edit with the original.
 
 Press Shift A to preview ten styles. Literoom adjusts each photo in your selection individually.
 
+Press Shift R to recover exposure. Compare the shadows and the bright sky across the divider.
+
 Match the light and color to a photo you copied, or copy just the lens correction.
 
 Export your picks and back up your catalog. Your originals stay intact.

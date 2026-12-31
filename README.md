@@ -16,14 +16,27 @@ Click the SD card icon next to the folder button when Literoom detects a card wi
 
 Literoom needs read access to the card and write access to the destination. It checks files of the same size using SHA-256, skips identical copies even after renaming, and shows each filename, date, time and size before copying. A clock marks the modification time when the capture date is missing. Checking cloud files may download them. Your sync provider handles uploads.
 
+Click a thumbnail to inspect a photo before copying. Use **←** and **→** to browse the new files, then press **Esc** or **Return** to close the preview. Browsing leaves the copy list unchanged.
+
 Open a folder to see new copies and changes from Finder, including changes in subfolders. Your filters still apply. Choose **Show in Literoom** after copying to clear filters and select the first copy in the grid.
 
 ## Adjust a series
 
-- **Auto Adjust (⇧A)** works without a reference. Select one or more photos and click the wand. Start with Neutral for a natural correction, or browse all ten styles with the arrow keys. Click **Before** to compare with the current edit. When you apply a style, Literoom calculates exposure, contrast, highlights, shadows, temperature, tint, vibrance and saturation for each shot. Crops, curves and masks stay in place.
-- **Match Light & Color (A)** uses another photo as a reference. Click the palette and choose a reference from the filmstrip, or copy it with **⌘C** before selecting the target photos. Choose light, color or both. Literoom compares corresponding regions in similar compositions and gives the background less weight when framing changes. If only one photo is visible and no reference is copied, **A** applies a neutral correction.
+- **Auto Adjust (⇧A)** works without a reference. Select one or more photos and click the wand. Browse the ten styles with the arrow keys. Switch between **Before** and **After**, or choose **A/B** and drag the divider across the photo.
+- Use **Strength** to blend your current edit (0%) with the full correction (100%). Fine-tune **Brightness**, **Warmth** and **Color intensity**. The sliders keep their values as you switch styles. Click **↺** to reset all four. When you apply a style, Literoom calculates light and color for each photo individually. Crops, curves and masks stay in place.
+- **Match Light & Color (A)** uses another photo as a reference. Click the palette and choose a reference from the filmstrip, or copy it with **⌘C** before selecting the target photos. Choose light, color or both. **Reference** shows the source at large size. Use **Before**, **After** or the draggable **A/B** divider to preview the proposed match on the named target. Literoom compares corresponding regions in similar compositions and gives the background less weight when framing changes. If only one photo is visible and no reference is copied, **A** applies a neutral correction.
 
 Press **⌘Z** to undo the batch. When you match the same photo again, Literoom reuses its starting values for the controls you selected. Moving a slider sets a new starting value for that control.
+
+## Recover exposure
+
+If the sky looks white in a RAW photo, try lowering **Light → Exposure** first. The preview and export can reveal bright details the camera recorded. Existing edits with negative exposure keep their original appearance until you change the exposure value.
+
+Select one or more photos and press **⇧R**, or open **Exposure Recovery** below **Light** in the global inspector and click **Recover Exposure**. Literoom measures each crop separately. Your existing Light settings stay in place. Press **⌘Z** to undo the batch.
+
+- For dark photos, adjust **Exposure (EV)** and **Lift shadows**. Press **Space** to check fine edges at actual size while balancing **Denoise** and **Structure**.
+- For bright photos, adjust **Protect whites** to keep tones distinct as you lower exposure. Supported RAW files can hold detail beyond the normal preview. Fully clipped areas have no original texture to recover.
+- Toggle the section checkbox to compare just this step. The reset button in the section clears only the recovery settings.
 
 ## Editing portraits
 
@@ -47,21 +60,21 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Video tutorials
 
-[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.15.0** in 15 minutes and 29 seconds. Press **/** to search all 106 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
+[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.16.0** in 16 minutes and 48 seconds. Press **/** to search all 115 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
 
 | Tutorial | Duration | Topics | Transcript |
 | --- | ---: | --- | --- |
-| [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 2:11 | Import, selection, editing, export and settings | [Text](docs/overzicht.txt) |
-| [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:16 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=23.84), flags, ratings, Smart Selection, [SD cards](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68) and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=119.64) | [Text](docs/les-01.txt) |
-| [Edit and compare](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 1:40 | Precision controls, before and after, undo and [Auto Adjust](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=68.4) | [Text](docs/les-02.txt) |
+| [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 2:17 | Import, selection, editing, export and settings | [Text](docs/overzicht.txt) |
+| [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:23 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=23.84), flags, ratings, Smart Selection, [SD cards](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68), [file previews](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=102.48) and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=126.04) | [Text](docs/les-01.txt) |
+| [Edit and compare](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 1:56 | Precision controls, before and after, undo, [A/B](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=85) and [Auto Adjust](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=68.4) | [Text](docs/les-02.txt) |
 | [Copy only the lens correction](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:43 | Lens profiles and selective batch edits | [Text](docs/les-03.txt) |
 | [Straighten the horizon](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 1:03 | Crop ratios, rotation, horizon, grid and [zoom](https://daanvanhasselt.github.io/literoom-releases/#les-04?t=53.32) | [Text](docs/les-04.txt) |
 | [Adjust a single color](https://daanvanhasselt.github.io/literoom-releases/#les-05) | 0:52 | White balance, eyedroppers, Color Mixer and Point Color | [Text](docs/les-05.txt) |
 | [Give a landscape more depth](https://daanvanhasselt.github.io/literoom-releases/#les-06) | 1:25 | Tone Curve, waveform, RGB Parade, color grading and [vignette controls](https://daanvanhasselt.github.io/literoom-releases/#les-06?t=66.72) for [Blur Vignette](https://daanvanhasselt.github.io/literoom-releases/#les-06?t=59.32) | [Text](docs/les-06.txt) |
 | [Edit just the sky](https://daanvanhasselt.github.io/literoom-releases/#les-07) | 0:56 | Brush, eraser, feathering and [switching masks](https://daanvanhasselt.github.io/literoom-releases/#les-07?t=46.88) | [Text](docs/les-07.txt) |
 | [Refine the iris](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 1:24 | Iris masks, [all pairs](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=54.2) and eyelids | [Text](docs/les-08.txt) |
-| [Remove spots and reduce noise](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:05 | Clone, heal and reduce noise at ISO 3200 | [Text](docs/les-09.txt) |
-| [Match and export a series](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 1:54 | Matching light and color to a reference, export, backup, shortcuts, changelog and [copying a support code](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=98.56) | [Text](docs/les-10.txt) |
+| [Remove spots, reduce noise and recover exposure](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:47 | Clone, heal, reduce noise at ISO 3200, [recover exposure](https://daanvanhasselt.github.io/literoom-releases/#les-09?t=64.48) and [restore RAW highlights](https://daanvanhasselt.github.io/literoom-releases/#les-09?t=95) | [Text](docs/les-09.txt) |
+| [Match and export a series](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 2:03 | [Compare a match](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=19.44), export, backup, shortcuts, changelog and [copying a support code](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=107.92) | [Text](docs/les-10.txt) |
 
 [Browse the video, captions and text files](docs/). Earlier lesson links still work. Timecodes have changed with the new English narration.
 
@@ -92,17 +105,21 @@ If you share diagnostics, Coulisse receives crash stacks, app and macOS versions
 
 [Download Literoom voor Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest). Sluit Literoom, pak het zipbestand uit en sleep de app naar Programma’s.
 
-Zodra Literoom een kaart met een map **DCIM** herkent, verschijnt naast de mapknop een SD-kaartknop. Met die knop of via **Archief → Kopieer van SD-kaart…** (⇧⌘I) kopieer je foto’s naar een lokale of gesynchroniseerde map. **Alle foto’s** zoekt ook oudere ontbrekende opnames. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in je doelmap en de onderliggende mappen. Identieke bestanden worden in beide gevallen overgeslagen. [Bekijk de uitleg in les 1](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68).
+Zodra Literoom een kaart met een map **DCIM** herkent, verschijnt naast de mapknop een SD-kaartknop. Met die knop of via **Archief → Kopieer van SD-kaart…** (⇧⌘I) kopieer je foto’s naar een lokale of gesynchroniseerde map. **Alle foto’s** zoekt ook oudere ontbrekende opnames. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in je doelmap en de onderliggende mappen. Identieke bestanden worden in beide gevallen overgeslagen. Klik vóór het kopiëren op een miniatuur om [de foto te bekijken](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=102.48). Blader met de pijltjestoetsen en sluit het voorbeeld met **Esc**. [Bekijk de uitleg in les 1](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68).
 
-Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in submappen. Je filters blijven actief. Met [Toon in Literoom](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=104.88) wis je na het kopiëren de filters en ga je naar de eerste kopie in het raster.
+Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in submappen. Je filters blijven actief. Met [Toon in Literoom](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=111.24) wis je na het kopiëren de filters en ga je naar de eerste kopie in het raster.
 
-Via **Literoom → Over Literoom → Wijzigingen** kun je offline door alle versies bladeren. [Bekijk de uitleg in les 10](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=67.44).
+Via **Literoom → Over Literoom → Wijzigingen** kun je offline door alle versies bladeren. [Bekijk de uitleg in les 10](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=76.8).
 
 Literoom is een RAW-editor voor macOS 14 en hoger. Via **Instellingen → Algemeen** kies je de taal en de weergave. Standaard volgt Literoom de taal van je Mac en gebruikt het Engels als terugvaloptie. Met **⌘O** open je een map, met **G** bekijk je het raster en met **E** bewerk je de foto. Druk op **⇧F** om schermvullend te bladeren en op **Esc** om terug te keren. Met **Formaat** combineer je meerdere bestandstypen met vlaggen en sterren. Koppel RAW en JPEG met dezelfde basisnaam in dezelfde map om alleen de RAW te zien. Druk op **F** voor de scherpstelpunten. Een geel kader geeft een geschatte scherptezone aan.
 
-Druk op **⇧A** voor [Automatisch corrigeren](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=68.4). Kies met de pijltjestoetsen een van de tien stijlen en klik op **Voor** om te vergelijken. Literoom berekent de correctie per foto en behoudt je uitsnede en maskers. Met **⌘Z** maak je de hele reeks ongedaan.
+Druk op **⇧A** voor [Automatisch corrigeren](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=68.4). Kies met de pijltjestoetsen een van de tien stijlen. Vergelijk met **Voor**, **Na** of **A/B** en pas [sterkte, helderheid, warmte en kleurintensiteit](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=92.2) aan. Literoom berekent de correctie per foto en behoudt je uitsnede en maskers. Met **⌘Z** maak je de hele reeks ongedaan.
 
-Druk op **A** voor **Licht en kleur afstemmen**. Kies een referentie in de filmstrip of kopieer de referentie met **⌘C** voordat je de doelfoto’s selecteert. Literoom houdt rekening met verschillen in kadrering en achtergrond. Bij één zichtbare foto zonder gekopieerde referentie geeft **A** een neutrale automatische correctie.
+Verlaag bij een witte lucht op een RAW-foto eerst [Licht → Belichting](https://daanvanhasselt.github.io/literoom-releases/#les-09?t=95). Zo zie je in de voorvertoning en de export welke details nog in de opname zitten. Eerdere bewerkingen met een negatieve belichting blijven er hetzelfde uitzien tot je die waarde wijzigt. Waar de sensor volledig verzadigd was, ontbreekt het oorspronkelijke detail.
+
+Druk op **⇧R** voor [Belichtingsherstel](https://daanvanhasselt.github.io/literoom-releases/#les-09?t=64.48) op één foto of een selectie. Literoom kijkt per foto naar je uitsnede en bewaart je instellingen onder Licht. Stel de schaduwen, het behoud van wit, de ruisonderdrukking en de structuur afzonderlijk bij. Met de spatiebalk controleer je de details op ware grootte.
+
+Druk op **A** voor **Licht en kleur afstemmen**. Kies een referentie in de filmstrip of kopieer de referentie met **⌘C** voordat je de doelfoto’s selecteert. Vergelijk het voorstel op de doelfoto met **Voor**, **Na** of de versleepbare scheidingslijn in **A/B**. Literoom houdt rekening met verschillen in kadrering en achtergrond. Bij één zichtbare foto zonder gekopieerde referentie geeft **A** een neutrale automatische correctie.
 
 In grote mappen verschijnen de zichtbare miniaturen eerst. Slimme selectie hergebruikt de metingen van ongewijzigde foto’s. Waar nodig schat Literoom de voortgang. Met **⌘Z** en **⇧⌘Z** keer je terug naar de foto’s van de bewerking. Dubbelklik op een punt in de tooncurve om het terug te zetten op de neutrale diagonaal. Bij irismaskers kun je via **Oogleden** de randen langs de wimpers leggen.
 
@@ -110,4 +127,4 @@ Vergelijk met **B**, **C** of **V**. Schakel bovenaan de inspector tussen histog
 
 Bij de eerste start na installatie of update staan diagnostiek en sessieweergave beide aangevinkt. Literoom begint pas met delen nadat je de keuzes opslaat. Kies **Niet delen** om beide uit te zetten. Literoom onthoudt je keuzes. Via **Instellingen → Diagnostiek** kun je **Deel sessieweergave** apart uitschakelen. Bij sessieweergave deel je de indeling van ondersteunde vensters, open panelen, namen van knoppen en schuifregelaars, de positie van de geselecteerde miniatuur, muisbewegingen en klikken. Je foto’s, bestandsnamen en bewerkingswaarden blijven privé. Je kunt het delen op elk moment stoppen. Opnames worden maximaal 30 dagen bewaard.
 
-Als je diagnostiek deelt, ontvangt Coulisse crashgegevens, versiegegevens, een willekeurige sessiecode, technische gebeurtenissen, scherm- en functiegebruik, cachegebruik, CPU-klasse, laadtijden van foto’s en voorvertoningen en metingen van systeemgebruik. Foto’s, bestandsnamen, paden en ingestelde waarden blijven buiten de automatische rapportage. Je kunt zelf feedback schrijven, een rapport controleren vóór verzending of tijdelijke live ondersteuning toestaan. Kies voor alleen diagnostiek of deel ook de bediening, muis en klikken. Foto’s en bestandsnamen blijven afgeschermd. Stop het delen in de editor of via Instellingen. Kopieer de support- of rapportcode met **Kopieer code** of **⌘C**. Uitschakelen wist onverstuurde meldingen. [Bekijk de uitleg over diagnostiek en ondersteuning](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=73.2).
+Als je diagnostiek deelt, ontvangt Coulisse crashgegevens, versiegegevens, een willekeurige sessiecode, technische gebeurtenissen, scherm- en functiegebruik, cachegebruik, CPU-klasse, laadtijden van foto’s en voorvertoningen en metingen van systeemgebruik. Foto’s, bestandsnamen, paden en ingestelde waarden blijven buiten de automatische rapportage. Je kunt zelf feedback schrijven, een rapport controleren vóór verzending of tijdelijke live ondersteuning toestaan. Kies voor alleen diagnostiek of deel ook de bediening, muis en klikken. Foto’s en bestandsnamen blijven afgeschermd. Stop het delen in de editor of via Instellingen. Kopieer de support- of rapportcode met **Kopieer code** of **⌘C**. Uitschakelen wist onverstuurde meldingen. [Bekijk de uitleg over diagnostiek en ondersteuning](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=82.56).

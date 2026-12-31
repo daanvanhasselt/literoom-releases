@@ -18,7 +18,9 @@ You can also choose Copy from SD Card in the File menu. Check the source and cho
 
 All Photos includes older shots missing from the folder. Newer Photos Only starts after the most recent shot in the destination.
 
-Click Check for New Photos. Literoom compares the files and skips identical copies. Review the list and click Copy. The originals stay on the card.
+Click Check for New Photos. Literoom skips identical files. Check the dates and the thumbnails in the list.
+
+Click a thumbnail for a larger preview. Use the arrow keys to browse. Click Done, then Copy. The originals stay on the card.
 
 Click Show in Literoom to clear your filters and jump to the first new copy in the grid.
 

@@ -11,3 +11,11 @@ Press D. Literoom measures noise and takes the ISO into account when available. 
 Luminance reduces grain. Color noise reduction tackles colored specks. If fine textures look too smooth, increase Detail and compare with the original.
 
 Press C. Compare the dark sky and the tiny lights on either side of the divider. Find a balance between smooth shadows and sharp detail.
+
+On this mountain shot, the trees are almost black. Press Shift R for Exposure Recovery. You can also select several photos and recover each one in a single step.
+
+Adjust Exposure for the whole image, or lift just the shadows. Use Denoise to smooth grain. Check the outlines of the trees as you adjust Structure.
+
+Use Protect whites to keep detail in the brightest part of the sky. Press C to compare the sky and the trees. Command Z undoes the entire batch.
+
+On a bright raw photo, try lowering Exposure under Light. Watch the water as you drag. You can reveal detail the camera captured, even if it looked white at first.

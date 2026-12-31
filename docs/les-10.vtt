@@ -29,141 +29,155 @@ use the arrow keys,
 or search by filename.
 
 7
-00:00:19.568 --> 00:00:22.318
-Choose light, color, or both.
+00:00:19.568 --> 00:00:21.838
+Reference shows the source photo.
 
 8
-00:00:22.448 --> 00:00:24.838
+00:00:21.968 --> 00:00:25.318
+Choose A B to check the
+proposed match on your target.
+
+9
+00:00:25.648 --> 00:00:28.838
+Drag the divider across
+the water before applying.
+
+10
+00:00:28.934 --> 00:00:31.684
+Choose light, color, or both.
+
+11
+00:00:31.814 --> 00:00:34.204
 Literoom accounts for changes
 in the background and
 
-9
-00:00:24.848 --> 00:00:27.768
+12
+00:00:34.214 --> 00:00:37.134
 protects bright details
 as it matches each shot.
 
-10
-00:00:27.768 --> 00:00:29.968
+13
+00:00:37.134 --> 00:00:39.334
 The reference stays untouched.
 
-11
-00:00:29.968 --> 00:00:33.958
+14
+00:00:39.334 --> 00:00:43.324
 To work without a reference,
 press Shift A for Auto Adjust.
 
-12
-00:00:34.054 --> 00:00:36.444
+15
+00:00:43.420 --> 00:00:45.810
 Press Shift Command E to export.
 
-13
-00:00:36.694 --> 00:00:39.254
+16
+00:00:46.060 --> 00:00:48.620
 For sharing, choose JPEG and set the
 
-14
-00:00:39.254 --> 00:00:41.804
+17
+00:00:48.620 --> 00:00:51.170
 quality and the length
 of the longest edge.
 
-15
-00:00:41.894 --> 00:00:44.924
+18
+00:00:51.260 --> 00:00:54.290
 For further editing,
 try a sixteen-bit TIFF.
 
-16
-00:00:45.013 --> 00:00:47.653
+19
+00:00:54.379 --> 00:00:57.019
 Literoom saves your edits automatically.
 
-17
-00:00:47.653 --> 00:00:50.803
+20
+00:00:57.019 --> 00:01:00.169
 From the File menu,
 choose Back Up Catalog.
 
-18
-00:00:50.853 --> 00:00:54.523
+21
+00:01:00.219 --> 00:01:03.889
 The backup includes masks,
 ratings, and file paths.
 
-19
-00:00:54.613 --> 00:00:57.003
+22
+00:01:03.979 --> 00:01:06.369
 Back up your original photos separately.
 
-20
-00:00:57.095 --> 00:00:59.005
+23
+00:01:06.461 --> 00:01:08.371
 Want a different shortcut for export?
 
-21
-00:00:59.255 --> 00:01:01.325
+24
+00:01:08.621 --> 00:01:10.691
 Press Option Command K.
 
-22
-00:01:01.415 --> 00:01:03.645
+25
+00:01:10.781 --> 00:01:13.011
 Click the shortcut and
 press the new keys.
 
-23
-00:01:03.895 --> 00:01:07.485
+26
+00:01:13.261 --> 00:01:16.851
 Here, Command Z only
 undoes shortcut changes.
 
-24
-00:01:07.558 --> 00:01:10.278
+27
+00:01:16.924 --> 00:01:19.644
 To see what's new,
 open About Literoom and
 
-25
-00:01:10.278 --> 00:01:13.228
+28
+00:01:19.644 --> 00:01:22.594
 use the arrow keys to
 browse past releases.
 
-26
-00:01:13.319 --> 00:01:17.309
+29
+00:01:22.684 --> 00:01:26.674
 Open Diagnostics in Settings
 to change your saved choices.
 
-27
-00:01:17.399 --> 00:01:19.959
+30
+00:01:26.764 --> 00:01:29.324
 You can turn off replay
 separately and still send
 
-28
-00:01:19.959 --> 00:01:22.869
+31
+00:01:29.324 --> 00:01:32.234
 feedback or review a
 report before sending it.
 
-29
-00:01:22.919 --> 00:01:25.069
+32
+00:01:32.284 --> 00:01:34.434
 For live support, request a code.
 
-30
-00:01:25.399 --> 00:01:28.669
+33
+00:01:34.764 --> 00:01:38.034
 Choose Diagnostics only to
 share technical events.
 
-31
-00:01:28.759 --> 00:01:33.389
+34
+00:01:38.124 --> 00:01:42.754
 To show the controls and pointer too,
 choose Diagnostics and live interface.
 
-32
-00:01:33.639 --> 00:01:35.069
+35
+00:01:43.004 --> 00:01:44.434
 Photos stay hidden.
 
-33
-00:01:35.319 --> 00:01:38.589
+36
+00:01:44.684 --> 00:01:47.954
 Return to editing and click
 Stop Sharing when you finish.
 
-34
-00:01:38.671 --> 00:01:43.461
+37
+00:01:48.037 --> 00:01:52.827
 While the code is visible,
 click Copy Code or press Command C.
 
-35
-00:01:43.711 --> 00:01:46.501
+38
+00:01:53.077 --> 00:01:55.867
 The button confirms the whole
 code is on your clipboard.
 
-36
-00:01:46.751 --> 00:01:49.221
+39
+00:01:56.117 --> 00:01:58.587
 This also works for a diagnostic report.
 

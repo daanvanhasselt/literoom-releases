@@ -134,65 +134,77 @@ Newer Photos Only starts after the
 most recent shot in the destination.
 
 31
-00:01:35,068 --> 00:01:37,218
+00:01:35,068 --> 00:01:37,138
 Click Check for New Photos.
 
 32
-00:01:37,308 --> 00:01:40,778
-Literoom compares the files
-and skips identical copies.
+00:01:37,228 --> 00:01:39,698
+Literoom skips identical files.
 
 33
-00:01:40,828 --> 00:01:42,938
-Review the list and click Copy.
+00:01:39,788 --> 00:01:42,498
+Check the dates and the
+thumbnails in the list.
 
 34
-00:01:42,988 --> 00:01:44,898
-The originals stay on the card.
+00:01:42,578 --> 00:01:44,968
+Click a thumbnail for a larger preview.
 
 35
-00:01:44,982 --> 00:01:47,692
+00:01:45,058 --> 00:01:46,888
+Use the arrow keys to browse.
+
+36
+00:01:47,138 --> 00:01:49,248
+Click Done, then Copy.
+
+37
+00:01:49,298 --> 00:01:51,288
+The originals stay on the card.
+
+38
+00:01:51,369 --> 00:01:54,079
 Click Show in Literoom
 to clear your filters
 
-36
-00:01:47,702 --> 00:01:50,252
+39
+00:01:54,089 --> 00:01:56,639
 and jump to the first
 new copy in the grid.
 
-37
-00:01:50,324 --> 00:01:55,764
+40
+00:01:56,712 --> 00:02:02,152
 If the destination is open, new photos
 appear automatically, even in subfolders.
 
-38
-00:01:55,764 --> 00:01:59,674
+41
+00:02:02,152 --> 00:02:06,062
 Rename or remove a file in
 Finder and the grid updates too.
 
-39
-00:01:59,768 --> 00:02:02,118
+42
+00:02:06,156 --> 00:02:08,506
 Press I for Photo Info.
 
-40
-00:02:02,248 --> 00:02:07,358
+43
+00:02:08,636 --> 00:02:13,746
 As you browse, check the lens, shutter
 speed, and aperture for each shot.
 
-41
-00:02:07,436 --> 00:02:08,786
+44
+00:02:13,824 --> 00:02:15,174
 Added more photos?
 
-42
-00:02:08,796 --> 00:02:10,226
+45
+00:02:15,184 --> 00:02:16,614
 Click Analyze again.
 
-43
-00:02:10,316 --> 00:02:13,836
+46
+00:02:16,704 --> 00:02:20,224
 Literoom reuses measurements
 for unchanged files.
 
-44
-00:02:13,836 --> 00:02:15,586
+47
+00:02:20,224 --> 00:02:21,974
 The bar shows your progress.
 
