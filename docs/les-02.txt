@@ -20,6 +20,8 @@ Choose Vintage. Click Before to see your current edit. Click After to see the pr
 
 Choose A B and drag the divider across the sky. Compare the pink glow above the mountains on either side.
 
+Double-click the sky to zoom in, then drag the photo. Both sides move together. Press Command zero to fit the photo again.
+
 For a softer look, lower Strength. Fine-tune brightness, warmth and color intensity. These settings carry over when you switch styles. Apply the result to both photos.
 
 Literoom sets light and color separately for each shot. Your crops and masks stay in place. Fine-tune the sliders, or press Command Z right after applying to undo the whole batch.
