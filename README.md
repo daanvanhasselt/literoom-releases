@@ -8,6 +8,8 @@ The grid shows small previews first, then sharpens them in the background. Scrol
 
 A [cloud icon](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=141.96) marks an online-only original. To preview it using a local JPEG, select both formats and turn on **Format → Pair RAW + JPEG**. When needed, Literoom asks macOS for thumbnails, which can use the network. A crossed-out cloud means no preview is available yet. Editing and export load the original.
 
+[Use the arrow keys](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=35.2) to browse in the editor or full screen (**⇧F**). The current photo stays visible until the next preview is ready. For an online RAW, this may be the paired JPEG. Wait for the progress bar below the photo to finish before judging the final colors.
+
 Smart Selection reuses measurements for unchanged photos. A progress bar shows work in progress, with an estimate when the total is unknown.
 
 Press **I** or click **ⓘ** to see camera settings, capture time, dimensions and file size for the active photo. Leave Photo Info open while browsing in the grid, editor or full screen.
@@ -76,7 +78,7 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Video tutorials
 
-[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and twelve lessons for **Literoom 1.20.0** in 19 minutes and 9 seconds. Press **/** to search all 130 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
+[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and twelve lessons for **Literoom 1.20.1** in 19 minutes and 9 seconds. Press **/** to search all 130 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
 
 | Tutorial | Duration | Topics | Transcript |
 | --- | ---: | --- | --- |
@@ -130,6 +132,8 @@ Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in subma
 Het raster toont eerst kleine voorbeelden en maakt ze op de achtergrond scherper. De rij waar je naartoe scrolt krijgt voorrang. Onderaan zie je de voortgang. Als je het raster verlaat, stopt het voorladen.
 
 Een [wolkje](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=141.96) betekent dat het origineel alleen online staat. Wil je de lokale JPEG als voorbeeld van de RAW zien? Selecteer beide formaten en kies **Formaat → RAW + JPEG koppelen**. Zo nodig vraagt Literoom miniaturen op bij macOS. Dat kan netwerkverkeer veroorzaken. Een doorgestreept wolkje betekent dat er nog geen voorbeeld beschikbaar is. Bij bewerken en exporteren laadt Literoom het origineel.
+
+[Blader met de pijltjestoetsen](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=35.2) in de editor of op volledig scherm (**⇧F**). De huidige foto blijft staan tot het volgende voorbeeld klaar is. Bij een online RAW kan dat voorbeeld de gekoppelde JPEG zijn. Wacht tot de balk onder de foto klaar is om de definitieve kleuren te beoordelen.
 
 Druk op **⇧V** voor [Fotoversies](https://daanvanhasselt.github.io/literoom-releases/#les-11). Bewaar je huidige bewerking onder een naam, klik op **Gereed** en probeer een andere bewerking. Druk opnieuw op **⇧V**. Kies A en B, sleep de scheidingslijn of bekijk beide versies naast elkaar. Bij **Verschillen** zie je welke instellingen afwijken. Met **Gebruik A** of **Gebruik B** ga je verder met die versie. Als je huidige bewerking afwijkt van het origineel en van alle bewaarde versies, bewaart Literoom die eerst.
 
