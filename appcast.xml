@@ -5,29 +5,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.18.0</title>
-            <pubDate>Fri, 01 Jan 2027 07:25:33 +0100</pubDate>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>1.18.0</sparkle:shortVersionString>
+            <title>1.19.0</title>
+            <pubDate>Fri, 01 Jan 2027 14:23:24 +0100</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>1.19.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Press A for Auto Adjust and Shift-A for Match Light & Color. Your custom shortcuts stay in place.
-- Choose Before, After or A/B directly below the photo in either window. Match Light & Color opens in After so you can see the proposed edit on your photo right away.
-- When you switch references, the previous preview stays visible until the next one is ready. A thin bar along the bottom of the photo shows progress.
-- Follow large batches in the grid or editor. The top bar shows progress and the number of photos processed. Thumbnail loading has its own indicator.
+- Press Shift-V to save named versions of a photo. Compare any two with a movable divider or side by side. Zoom in together and check Differences for changes to settings, masks and crops.
+- Choose Use A or Use B to keep editing. Literoom saves your current edit first if it has no saved version. Your original, flags and ratings stay intact.
+- Move or rename a folder in Finder and reopen it in Literoom. Once indexed, your edits and versions follow each photo with a unique content match.
+- Press Shift-Command-L to manage collections. Export and import edits, apply them to another folder or compare two collections and merge the changes you choose.
+- Open Video Tutorials in Help for two new lessons on photo versions and collections.
 
 ## Nederlands
 
-- Druk op A voor Automatisch corrigeren en op Shift-A voor Licht en kleur afstemmen. Zelf ingestelde sneltoetsen blijven behouden.
-- De knoppen Voor, Na en A/B staan in beide vensters midden onder de foto. Bij Licht en kleur afstemmen is Na al geselecteerd. Zo zie je de voorgestelde bewerking meteen op je eigen foto.
-- Als je van referentie wisselt, blijft de vorige voorvertoning staan tot de nieuwe klaar is. Een dunne balk onder aan de foto toont de voortgang.
-- Volg grote series in het raster of de editor. Bovenaan zie je de voortgang en het aantal verwerkte foto’s. Het laden van miniaturen heeft een eigen indicator.
+- Druk op Shift-V om versies van een foto onder een eigen naam te bewaren. Vergelijk er twee met een verschuifbare scheidingslijn of naast elkaar. Zoom tegelijk in en bekijk onder Verschillen wat er is gewijzigd aan instellingen, maskers en uitsneden.
+- Kies Gebruik A of Gebruik B om verder te bewerken. Literoom bewaart je huidige bewerking eerst als daar nog geen versie van is. Je origineel, markeringen en sterren blijven behouden.
+- Verplaats of hernoem een map in Finder en open die opnieuw in Literoom. Na het indexeren verhuizen bewerkingen en versies mee als Literoom de foto eenduidig herkent aan de inhoud.
+- Druk op Shift-Command-L om collecties te beheren. Exporteer en importeer bewerkingen, pas ze toe op een andere map of vergelijk twee collecties en voeg de gewenste wijzigingen samen.
+- Open Videolessen via Help voor twee nieuwe lessen over fotoversies en collecties.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.18.0/Literoom-1.18.0-macOS.zip" length="100329077" type="application/octet-stream" sparkle:edSignature="HiB6/Hl+WgoRtPEWrSOtn7Mw9XbMdwlfoi5+FM6I0gNQJoqVWxkZAI0/ZyGVauX8S4r0pJ9p1OQMFJEtRc0SAw=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.19.0/Literoom-1.19.0-macOS.zip" length="111697530" type="application/octet-stream" sparkle:edSignature="L+q6UtzvETh48xBtrzQfRHEucx5KNXH8ESX7Ow3qaR0sVtNrRTEAMbUvW3wgOznVGDyY+dQBL4SZdKB8Y1KlDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: px1DKG+RwObPYMYlK2pQGx9jieXTiNCUSx3u8cARzQ3IpGn09Uk/FkSuVyDf/SUpg4u/qMTQ3pXg5ExGHz28DQ==
-length: 2460
+edSignature: QPFnl272gyKi9yyURROgneJYSoRZdRxbwr0qfpnqf7xmm3Tp94d4yRFBj4FcJU4302urnQSZvIWDHZopddJiDQ==
+length: 2889
 -->
