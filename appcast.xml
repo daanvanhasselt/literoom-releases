@@ -5,29 +5,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Literoom</title>
         <sparkle:bundleIdentifier>nl.daanvanhasselt.Literoom</sparkle:bundleIdentifier>
         <item>
-            <title>1.17.0</title>
-            <pubDate>Thu, 31 Dec 2026 23:15:34 +0100</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.17.0</sparkle:shortVersionString>
+            <title>1.18.0</title>
+            <pubDate>Fri, 01 Jan 2027 07:25:33 +0100</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.18.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description sparkle:format="markdown"><![CDATA[## English
 
-- Zoom in on a detail in Auto Adjust, Match Light & Color or a photo on your SD card. Pinch, double-click or use the scroll wheel. Drag or swipe with two fingers to pan. Press Command-0 to fit the photo again.
-- Before, After and A/B keep the same detail in view. The reference photo and the photo you’re editing each remember their own zoom and position.
-- Use the regular Exposure slider under Light to reveal bright detail recorded in a RAW file. The separate Exposure Recovery tool and Shift-R shortcut have been removed.
-- Photos edited with Exposure Recovery in 1.16 keep their appearance. Select those photos and choose Edit → Remove Previous Exposure Recovery to remove only that effect. Command-Z restores it.
+- Press A for Auto Adjust and Shift-A for Match Light & Color. Your custom shortcuts stay in place.
+- Choose Before, After or A/B directly below the photo in either window. Match Light & Color opens in After so you can see the proposed edit on your photo right away.
+- When you switch references, the previous preview stays visible until the next one is ready. A thin bar along the bottom of the photo shows progress.
+- Follow large batches in the grid or editor. The top bar shows progress and the number of photos processed. Thumbnail loading has its own indicator.
 
 ## Nederlands
 
-- Bekijk details in Automatisch corrigeren, Licht en kleur afstemmen of een foto op je SD-kaart. Zoom in met een knijpbeweging, dubbelklik of het muiswiel. Sleep of veeg met twee vingers om de foto te verschuiven. Met Command-0 zie je de hele foto weer.
-- Voor, Na en A/B houden hetzelfde detail in beeld. De referentiefoto en de foto die je bewerkt onthouden elk hun eigen zoom en positie.
-- Met de gewone regelaar Belichting onder Licht haal je lichte details terug die nog in het RAW-bestand zitten. De aparte functie Belichtingsherstel en de sneltoets Shift-R zijn verwijderd.
-- Foto’s die je in 1.16 met Belichtingsherstel hebt bewerkt, behouden die bewerking. Selecteer de foto’s en kies Wijzig → Eerder belichtingsherstel verwijderen om alleen dat effect te wissen. Met Command-Z zet je het terug.
+- Druk op A voor Automatisch corrigeren en op Shift-A voor Licht en kleur afstemmen. Zelf ingestelde sneltoetsen blijven behouden.
+- De knoppen Voor, Na en A/B staan in beide vensters midden onder de foto. Bij Licht en kleur afstemmen is Na al geselecteerd. Zo zie je de voorgestelde bewerking meteen op je eigen foto.
+- Als je van referentie wisselt, blijft de vorige voorvertoning staan tot de nieuwe klaar is. Een dunne balk onder aan de foto toont de voortgang.
+- Volg grote series in het raster of de editor. Bovenaan zie je de voortgang en het aantal verwerkte foto’s. Het laden van miniaturen heeft een eigen indicator.
 ]]></description>
-            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.17.0/Literoom-1.17.0-macOS.zip" length="99002681" type="application/octet-stream" sparkle:edSignature="GlYUL8UzhoWtR0vm7oJK9TD41sKeSmf5djrVMte4+Oy5Lzav4lk66Afd6rf0P8PQks/pOflSj5NHtuaCF/1DAw=="></enclosure>
+            <enclosure url="https://github.com/daanvanhasselt/literoom-releases/releases/download/v1.18.0/Literoom-1.18.0-macOS.zip" length="100329077" type="application/octet-stream" sparkle:edSignature="HiB6/Hl+WgoRtPEWrSOtn7Mw9XbMdwlfoi5+FM6I0gNQJoqVWxkZAI0/ZyGVauX8S4r0pJ9p1OQMFJEtRc0SAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0y9tR3GGHQJz1gq7y1Lryl8ujX126QIY2DgmLdLoFKs7ZjcNrE1c/jIeW/QLp6/+TzwWSpGOC1ohb956QlbDAg==
-length: 2796
+edSignature: px1DKG+RwObPYMYlK2pQGx9jieXTiNCUSx3u8cARzQ3IpGn09Uk/FkSuVyDf/SUpg4u/qMTQ3pXg5ExGHz28DQ==
+length: 2460
 -->
