@@ -29,3 +29,5 @@ If the destination is open, new photos appear automatically, even in subfolders.
 Press I for Photo Info. As you browse, check the lens, shutter speed, and aperture for each shot.
 
 Added more photos? Click Analyze again. Literoom reuses measurements for unchanged files. The bar shows your progress.
+
+See the cloud next to the JPEG badge? The RAW file is online. Literoom can show its paired JPEG from your Mac while you browse. Open the photo to load the original for editing.

@@ -4,7 +4,9 @@ A lightweight, non-destructive RAW editor for macOS 14 and later on Apple silico
 
 [Download Literoom for Mac](https://github.com/daanvanhasselt/literoom-releases/releases/latest) · [Release history](https://github.com/daanvanhasselt/literoom-releases/releases) · [Video tutorials](https://daanvanhasselt.github.io/literoom-releases/)
 
-The grid loads visible photos first, then prepares thumbnails for all other photos that match your filters. The bar at the bottom shows progress. Scroll to a different row and it gets priority. If your photos are stored online, this can start downloads before you scroll. Leaving the grid stops preloading.
+The grid shows small previews first, then sharpens them in the background. Scroll to a row to give it priority. The bottom bar shows progress. Leaving the grid stops preloading.
+
+A [cloud icon](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=141.96) marks an online-only original. To preview it using a local JPEG, select both formats and turn on **Format → Pair RAW + JPEG**. When needed, Literoom asks macOS for thumbnails, which can use the network. A crossed-out cloud means no preview is available yet. Editing and export load the original.
 
 Smart Selection reuses measurements for unchanged photos. A progress bar shows work in progress, with an estimate when the total is unknown.
 
@@ -74,12 +76,12 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 
 ## Video tutorials
 
-[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and twelve lessons for **Literoom 1.19.0** in 18 minutes and 58 seconds. Press **/** to search all 129 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
+[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and twelve lessons for **Literoom 1.20.0** in 19 minutes and 9 seconds. Press **/** to search all 130 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
 
 | Tutorial | Duration | Topics | Transcript |
 | --- | ---: | --- | --- |
 | [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 2:22 | Import, editing, export, settings, versions and collections | [Text](docs/overzicht.txt) |
-| [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:23 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=23.84), flags, ratings, Smart Selection, [SD cards](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68), [file previews](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=102.48) and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=126.04) | [Text](docs/les-01.txt) |
+| [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:34 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=23.84), flags, ratings, Smart Selection, [SD cards](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68), [file previews](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=102.48), [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=126.04) and [cloud previews](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=141.96) | [Text](docs/les-01.txt) |
 | [Edit and compare](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 2:13 | Precision controls, before and after, undo, [A/B](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=84.44) and [Auto Adjust](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=68.4) | [Text](docs/les-02.txt) |
 | [Copy only the lens correction](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:43 | Lens profiles and selective batch edits | [Text](docs/les-03.txt) |
 | [Straighten the horizon](https://daanvanhasselt.github.io/literoom-releases/#les-04) | 1:03 | Crop ratios, rotation, horizon, grid and [zoom](https://daanvanhasselt.github.io/literoom-releases/#les-04?t=53.32) | [Text](docs/les-04.txt) |
@@ -124,6 +126,10 @@ If you share diagnostics, Coulisse receives crash stacks, app and macOS versions
 Zodra Literoom een kaart met een map **DCIM** herkent, verschijnt naast de mapknop een SD-kaartknop. Met die knop of via **Archief → Kopieer van SD-kaart…** (⇧⌘I) kopieer je foto’s naar een lokale of gesynchroniseerde map. **Alle foto’s** zoekt ook oudere ontbrekende opnames. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in je doelmap en de onderliggende mappen. Identieke bestanden worden in beide gevallen overgeslagen. Klik vóór het kopiëren op een miniatuur om [de foto te bekijken](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=102.48). Blader met de pijltjestoetsen en sluit het voorbeeld met **Esc**. [Bekijk de uitleg in les 1](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68).
 
 Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in submappen. Je filters blijven actief. Met [Toon in Literoom](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=111.24) wis je na het kopiëren de filters en ga je naar de eerste kopie in het raster.
+
+Het raster toont eerst kleine voorbeelden en maakt ze op de achtergrond scherper. De rij waar je naartoe scrolt krijgt voorrang. Onderaan zie je de voortgang. Als je het raster verlaat, stopt het voorladen.
+
+Een [wolkje](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=141.96) betekent dat het origineel alleen online staat. Wil je de lokale JPEG als voorbeeld van de RAW zien? Selecteer beide formaten en kies **Formaat → RAW + JPEG koppelen**. Zo nodig vraagt Literoom miniaturen op bij macOS. Dat kan netwerkverkeer veroorzaken. Een doorgestreept wolkje betekent dat er nog geen voorbeeld beschikbaar is. Bij bewerken en exporteren laadt Literoom het origineel.
 
 Druk op **⇧V** voor [Fotoversies](https://daanvanhasselt.github.io/literoom-releases/#les-11). Bewaar je huidige bewerking onder een naam, klik op **Gereed** en probeer een andere bewerking. Druk opnieuw op **⇧V**. Kies A en B, sleep de scheidingslijn of bekijk beide versies naast elkaar. Bij **Verschillen** zie je welke instellingen afwijken. Met **Gebruik A** of **Gebruik B** ga je verder met die versie. Als je huidige bewerking afwijkt van het origineel en van alle bewaarde versies, bewaart Literoom die eerst.
 
