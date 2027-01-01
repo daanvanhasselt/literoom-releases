@@ -1,10 +1,10 @@
 Choose an edited shot taken in similar light and press Command C. Literoom remembers the edits as they are now, even if you open another folder.
 
-Select your target photos and press A. Your reference is ready. To choose another, scroll through the filmstrip, use the arrow keys, or search by filename.
+Select your target photos and press Shift A. After shows the proposed edit. Pick another reference in the filmstrip. The last result stays on screen as the bar below the photo fills.
 
 Reference shows the source photo. Choose A B to check the proposed match on your target. Drag the divider across the water before applying.
 
-Choose light, color, or both. Literoom accounts for changes in the background and protects bright details as it matches each shot. The reference stays untouched. To work without a reference, press Shift A for Auto Adjust.
+Choose light, color, or both. Literoom accounts for changes in the background and protects bright details as it matches each shot. The reference stays untouched. To work without a reference, press A for Auto Adjust.
 
 Press Shift Command E to export. For sharing, choose JPEG and set the quality and the length of the longest edge. For further editing, try a sixteen-bit TIFF.
 

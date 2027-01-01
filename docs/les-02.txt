@@ -14,7 +14,7 @@ Press V for a side-by-side comparison. Pinch to zoom and swipe with two fingers 
 
 Already on another photo? Press Command Z to undo the last edit. Literoom selects the photos it affected. Press Shift Command Z to redo it.
 
-Select two photos and press Shift A, or click the wand. Start with Neutral. The ten previews show how each style would look on the active photo.
+Select two photos and press A, or click the wand. Start with Neutral. The ten previews show how each style would look on the active photo.
 
 Choose Vintage. Click Before to see your current edit. Click After to see the proposed colors.
 
@@ -25,3 +25,5 @@ Double-click the sky to zoom in, then drag the photo. Both sides move together. 
 For a softer look, lower Strength. Fine-tune brightness, warmth and color intensity. These settings carry over when you switch styles. Apply the result to both photos.
 
 Literoom sets light and color separately for each shot. Your crops and masks stay in place. Fine-tune the sliders, or press Command Z right after applying to undo the whole batch.
+
+For a larger selection, watch the bar at the top. The counter shows how many photos are done. Click the stop button to cancel the batch.
