@@ -1,0 +1,91 @@
+1
+00:00:00,550 --> 00:00:05,020
+I like the warm light on this cabin,
+but I want to try a cooler sky.
+
+2
+00:00:05,110 --> 00:00:09,180
+Click the clock beside the
+info button, or press Shift V.
+
+3
+00:00:09,262 --> 00:00:11,492
+Click Save Current as Version.
+
+4
+00:00:11,822 --> 00:00:13,412
+Name it Morning light.
+
+5
+00:00:13,742 --> 00:00:16,692
+The version keeps the crop,
+masks and retouching
+
+6
+00:00:16,862 --> 00:00:19,332
+without making another copy of the photo.
+
+7
+00:00:19,412 --> 00:00:20,442
+Click Done.
+
+8
+00:00:20,772 --> 00:00:24,922
+Lower the temperature and exposure,
+then press Shift V again.
+
+9
+00:00:25,012 --> 00:00:26,922
+Your first edit is still there.
+
+10
+00:00:27,001 --> 00:00:31,161
+Assign A to the current edit
+and B to Morning light.
+
+11
+00:00:31,161 --> 00:00:33,521
+Drag the divider across the cabin.
+
+12
+00:00:33,521 --> 00:00:35,311
+Watch how the reflection changes.
+
+13
+00:00:35,400 --> 00:00:39,190
+In the side-by-side view,
+press the space bar to zoom.
+
+14
+00:00:39,320 --> 00:00:43,630
+Swipe with two fingers to inspect
+the same detail in both images.
+
+15
+00:00:43,721 --> 00:00:46,151
+Click Differences to see what changed.
+
+16
+00:00:46,281 --> 00:00:49,711
+Here, the warmer version
+also lifts the shadows.
+
+17
+00:00:49,801 --> 00:00:53,631
+Close the list and click Use
+B to bring that version back.
+
+18
+00:00:53,713 --> 00:00:56,423
+The cooler edit now
+appears as Version Two.
+
+19
+00:00:56,753 --> 00:00:58,823
+Literoom saved it before switching.
+
+20
+00:00:58,913 --> 00:01:01,783
+To compare without switching,
+just click Done.
+

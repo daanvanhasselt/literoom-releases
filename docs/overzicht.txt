@@ -39,3 +39,7 @@ Press I for Photo Info. As you browse, check the lens, shutter speed, and apertu
 You can start browsing while the other photos load. In Smart Selection, the bar shows how far the analysis has progressed.
 
 Copy your support code with Command C. Choose diagnostics only or let support see the controls as you work.
+
+Press Shift V to save different edits of one photo and compare them with the divider.
+
+Collections let you compare edits across a folder and apply them to renamed copies.

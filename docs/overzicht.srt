@@ -168,3 +168,21 @@ Copy your support code with Command C.
 Choose diagnostics only or let
 support see the controls as you work.
 
+37
+00:02:06,174 --> 00:02:09,214
+Press Shift V to save
+different edits of one
+
+38
+00:02:09,214 --> 00:02:11,604
+photo and compare them with the divider.
+
+39
+00:02:11,778 --> 00:02:14,098
+Collections let you
+compare edits across a
+
+40
+00:02:14,098 --> 00:02:17,048
+folder and apply them to renamed copies.
+

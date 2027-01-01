@@ -1,0 +1,13 @@
+Before moving these eight photos, let's check that the edits can travel with them. Open Manage Collections from the File menu.
+
+Select the folder and check the count at the bottom. All eight photos are linked by content. If some are still in the cloud, download them and reopen the folder.
+
+Move the folder in Finder, then press Command O to open its new location. If the old file is gone and exactly one file matches, your edits and versions follow it, even after a rename.
+
+Use Save As to keep a collection called Morning light before trying new edits. Export saves the settings and versions in a file you can import later. Back up the photos separately.
+
+Select Morning light, open Compare and Merge, then choose the Alps folder. Click a changed photo to compare your current edit with the proposed result.
+
+Check only Light. The exposure changes, but the cooler colors and four stars stay. Click Merge as New to save the combination and keep both sources intact.
+
+If you kept the originals and made copies, choose Apply to Folder. Here, all eight names changed. Check the matches, use Choose Photo for any missing ones, then click Apply.

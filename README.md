@@ -44,6 +44,20 @@ Choose **Add Mask → Eyes → All pairs** to adjust every pair on a group portr
 
 Double-click a tone curve point to return it to the neutral diagonal. Undo (⌘Z) and Redo (⇧⌘Z) select the photos affected by the edit.
 
+## Compare photo versions
+
+Select a photo and press **⇧V** or click the clock beside the info button. Choose **Save Current as Version…**, give your edit a name and click **Done**. Try a new look in the editor and press **⇧V** again.
+
+Assign **A** and **B** to two edits. Drag the divider or choose [Side by Side](https://daanvanhasselt.github.io/literoom-releases/#les-11?t=35.28). Press **Space** to zoom both views, then swipe with two fingers to pan. **Differences** shows which settings changed. Click **Done** to keep your current edit. To switch, click **Use A** or **Use B**. Literoom first saves your current edit if it differs from the original and every saved version. Ratings and flags stay with the photo.
+
+## Move a folder or transfer edits
+
+Before moving your photos, open **File → Manage Collections…** (⇧⌘L). Select the folder and [check the count at the bottom](https://daanvanhasselt.github.io/literoom-releases/#les-12?t=8.28). Make cloud files available locally and allow indexing to finish. Move or rename the folder in Finder, then reopen it with **⌘O**. Edits and versions follow an unchanged file when the old path is gone and there is a single content match.
+
+- **Save As…** keeps a separate collection. Use **Export…** to transfer settings, versions, flags and ratings in a `.literoom.json` file. It includes relative filenames and available content hashes. Back up the original photos separately. **Import…** adds a saved collection.
+- **Compare & Merge** lets you [choose changes per photo](https://daanvanhasselt.github.io/literoom-releases/#les-12?t=51.12). For example, take just the light adjustments and keep the destination colors. **Merge as New…** leaves both collections intact.
+- Use **Apply to Folder…** for copies. Review the matches and click **Choose Photo…** for ambiguous or unmatched files. Press **⌘Z** to undo the changes while the series is still open.
+
 ## Installation and updates
 
 1. Download the ZIP from the [latest release](https://github.com/daanvanhasselt/literoom-releases/releases/latest).
@@ -54,17 +68,17 @@ Literoom automatically checks for signed updates. You choose when to install an 
 
 Under **Settings → General**, language and appearance follow macOS by default. You can override either preference independently.
 
-Choose **Help → Video Tutorials** (⌘?) for the overview and ten English lessons, with captions, full transcripts and search. They come with the app and work offline.
+Choose **Help → Video Tutorials** (⌘?) for the overview and twelve English lessons, with captions, full transcripts and search. They come with the app and work offline.
 
 Open **Literoom → About Literoom → Changelog** to browse the full version history offline.
 
 ## Video tutorials
 
-[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and ten lessons for **Literoom 1.18.0** in 16 minutes and 30 seconds. Press **/** to search all 113 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
+[Open the player](https://daanvanhasselt.github.io/literoom-releases/) to watch the overview and twelve lessons for **Literoom 1.19.0** in 18 minutes and 58 seconds. Press **/** to search all 129 chapters. Click a word in the transcript to hear it or choose **Share** to copy a link to the current moment.
 
 | Tutorial | Duration | Topics | Transcript |
 | --- | ---: | --- | --- |
-| [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 2:11 | Import, selection, editing, export and settings | [Text](docs/overzicht.txt) |
+| [Getting started with Literoom](https://daanvanhasselt.github.io/literoom-releases/#overzicht) | 2:22 | Import, editing, export, settings, versions and collections | [Text](docs/overzicht.txt) |
 | [Pick your best shots](https://daanvanhasselt.github.io/literoom-releases/#les-01) | 2:23 | [Grid preloading](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=23.84), flags, ratings, Smart Selection, [SD cards](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68), [file previews](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=102.48) and [Photo Info](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=126.04) | [Text](docs/les-01.txt) |
 | [Edit and compare](https://daanvanhasselt.github.io/literoom-releases/#les-02) | 2:13 | Precision controls, before and after, undo, [A/B](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=84.44) and [Auto Adjust](https://daanvanhasselt.github.io/literoom-releases/#les-02?t=68.4) | [Text](docs/les-02.txt) |
 | [Copy only the lens correction](https://daanvanhasselt.github.io/literoom-releases/#les-03) | 0:43 | Lens profiles and selective batch edits | [Text](docs/les-03.txt) |
@@ -75,8 +89,10 @@ Open **Literoom → About Literoom → Changelog** to browse the full version hi
 | [Refine the iris](https://daanvanhasselt.github.io/literoom-releases/#les-08) | 1:24 | Iris masks, [all pairs](https://daanvanhasselt.github.io/literoom-releases/#les-08?t=54.2) and eyelids | [Text](docs/les-08.txt) |
 | [Remove spots, reduce noise and restore RAW highlights](https://daanvanhasselt.github.io/literoom-releases/#les-09) | 1:16 | Clone, heal, reduce noise at ISO 3200 and [restore RAW highlights](https://daanvanhasselt.github.io/literoom-releases/#les-09?t=64.48) | [Text](docs/les-09.txt) |
 | [Match and export a series](https://daanvanhasselt.github.io/literoom-releases/#les-10) | 2:05 | [Compare a match](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=21.68), export, backup, shortcuts, changelog and [copying a support code](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=109.92) | [Text](docs/les-10.txt) |
+| [Save and compare photo versions](https://daanvanhasselt.github.io/literoom-releases/#les-11) | 1:03 | Named versions, [split view](https://daanvanhasselt.github.io/literoom-releases/#les-11?t=26.88), synchronized zoom and Differences | [Text](docs/les-11.txt) |
+| [Move a folder and manage collections](https://daanvanhasselt.github.io/literoom-releases/#les-12) | 1:15 | Content matching, export, import, merging and [applying edits to copies](https://daanvanhasselt.github.io/literoom-releases/#les-12?t=61.8) | [Text](docs/les-12.txt) |
 
-[Browse the video, captions and text files](docs/). Earlier lesson links still work. Some timecodes in lessons 2 and 10 have shifted with the updated narration.
+[Browse the video, captions and text files](docs/). Links to lessons and chapter times from version 1.18.0 still work.
 
 The lessons use the sample travel photos, a [Sony RX100 image from raw.pixls.us](https://raw.pixls.us/), a [NASA night shot at ISO 3200 from rawpy](https://github.com/letmaik/rawpy/blob/main/test/iss030e122639.NEF) and the [NASA portrait from scikit-image](https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.astronaut).
 
@@ -95,7 +111,7 @@ The lessons use the sample travel photos, a [Sony RX100 image from raw.pixls.us]
 
 ## Privacy
 
-Your originals stay on disk. Literoom keeps ratings, adjustments and file paths in your local Application Support folder. It needs access to the photos, camera cards and destination folders you select. Local diagnostics use Apple’s unified log for version numbers and technical events without recording filenames, paths or photo content. Update checks contact GitHub. RAW decoding and automatic lens correction depend on macOS and the camera file.
+Your originals stay on disk. Literoom keeps ratings, adjustments, versions, file paths and content hashes in your local Application Support folder. It needs access to the photos, camera cards and destination folders you select. Local diagnostics use Apple’s unified log for version numbers and technical events without recording filenames, paths or photo content. Update checks contact GitHub. RAW decoding and automatic lens correction depend on macOS and the camera file.
 
 On first launch after installation or upgrade, both diagnostics and session replay are preselected. Sharing starts only after you save your choices. Choose **Don’t share** to disable both. Literoom remembers your choices. In **Settings → Diagnostics**, you can turn off **Share session replay** separately. Replay shares the layout of supported windows, open panels, control labels, the selected thumbnail’s position, pointer movements and clicks. Your photos, filenames and edits stay private. Turn it off at any time. Replays are kept for up to 30 days.
 
@@ -108,6 +124,12 @@ If you share diagnostics, Coulisse receives crash stacks, app and macOS versions
 Zodra Literoom een kaart met een map **DCIM** herkent, verschijnt naast de mapknop een SD-kaartknop. Met die knop of via **Archief → Kopieer van SD-kaart…** (⇧⌘I) kopieer je foto’s naar een lokale of gesynchroniseerde map. **Alle foto’s** zoekt ook oudere ontbrekende opnames. **Alleen nieuwere foto’s** vergelijkt de opnamedatum met de nieuwste foto in je doelmap en de onderliggende mappen. Identieke bestanden worden in beide gevallen overgeslagen. Klik vóór het kopiëren op een miniatuur om [de foto te bekijken](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=102.48). Blader met de pijltjestoetsen en sluit het voorbeeld met **Esc**. [Bekijk de uitleg in les 1](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=69.68).
 
 Open een map om nieuwe foto’s en wijzigingen in Finder te volgen, ook in submappen. Je filters blijven actief. Met [Toon in Literoom](https://daanvanhasselt.github.io/literoom-releases/#les-01?t=111.24) wis je na het kopiëren de filters en ga je naar de eerste kopie in het raster.
+
+Druk op **⇧V** voor [Fotoversies](https://daanvanhasselt.github.io/literoom-releases/#les-11). Bewaar je huidige bewerking onder een naam, klik op **Gereed** en probeer een andere bewerking. Druk opnieuw op **⇧V**. Kies A en B, sleep de scheidingslijn of bekijk beide versies naast elkaar. Bij **Verschillen** zie je welke instellingen afwijken. Met **Gebruik A** of **Gebruik B** ga je verder met die versie. Als je huidige bewerking afwijkt van het origineel en van alle bewaarde versies, bewaart Literoom die eerst.
+
+Wil je een map verplaatsen? Open **Archief → Beheer collecties…** (⇧⌘L) en [controleer de koppelingen](https://daanvanhasselt.github.io/literoom-releases/#les-12?t=8.28). Maak cloudfoto’s lokaal beschikbaar en laat Literoom de inhoud controleren. Verplaats de map in Finder en open de nieuwe locatie met **⌘O**. Als het oude pad weg is en precies één bestand dezelfde inhoud heeft, gaan je bewerkingen en versies mee.
+
+Met **Bewaar als…** leg je een collectie apart vast. Je kunt instellingen, fotoversies, sterren en markeringen exporteren en importeren. Het bestand bevat ook relatieve bestandsnamen en beschikbare controlesommen. Bewaar de originele foto’s apart. Met **Vergelijk en voeg samen** kies je per foto wat je overneemt. Voor een kopie gebruik je **Pas toe op map…**. Controleer de koppelingen en wijs bij twijfel zelf de juiste foto aan.
 
 Via **Literoom → Over Literoom → Wijzigingen** kun je offline door alle versies bladeren. [Bekijk de uitleg in les 10](https://daanvanhasselt.github.io/literoom-releases/#les-10?t=78.8).
 

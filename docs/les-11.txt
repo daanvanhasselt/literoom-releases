@@ -1,0 +1,13 @@
+I like the warm light on this cabin, but I want to try a cooler sky. Click the clock beside the info button, or press Shift V.
+
+Click Save Current as Version. Name it Morning light. The version keeps the crop, masks and retouching without making another copy of the photo.
+
+Click Done. Lower the temperature and exposure, then press Shift V again. Your first edit is still there.
+
+Assign A to the current edit and B to Morning light. Drag the divider across the cabin. Watch how the reflection changes.
+
+In the side-by-side view, press the space bar to zoom. Swipe with two fingers to inspect the same detail in both images.
+
+Click Differences to see what changed. Here, the warmer version also lifts the shadows. Close the list and click Use B to bring that version back.
+
+The cooler edit now appears as Version Two. Literoom saved it before switching. To compare without switching, just click Done.
